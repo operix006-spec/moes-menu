@@ -2122,9 +2122,13 @@ const CustomerApp = {
             <span>${isAr ? "تواصل عبر واتساب" : "Chat on WhatsApp"}</span>
           </a>
           <button type="button" class="btn-hours-action btn-hours-browse" onclick="CustomerApp.closeWorkingHoursModal(true)">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10"/><path d="M6 10h10"/></svg>
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10"/><path d="M6 10h10"/></svg>
             <span>${isAr ? "تصفح المنيو" : "Browse Menu"}</span>
           </button>
+          <a href="/subscriptions" class="btn-hours-action btn-hours-subs" onclick="CustomerApp.closeWorkingHoursModal()">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span>${isAr ? "استكشف الاشتراكات" : "Explore Subscriptions"}</span>
+          </a>
         </div>
       </div>
     `;
@@ -2152,7 +2156,7 @@ const CustomerApp = {
 document.addEventListener("click", (e) => {
   const link = e.target.closest('a[href="/subscriptions"]');
   if (link) {
-    if (window.location.protocol === "file:" || (window.location.pathname && window.location.pathname.endsWith(".html") && !window.location.hostname.includes("."))) {
+    if (window.location.protocol === "file:" || window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" || (window.location.pathname && window.location.pathname.endsWith(".html") && !window.location.hostname.includes("."))) {
       e.preventDefault();
       window.location.href = "subscriptions.html";
     }
