@@ -2,11 +2,5 @@
   "cleanUrls": true,
   "rewrites": [
     { "source": "/subscriptions", "destination": "/subscriptions.html" }
-  ],
-  "builds": [
-    {
-      "src": "**/*",
-      "use": "@vercel/static"
-    }
   ]
 }
