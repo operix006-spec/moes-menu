@@ -4316,11 +4316,10 @@
    ========================================================================== */
 .working-hours-sticky-bar {
   width: 100%;
-  padding: 8px 16px;
+  padding: 8px 12px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  justify-content: center;
   cursor: pointer;
   font-family: 'Cairo', 'Tajawal', sans-serif;
   font-size: 0.8rem;
@@ -4333,8 +4332,10 @@
 .working-hours-sticky-bar .hours-bar-info {
   display: flex;
   align-items: center;
-  gap: 9px;
-  flex: 1;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  width: 100%;
   min-width: 0;
 }
 
@@ -4346,11 +4347,10 @@
 }
 
 .working-hours-sticky-bar .hours-bar-text {
-  font-size: clamp(0.74rem, 2.9vw, 0.83rem);
+  font-size: clamp(0.74rem, 3.1vw, 0.85rem);
   font-weight: 700;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  line-height: 1.35;
   letter-spacing: -0.2px;
 }
 

@@ -2006,13 +2006,11 @@ const CustomerApp = {
     const timeRangeStr = `(${openFmt} - ${closeFmt})`;
 
     let text = "";
-    let btnText = isAr ? "أوقات العمل" : "Hours";
 
     if (status.isOpen) {
       text = isAr ? `المطبخ مفتوح الآن ${timeRangeStr}` : `Kitchen Open Now ${timeRangeStr}`;
     } else if (status.isFridayTawasi) {
       text = isAr ? "يوم الجمعة: استقبال التواصي مسبقاً فقط" : "Friday: Advance Pre-Orders Only";
-      btnText = isAr ? "التفاصيل" : "Details";
     } else {
       text = isAr ? `خارج ساعات العمل الحالية ${timeRangeStr}` : `Outside Operating Hours ${timeRangeStr}`;
     }
@@ -2022,10 +2020,6 @@ const CustomerApp = {
         <span class="hours-bar-dot"></span>
         <span class="hours-bar-text">${text}</span>
       </div>
-      <span class="hours-bar-badge">
-        <span>${btnText}</span>
-        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      </span>
     `;
   },
 
