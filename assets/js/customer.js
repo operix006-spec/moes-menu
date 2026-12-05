@@ -369,7 +369,7 @@ const CustomerApp = {
             ${favorites.slice(0, 6).map(p => `
               <div class="home-product-card" onclick="CustomerApp.openProductModal('${p.id}')">
                 <div class="home-product-img">
-                  <img src="${p.image}" alt="${CustomerApp.T(p, "name")}" loading="lazy" />
+                  <img src="${p.image || 'assets/images/logo_circle.png'}" alt="${CustomerApp.T(p, "name")}" class="${!p.image ? 'product-img-placeholder' : ''}" loading="lazy" />
                   ${p.tags && p.tags.includes('Gluten-Free') ? '<span class="home-gf-badge">GF</span>' : ''}
                 </div>
                 <div class="home-product-details">
@@ -996,7 +996,7 @@ const CustomerApp = {
       <article class="product-card ${isUnavailable ? "unavailable" : ""}" data-category="${p.category}" onclick="CustomerApp.handleCardClick('${p.id}', event)">
         <div class="product-card-img-wrap">
           ${p.isBestSeller ? `<span class="product-card-bestseller-badge">${i18n("best_seller")}</span>` : ""}
-          <img src="${p.image}" alt="${CustomerApp.T(p, "name")}" class="product-card-img" loading="lazy" />
+          <img src="${p.image || 'assets/images/logo_circle.png'}" alt="${CustomerApp.T(p, "name")}" class="product-card-img ${!p.image ? 'product-img-placeholder' : ''}" loading="lazy" />
         </div>
         <div class="product-card-content">
           <div class="product-card-top">
@@ -1496,7 +1496,7 @@ const CustomerApp = {
           ${cart.map(item => `
             <div class="cart-item-card">
               <div class="cart-item-img-wrap">
-                <img src="${item.image}" alt="${item.name}" class="cart-item-img" />
+                <img src="${item.image || 'assets/images/logo_circle.png'}" alt="${item.name}" class="cart-item-img ${!item.image ? 'product-img-placeholder' : ''}" />
               </div>
               <div class="cart-item-details">
                 <div class="cart-item-head">

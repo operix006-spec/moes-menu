@@ -1354,6 +1354,13 @@
   transition: transform var(--t-fast);
 }
 
+.product-img-placeholder {
+  object-fit: contain !important;
+  padding: 12px;
+  background-color: var(--c-cream-soft);
+  opacity: 0.92;
+}
+
 .product-card:hover .product-card-img {
   transform: scale(1.05);
 }

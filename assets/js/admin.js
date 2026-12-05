@@ -287,7 +287,7 @@ const AdminApp = {
                 <tr>
                   <td>
                     <div style="display: flex; align-items: center; gap: 10px;">
-                      <img src="${p.image}" alt="${p.name}" class="admin-prod-thumb" />
+                      <img src="${p.image || 'assets/images/logo_circle.png'}" alt="${p.name}" class="admin-prod-thumb" style="${!p.image ? 'object-fit:contain;padding:4px;background:#faf7f0;' : ''}" />
                       <div>
                         <strong>${p.name}</strong>
                         ${p.isPreOrder24h ? `<span class="badge badge-preorder" style="margin-left: 6px;">24H PRE-ORDER</span>` : ""}
@@ -365,7 +365,7 @@ const AdminApp = {
               ${products.map(p => `
                 <tr data-cat="${p.category}" data-name="${p.name.toLowerCase()}">
                   <td>
-                    <img src="${p.image}" alt="${p.name}" class="admin-prod-thumb" />
+                    <img src="${p.image || 'assets/images/logo_circle.png'}" alt="${p.name}" class="admin-prod-thumb" style="${!p.image ? 'object-fit:contain;padding:4px;background:#faf7f0;' : ''}" />
                   </td>
                   <td>
                     <div style="font-weight: 800; color: var(--c-forest);">${p.name} 🌿</div>
