@@ -840,55 +840,65 @@ const AdminApp = {
     this.renderProductBuilderModal();
   },
   
-  handleImageUpload(event, targetId = "builder-image") {
+  /**
+   * Compress an uploaded image file to crisp WebP using high-quality canvas resampling.
+   */
+  compressImageFile(file, maxDim = 1200, quality = 0.86) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onerror = () => reject(new Error("Failed to read file"));
+      reader.onload = (e) => {
+        const img = new Image();
+        img.onerror = () => reject(new Error("Invalid image file"));
+        img.onload = () => {
+          let width = img.width;
+          let height = img.height;
+
+          if (width > height) {
+            if (width > maxDim) {
+              height = Math.round(height * (maxDim / width));
+              width = maxDim;
+            }
+          } else if (height > maxDim) {
+            width = Math.round(width * (maxDim / height));
+            height = maxDim;
+          }
+
+          const canvas = document.createElement("canvas");
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext("2d");
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = "high";
+          ctx.drawImage(img, 0, 0, width, height);
+
+          const dataUrl = canvas.toDataURL("image/webp", quality);
+          const kbSize = Math.round((dataUrl.length * 3 / 4) / 1024);
+          resolve({ dataUrl, kbSize });
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+  },
+
+  async handleImageUpload(event, targetId = "builder-image") {
     const file = event.target.files[0];
     if (!file) return;
-    
+
     App.showToast("Processing image...", "info");
-    
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      const img = new Image();
-      img.onload = () => {
-        const MAX_WIDTH = 800;
-        const MAX_HEIGHT = 800;
-        let width = img.width;
-        let height = img.height;
 
-        if (width > height) {
-          if (width > MAX_WIDTH) {
-            height = Math.round(height * (MAX_WIDTH / width));
-            width = MAX_WIDTH;
-          }
-        } else {
-          if (height > MAX_HEIGHT) {
-            width = Math.round(width * (MAX_HEIGHT / height));
-            height = MAX_HEIGHT;
-          }
-        }
-
-        const canvas = document.createElement("canvas");
-        canvas.width = width;
-        canvas.height = height;
-        const ctx = canvas.getContext("2d");
-        
-        ctx.drawImage(img, 0, 0, width, height);
-
-        // Compress image to Base64 (WebP, 75% quality to preserve transparency)
-        const compressedDataUrl = canvas.toDataURL("image/webp", 0.75);
-        
-        const input = document.getElementById(targetId);
-        if (input) {
-          input.value = compressedDataUrl;
-          
-          // Show approximate new size
-          const kbSize = Math.round((compressedDataUrl.length * 3 / 4) / 1024);
-          App.showToast(`Image compressed to ~${kbSize}KB and loaded! 📸`, "success");
-        }
-      };
-      img.src = e.target.result;
-    };
-    reader.readAsDataURL(file);
+    try {
+      const { dataUrl, kbSize } = await this.compressImageFile(file, 1200, 0.86);
+      const input = document.getElementById(targetId);
+      if (input) {
+        input.value = dataUrl;
+        App.showToast(`Image compressed to ~${kbSize}KB and loaded! 📸`, "success");
+      }
+    } catch (err) {
+      console.error("Image upload compression error:", err);
+      App.showToast("Failed to process image.", "danger");
+    }
   },
 
   async saveProductFromBuilder() {
@@ -1751,63 +1761,36 @@ const AdminApp = {
     `;
   },
 
-  handleSubImageUpload(event, targetInputId) {
+  async handleSubImageUpload(event, targetInputId) {
     const file = event.target.files && event.target.files[0];
     if (!file) return;
 
     App.showToast("جاري معالجة وضغط الصورة... ⏳", "info");
 
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      const img = new Image();
-      img.onload = () => {
-        const MAX_WIDTH = 1200;
-        const MAX_HEIGHT = 1200;
-        let width = img.width;
-        let height = img.height;
+    try {
+      const { dataUrl, kbSize } = await this.compressImageFile(file, 1200, 0.86);
 
-        if (width > height) {
-          if (width > MAX_WIDTH) {
-            height = Math.round(height * (MAX_WIDTH / width));
-            width = MAX_WIDTH;
-          }
-        } else {
-          if (height > MAX_HEIGHT) {
-            width = Math.round(width * (MAX_HEIGHT / height));
-            height = MAX_HEIGHT;
-          }
-        }
+      const input = document.getElementById(targetInputId);
+      if (input) {
+        input.value = dataUrl;
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        input.dispatchEvent(new Event("change", { bubbles: true }));
+      }
 
-        const canvas = document.createElement("canvas");
-        canvas.width = width;
-        canvas.height = height;
-        const ctx = canvas.getContext("2d");
-        ctx.drawImage(img, 0, 0, width, height);
+      const preview = document.getElementById(`${targetInputId}-preview`);
+      if (preview) {
+        preview.src = dataUrl;
+        preview.style.display = "block";
+        const noImg = document.getElementById(`${targetInputId}-no-img`);
+        if (noImg) noImg.style.display = "none";
+      }
 
-        const compressedDataUrl = canvas.toDataURL("image/webp", 0.82);
-
-        const input = document.getElementById(targetInputId);
-        if (input) {
-          input.value = compressedDataUrl;
-          input.dispatchEvent(new Event("input", { bubbles: true }));
-          input.dispatchEvent(new Event("change", { bubbles: true }));
-        }
-
-        const preview = document.getElementById(`${targetInputId}-preview`);
-        if (preview) {
-          preview.src = compressedDataUrl;
-          preview.style.display = "block";
-          const noImg = document.getElementById(`${targetInputId}-no-img`);
-          if (noImg) noImg.style.display = "none";
-        }
-
-        const kbSize = Math.round((compressedDataUrl.length * 3 / 4) / 1024);
-        App.showToast(`تم تحميل وضغط الصورة بنجاح (~${kbSize}KB) 📸`, "success");
-        this.markSubDirty();
-      };
-      img.src = e.target.result;
-    };
-    reader.readAsDataURL(file);
+      App.showToast(`تم تحميل وضغط الصورة بنجاح (~${kbSize}KB) 📸`, "success");
+      this.markSubDirty();
+    } catch (err) {
+      console.error("Subscription image upload error:", err);
+      App.showToast("تعذر معالجة الصورة.", "danger");
+    }
   },
 
   clearSubImage(targetInputId) {
