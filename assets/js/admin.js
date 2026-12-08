@@ -719,7 +719,7 @@ const AdminApp = {
     if (cat !== undefined) this.currentBuilderProduct.category = cat;
     
     const img = document.getElementById("builder-image")?.value;
-    if (img !== undefined) this.currentBuilderProduct.image = img || "assets/images/zinger_burger.png";
+    if (img !== undefined) this.currentBuilderProduct.image = img.trim();
     
     const desc = document.getElementById("builder-desc")?.value;
     if (desc !== undefined) this.currentBuilderProduct.description = desc;
@@ -921,6 +921,8 @@ const AdminApp = {
     this.closeProductBuilder();
     if (res && res.error) {
       App.showToast(`Error saving product: ${res.error.message}`, "danger");
+    } else if (res && res.warning === "missing_immediate_column") {
+      App.showToast(`Saved ${name}, but run add_immediate_delivery.sql in Supabase SQL Editor so Immediate Delivery persists!`, "warning");
     } else {
       App.showToast(`Saved ${name} successfully! 🌿`, "success");
     }

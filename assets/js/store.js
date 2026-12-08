@@ -405,8 +405,10 @@ class PureBiteStore {
     
     if (window.supabaseClient) {
       let { error } = await window.supabaseClient.from('products').upsert(productData);
+      let missingImmediateCol = false;
       if (error && error.message && error.message.includes('isImmediateDelivery')) {
         console.warn("isImmediateDelivery column missing in Supabase, retrying without it:", error.message);
+        missingImmediateCol = true;
         const { isImmediateDelivery, ...safeProductData } = productData;
         const retryRes = await window.supabaseClient.from('products').upsert(safeProductData);
         if (!retryRes.error) {
@@ -420,6 +422,9 @@ class PureBiteStore {
         this.state.products = oldProducts;
         this.saveDatabase();
         return { success: false, error };
+      }
+      if (missingImmediateCol) {
+        return { success: true, warning: "missing_immediate_column", product: productData };
       }
     }
     return { success: true, product: productData };
