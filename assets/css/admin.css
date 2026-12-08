@@ -418,6 +418,108 @@ input:checked + .toggle-slider:before {
 }
 
 /* ==========================================================================
+   Menu Table Drag & Drop Reordering
+   ========================================================================== */
+.menu-order-save-bar {
+  position: sticky;
+  top: 0;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 20px;
+  background: #FFF9EC;
+  border-bottom: 1.5px solid rgba(233, 154, 22, 0.4);
+  box-shadow: 0 4px 12px rgba(6, 59, 41, 0.08);
+}
+
+.menu-order-save-info {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #7A4B00;
+}
+
+.menu-order-save-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--c-orange);
+  box-shadow: 0 0 0 3px rgba(233, 154, 22, 0.25);
+  flex-shrink: 0;
+}
+
+.menu-order-save-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.drag-order-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.drag-handle-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-xs);
+  border: 1px solid #D5DDD5;
+  background-color: #FAFBF9;
+  color: var(--c-text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  transition: all var(--t-fast);
+}
+
+.drag-handle-btn:hover {
+  background-color: var(--c-forest);
+  border-color: var(--c-forest);
+  color: #FFFFFF;
+}
+
+.drag-handle-btn:active {
+  cursor: grabbing;
+}
+
+.order-num-badge {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--c-text-muted);
+  min-width: 26px;
+}
+
+#admin-products-table tbody tr.is-dragging {
+  opacity: 0.45;
+  background-color: #FFFDF7;
+}
+
+#admin-products-table tbody tr.drag-over-top td {
+  border-top: 3px solid var(--c-orange);
+}
+
+#admin-products-table tbody tr.drag-over-bottom td {
+  border-bottom: 3px solid var(--c-orange);
+}
+
+#admin-products-table tbody tr.order-changed td:first-child {
+  background-color: #FFF9EC;
+}
+
+#admin-products-table tbody tr.order-changed .order-num-badge {
+  color: #B46900;
+}
+
+/* ==========================================================================
    Product Builder Modal Form & CMS Forms
    ========================================================================== */
 .admin-modal {

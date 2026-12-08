@@ -430,6 +430,50 @@ class PureBiteStore {
     return { success: true, product: productData };
   }
 
+  /**
+   * Batch-update ONLY the "order" column for changed products (preserves all other fields).
+   * @param {Array<{id: string, order: number}>} updates
+   */
+  async saveProductOrders(updates) {
+    if (!Array.isArray(updates) || updates.length === 0) {
+      return { success: true, count: 0 };
+    }
+
+    const oldOrders = new Map(this.state.products.map(p => [p.id, p.order]));
+    const updateMap = new Map(updates.map(u => [u.id, u.order]));
+
+    this.state.products.forEach(p => {
+      if (updateMap.has(p.id)) {
+        p.order = updateMap.get(p.id);
+      }
+    });
+    this.saveDatabase();
+
+    if (window.supabaseClient) {
+      try {
+        const results = await Promise.all(
+          updates.map(u =>
+            window.supabaseClient
+              .from('products')
+              .update({ order: u.order })
+              .eq('id', u.id)
+          )
+        );
+        const failed = results.find(r => r && r.error);
+        if (failed) throw failed.error;
+      } catch (error) {
+        console.error("Supabase batch product order update error:", error);
+        this.state.products.forEach(p => {
+          if (oldOrders.has(p.id)) p.order = oldOrders.get(p.id);
+        });
+        this.saveDatabase();
+        return { success: false, error };
+      }
+    }
+
+    return { success: true, count: updates.length };
+  }
+
   async deleteProduct(id) {
     const oldProducts = JSON.parse(JSON.stringify(this.state.products));
     this.state.products = this.state.products.filter(p => p.id !== id);

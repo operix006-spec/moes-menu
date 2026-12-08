@@ -7,6 +7,9 @@ const AdminApp = {
   activeTab: "dashboard",
   editingProductId: null,
   currentBuilderProduct: null,
+  menuSearchQuery: "",
+  menuCategoryFilter: "all",
+  _stagedOrderMap: null,
 
   init() {
     this.bindEvents();
@@ -15,6 +18,10 @@ const AdminApp = {
   bindEvents() {
     window.addEventListener("moe:data-updated", () => {
       if (window.location.hash.startsWith("#admin")) {
+        // Avoid discarding unsaved drag-and-drop order changes if a background event fires
+        if (this.activeTab === "menu" && this._stagedOrderMap && this._stagedOrderMap.size > 0) {
+          return;
+        }
         this.renderAdminView();
       }
     });
@@ -321,9 +328,23 @@ const AdminApp = {
   // 2. MENU & PRODUCT MANAGEMENT TAB
   // ==========================================================================
   renderMenuTab() {
-    const products = MoeStore.getProducts();
+    const rawProducts = MoeStore.getProducts();
+    const stagedMap = this._stagedOrderMap;
+    const products = [...rawProducts].sort((a, b) => {
+      const oa = stagedMap && stagedMap.has(a.id) ? stagedMap.get(a.id) : (a.order ?? 0);
+      const ob = stagedMap && stagedMap.has(b.id) ? stagedMap.get(b.id) : (b.order ?? 0);
+      return oa - ob;
+    });
+    const pendingCount = stagedMap
+      ? rawProducts.filter(p => stagedMap.has(p.id) && stagedMap.get(p.id) !== p.order).length
+      : 0;
     const categories = MoeStore.getCategories();
     const settings = MoeStore.getSettings();
+
+    setTimeout(() => {
+      this.filterMenuTable();
+      this.initMenuDragAndDrop();
+    }, 0);
 
     return `
       <div class="admin-panel-card">
@@ -334,12 +355,13 @@ const AdminApp = {
               id="admin-product-search" 
               class="admin-search-input" 
               placeholder="Search product name..." 
+              value="${(this.menuSearchQuery || "").replace(/"/g, "&quot;")}"
               oninput="AdminApp.filterMenuTable()"
             />
             <select id="admin-category-filter" class="admin-filter-select" onchange="AdminApp.filterMenuTable()">
-              <option value="all">All Categories</option>
+              <option value="all" ${this.menuCategoryFilter === "all" ? "selected" : ""}>All Categories</option>
               ${categories.filter(c => c.id !== "all").map(c => `
-                <option value="${c.id}">${c.name}</option>
+                <option value="${c.id}" ${this.menuCategoryFilter === c.id ? "selected" : ""}>${c.name}</option>
               `).join("")}
             </select>
           </div>
@@ -348,10 +370,23 @@ const AdminApp = {
           </button>
         </div>
 
+        <!-- Sticky Order Save Bar (Appears only when rows are dragged) -->
+        <div id="menu-order-save-bar" class="menu-order-save-bar" style="display: ${pendingCount > 0 ? "flex" : "none"};">
+          <div class="menu-order-save-info">
+            <span class="menu-order-save-dot"></span>
+            <span id="menu-order-save-msg">Unsaved order changes (${pendingCount} ${pendingCount === 1 ? "item" : "items"}) • تغييرات الترتيب غير محفوظة بعد</span>
+          </div>
+          <div class="menu-order-save-actions">
+            <button type="button" class="btn btn-outline btn-pill-sm" onclick="AdminApp.cancelMenuOrderChanges()">Cancel / إلغاء</button>
+            <button type="button" id="btn-save-menu-order" class="btn btn-primary btn-pill-sm" onclick="AdminApp.saveMenuOrder()">Save Order / حفظ الترتيب</button>
+          </div>
+        </div>
+
         <div class="admin-table-wrap">
           <table class="admin-table" id="admin-products-table">
             <thead>
               <tr>
+                <th style="width: 76px;">Order</th>
                 <th>Image</th>
                 <th>Name & Description</th>
                 <th>Category</th>
@@ -362,8 +397,23 @@ const AdminApp = {
               </tr>
             </thead>
             <tbody>
-              ${products.map(p => `
-                <tr data-cat="${p.category}" data-name="${p.name.toLowerCase()}">
+              ${products.map(p => {
+                const effOrder = stagedMap && stagedMap.has(p.id) ? stagedMap.get(p.id) : p.order;
+                const isChanged = stagedMap && stagedMap.has(p.id) && stagedMap.get(p.id) !== p.order;
+                return `
+                <tr data-id="${p.id}" data-cat="${p.category}" data-name="${(p.name || "").toLowerCase()} ${(p.name_ar || "").toLowerCase()}" class="${isChanged ? "order-changed" : ""}">
+                  <td>
+                    <div class="drag-order-cell">
+                      <button type="button" class="drag-handle-btn" title="Drag to reorder / اسحب للترتيب" aria-label="Drag ${p.name} to reorder">
+                        <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true">
+                          <circle cx="5" cy="3.5" r="1.3"/><circle cx="11" cy="3.5" r="1.3"/>
+                          <circle cx="5" cy="8" r="1.3"/><circle cx="11" cy="8" r="1.3"/>
+                          <circle cx="5" cy="12.5" r="1.3"/><circle cx="11" cy="12.5" r="1.3"/>
+                        </svg>
+                      </button>
+                      <span class="order-num-badge">#${effOrder ?? 0}</span>
+                    </div>
+                  </td>
                   <td>
                     <img src="${p.image || 'assets/images/logo_circle.png'}" alt="${p.name}" class="admin-prod-thumb" style="${!p.image ? 'object-fit:contain;padding:4px;background:#faf7f0;' : ''}" />
                   </td>
@@ -393,14 +443,13 @@ const AdminApp = {
                   </td>
                   <td>
                     <div class="action-btns-group">
-                      <button class="btn-action-icon" onclick="AdminApp.moveProduct('${p.id}', -1)" title="Move Up">⬆️</button>
-                      <button class="btn-action-icon" onclick="AdminApp.moveProduct('${p.id}', 1)" title="Move Down">⬇️</button>
                       <button class="btn-action-icon" onclick="AdminApp.openProductBuilder('${p.id}')" title="Edit Product">✏️</button>
                       <button class="btn-action-icon delete" onclick="AdminApp.deleteProductPrompt('${p.id}')" title="Delete Product">🗑️</button>
                     </div>
                   </td>
                 </tr>
-              `).join("")}
+              `;
+              }).join("")}
             </tbody>
           </table>
         </div>
@@ -409,8 +458,13 @@ const AdminApp = {
   },
 
   filterMenuTable() {
-    const searchVal = (document.getElementById("admin-product-search")?.value || "").toLowerCase();
-    const catVal = document.getElementById("admin-category-filter")?.value || "all";
+    const searchEl = document.getElementById("admin-product-search");
+    const catEl = document.getElementById("admin-category-filter");
+    const searchVal = (searchEl?.value || "").toLowerCase();
+    const catVal = catEl?.value || "all";
+
+    this.menuSearchQuery = searchEl?.value || "";
+    this.menuCategoryFilter = catVal;
 
     const rows = document.querySelectorAll("#admin-products-table tbody tr");
     rows.forEach(r => {
@@ -452,36 +506,223 @@ const AdminApp = {
     );
   },
 
-  moveProduct(productId, dir) {
-    const catVal = document.getElementById("admin-category-filter")?.value || "all";
-    const products = MoeStore.getProducts(catVal);
-    
-    const idx = products.findIndex(p => p.id === productId);
-    if (idx === -1 || (dir === -1 && idx === 0) || (dir === 1 && idx === products.length - 1)) return;
-    
-    // Swap in the local array
-    const targetIdx = idx + dir;
-    const temp = products[idx];
-    products[idx] = products[targetIdx];
-    products[targetIdx] = temp;
-    
-    // Reassign strict sequential orders to the entire visible list to guarantee no duplicates
-    // and save them all to Supabase.
-    products.forEach((p, i) => {
-      p.order = i;
-      MoeStore.saveProduct(p);
-    });
-    
-    this.renderMenuTab();
-    
-    // Restore the filter state after re-render
-    setTimeout(() => {
-      const filter = document.getElementById("admin-category-filter");
-      if (filter) {
-        filter.value = catVal;
-        this.filterMenuTable();
+  initMenuDragAndDrop() {
+    const tbody = document.querySelector("#admin-products-table tbody");
+    if (!tbody || tbody.dataset.dndBound === "1") return;
+    tbody.dataset.dndBound = "1";
+
+    let dragRow = null;
+    let insertBeforeTarget = true;
+
+    const clearDropIndicators = () => {
+      tbody.querySelectorAll("tr.drag-over-top, tr.drag-over-bottom").forEach(r => {
+        r.classList.remove("drag-over-top", "drag-over-bottom");
+      });
+    };
+
+    // Enable native drag ONLY when starting from the drag handle grip
+    tbody.addEventListener("mousedown", (e) => {
+      const handle = e.target.closest(".drag-handle-btn");
+      const row = e.target.closest("tr[data-id]");
+      if (handle && row) {
+        row.setAttribute("draggable", "true");
       }
-    }, 10);
+    });
+
+    if (!this._dragMouseupBound) {
+      this._dragMouseupBound = true;
+      document.addEventListener("mouseup", () => {
+        document.querySelectorAll("#admin-products-table tbody tr[draggable='true']").forEach(r => {
+          r.removeAttribute("draggable");
+        });
+      });
+    }
+
+    tbody.addEventListener("dragstart", (e) => {
+      const row = e.target.closest("tr[data-id]");
+      if (!row || row.getAttribute("draggable") !== "true") {
+        e.preventDefault();
+        return;
+      }
+      dragRow = row;
+      row.classList.add("is-dragging");
+      if (e.dataTransfer) {
+        e.dataTransfer.effectAllowed = "move";
+        e.dataTransfer.setData("text/plain", row.dataset.id || "");
+      }
+    });
+
+    tbody.addEventListener("dragover", (e) => {
+      if (!dragRow) return;
+      e.preventDefault();
+      if (e.dataTransfer) e.dataTransfer.dropEffect = "move";
+
+      const targetRow = e.target.closest("tr[data-id]");
+      clearDropIndicators();
+      if (!targetRow || targetRow === dragRow || targetRow.style.display === "none") return;
+
+      const rect = targetRow.getBoundingClientRect();
+      insertBeforeTarget = e.clientY < rect.top + rect.height / 2;
+      targetRow.classList.add(insertBeforeTarget ? "drag-over-top" : "drag-over-bottom");
+    });
+
+    tbody.addEventListener("drop", (e) => {
+      if (!dragRow) return;
+      e.preventDefault();
+      const targetRow = e.target.closest("tr[data-id]");
+      clearDropIndicators();
+
+      if (targetRow && targetRow !== dragRow && targetRow.style.display !== "none") {
+        if (insertBeforeTarget) {
+          tbody.insertBefore(dragRow, targetRow);
+        } else {
+          tbody.insertBefore(dragRow, targetRow.nextSibling);
+        }
+        this.onMenuRowsReordered();
+      }
+    });
+
+    tbody.addEventListener("dragend", () => {
+      if (dragRow) {
+        dragRow.classList.remove("is-dragging");
+        dragRow.removeAttribute("draggable");
+        dragRow = null;
+      }
+      clearDropIndicators();
+    });
+
+    // Touch support for tablets & phones when grabbing .drag-handle-btn
+    let touchDragRow = null;
+
+    tbody.addEventListener("touchstart", (e) => {
+      const handle = e.target.closest(".drag-handle-btn");
+      if (!handle) return;
+      const row = handle.closest("tr[data-id]");
+      if (!row) return;
+      touchDragRow = row;
+      touchDragRow.classList.add("is-dragging");
+    }, { passive: true });
+
+    tbody.addEventListener("touchmove", (e) => {
+      if (!touchDragRow || !e.touches || !e.touches[0]) return;
+      e.preventDefault();
+      const touch = e.touches[0];
+
+      // Gentle viewport auto-scroll near edges
+      if (touch.clientY < 80) window.scrollBy(0, -10);
+      else if (touch.clientY > window.innerHeight - 80) window.scrollBy(0, 10);
+
+      const hovered = document.elementFromPoint(touch.clientX, touch.clientY)?.closest("tr[data-id]");
+      if (hovered && hovered !== touchDragRow && hovered.parentElement === tbody && hovered.style.display !== "none") {
+        const rect = hovered.getBoundingClientRect();
+        if (touch.clientY < rect.top + rect.height / 2) {
+          tbody.insertBefore(touchDragRow, hovered);
+        } else {
+          tbody.insertBefore(touchDragRow, hovered.nextSibling);
+        }
+      }
+    }, { passive: false });
+
+    const finishTouchDrag = () => {
+      if (!touchDragRow) return;
+      touchDragRow.classList.remove("is-dragging");
+      touchDragRow = null;
+      this.onMenuRowsReordered();
+    };
+
+    tbody.addEventListener("touchend", finishTouchDrag);
+    tbody.addEventListener("touchcancel", finishTouchDrag);
+  },
+
+  onMenuRowsReordered() {
+    const tbody = document.querySelector("#admin-products-table tbody");
+    if (!tbody) return;
+
+    const allProducts = MoeStore.getProducts();
+    const productById = new Map(allProducts.map(p => [p.id, p]));
+    if (!this._stagedOrderMap) {
+      this._stagedOrderMap = new Map();
+    }
+
+    const visibleRows = [...tbody.querySelectorAll("tr[data-id]")].filter(r => r.style.display !== "none");
+    if (visibleRows.length < 2) return;
+
+    // Preserve the exact numeric slots occupied by the currently visible rows
+    // so reordering inside a filtered category never shifts items above/below other categories.
+    const slotPool = visibleRows.map((r, idx) => {
+      const id = r.dataset.id;
+      if (this._stagedOrderMap.has(id)) return this._stagedOrderMap.get(id);
+      const prod = productById.get(id);
+      return typeof prod?.order === "number" ? prod.order : idx + 1;
+    }).sort((a, b) => a - b);
+
+    // Ensure strictly ascending slots in case legacy rows shared an identical order number
+    for (let i = 1; i < slotPool.length; i++) {
+      if (slotPool[i] <= slotPool[i - 1]) {
+        slotPool[i] = slotPool[i - 1] + 1;
+      }
+    }
+
+    visibleRows.forEach((row, i) => {
+      const id = row.dataset.id;
+      const newOrder = slotPool[i];
+      const origOrder = productById.get(id)?.order;
+      this._stagedOrderMap.set(id, newOrder);
+
+      const badge = row.querySelector(".order-num-badge");
+      if (badge) badge.textContent = `#${newOrder}`;
+      row.classList.toggle("order-changed", newOrder !== origOrder);
+    });
+
+    const changedCount = allProducts.filter(
+      p => this._stagedOrderMap.has(p.id) && this._stagedOrderMap.get(p.id) !== p.order
+    ).length;
+
+    const bar = document.getElementById("menu-order-save-bar");
+    const msg = document.getElementById("menu-order-save-msg");
+    if (bar && msg) {
+      bar.style.display = changedCount > 0 ? "flex" : "none";
+      msg.textContent = `Unsaved order changes (${changedCount} ${changedCount === 1 ? "item" : "items"}) • تغييرات الترتيب غير محفوظة بعد`;
+    }
+  },
+
+  async saveMenuOrder() {
+    if (!this._stagedOrderMap) return;
+    const allProducts = MoeStore.getProducts();
+    const updates = allProducts
+      .filter(p => this._stagedOrderMap.has(p.id) && this._stagedOrderMap.get(p.id) !== p.order)
+      .map(p => ({ id: p.id, order: this._stagedOrderMap.get(p.id) }));
+
+    if (updates.length === 0) {
+      this._stagedOrderMap = null;
+      this.renderAdminView();
+      return;
+    }
+
+    const saveBtn = document.getElementById("btn-save-menu-order");
+    if (saveBtn) {
+      saveBtn.disabled = true;
+      saveBtn.textContent = "Saving... جاري الحفظ";
+    }
+
+    const res = await MoeStore.saveProductOrders(updates);
+    if (res && res.success) {
+      this._stagedOrderMap = null;
+      App.showToast(`Menu order saved (${updates.length} items updated)! ✅`, "success");
+      this.renderAdminView();
+    } else {
+      if (saveBtn) {
+        saveBtn.disabled = false;
+        saveBtn.textContent = "Save Order / حفظ الترتيب";
+      }
+      App.showToast(`Failed to save menu order: ${res?.error?.message || "Unknown error"}`, "danger");
+    }
+  },
+
+  cancelMenuOrderChanges() {
+    this._stagedOrderMap = null;
+    this.renderAdminView();
+    App.showToast("Reverted unsaved order changes.", "info");
   },
 
   // ==========================================================================
