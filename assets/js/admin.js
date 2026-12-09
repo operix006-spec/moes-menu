@@ -1881,10 +1881,10 @@ const AdminApp = {
     const hoursCfg = MoeStore.getWorkingHoursConfig ? MoeStore.getWorkingHoursConfig() : {
       enabled: true,
       openTime: "10:00",
-      closeTime: "19:00",
+      closeTime: "21:00",
       fridayMode: "tawasi_only",
-      messageAr: "أهلاً وسهلاً بكم في مطبخ Moe’s PureBite الخالي من الجلوتين .\n\nأوقات عملنا الحاليه من السبت إلى الخميس من الساعه ١٠ صباحا ولغاية 7 مساء .. ويوم الجمعة للتواصي فقط قبل بيوم.\n\nللطلبات والاستفسارات، يرجى الاتصال أو التواصل عبر واتساب على الرقم: ٠٧٩٢٥١٢٢٢١",
-      messageEn: "Welcome to Moe's PureBite 100% Gluten-Free Kitchen.\n\nOur current operating hours are Saturday to Thursday, 10:00 AM to 7:00 PM. Fridays are dedicated to advance pre-orders only (1 day prior).\n\nFor inquiries and orders, please call or WhatsApp us at: 079-251-2221"
+      messageAr: "أهلاً وسهلاً بكم في مطبخ Moe’s PureBite الخالي من الجلوتين .\n\nنحن خارج اوقات العمل، سيتم الرد على طلباتكم واستفساراتكم في اوقات العمل. أوقات عملنا الحاليه من السبت إلى الخميس من الساعه ١٠ صباحا ولغاية 9 مساء .. ويوم الجمعة للتواصي فقط قبل بيوم.\n\nللطلبات والاستفسارات، يرجى الاتصال أو التواصل عبر واتساب على الرقم: ٠٧٩٢٥١٢٢٢١",
+      messageEn: "Welcome to Moe's PureBite 100% Gluten-Free Kitchen.\n\nOur current operating hours are Saturday to Thursday, 10:00 AM to 9:00 PM. Fridays are dedicated to advance pre-orders only (1 day prior).\n\nFor inquiries and orders, please call or WhatsApp us at: 079-251-2221"
     };
 
     return `
@@ -1954,7 +1954,7 @@ const AdminApp = {
               </div>
               <div class="admin-form-group">
                 <label class="admin-form-label">Sat – Thu Close Time (وقت إغلاق المطبخ)</label>
-                <input type="time" id="settings-hours-close" class="admin-form-input" value="${hoursCfg.closeTime || '19:00'}" />
+                <input type="time" id="settings-hours-close" class="admin-form-input" value="${hoursCfg.closeTime || '21:00'}" />
               </div>
               <div class="admin-form-group">
                 <label class="admin-form-label">Friday Policy (نظام يوم الجمعة)</label>
@@ -3599,7 +3599,7 @@ const AdminApp = {
   async saveSettings() {
     const hoursEnabled = document.getElementById("settings-hours-enabled")?.checked ?? true;
     const hoursOpen = document.getElementById("settings-hours-open")?.value.trim() || "10:00";
-    const hoursClose = document.getElementById("settings-hours-close")?.value.trim() || "19:00";
+    const hoursClose = document.getElementById("settings-hours-close")?.value.trim() || "21:00";
     const fridayMode = document.getElementById("settings-hours-friday")?.value || "tawasi_only";
     const messageAr = document.getElementById("settings-hours-msg-ar")?.value.trim();
     const messageEn = document.getElementById("settings-hours-msg-en")?.value.trim();

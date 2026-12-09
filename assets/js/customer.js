@@ -582,11 +582,31 @@ const CustomerApp = {
   getJordanDate() {
     const now = new Date();
     try {
-      return new Date(now.toLocaleString("en-US", { timeZone: "Asia/Amman" }));
-    } catch (e) {
-      const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
-      return new Date(utc + (3 * 3600000));
-    }
+      // Build parts explicitly so WebKit / in-app browsers (e.g. Facebook/Instagram)
+      // never fail on locale string re-parsing (e.g. narrow spaces or non-US separators).
+      const dtf = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Asia/Amman",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      });
+      const parts = {};
+      dtf.formatToParts(now).forEach(p => {
+        if (p.type !== "literal") parts[p.type] = parseInt(p.value, 10);
+      });
+      const hr = (parts.hour === 24) ? 0 : parts.hour;
+      const jordan = new Date(parts.year, parts.month - 1, parts.day, hr, parts.minute, parts.second);
+      if (!isNaN(jordan.getTime())) {
+        return jordan;
+      }
+    } catch (e) {}
+
+    const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+    return new Date(utc + (3 * 3600000));
   },
 
   scheduleMidnightRefresh() {
@@ -1926,7 +1946,7 @@ const CustomerApp = {
       : {
           enabled: true,
           openTime: "10:00",
-          closeTime: "19:00",
+          closeTime: "21:00",
           fridayMode: "tawasi_only"
         };
 
@@ -1935,7 +1955,7 @@ const CustomerApp = {
     const currentMin = jNow.getHours() * 60 + jNow.getMinutes();
 
     const [openH, openM] = (config.openTime || "10:00").split(":").map(n => parseInt(n, 10) || 0);
-    const [closeH, closeM] = (config.closeTime || "19:00").split(":").map(n => parseInt(n, 10) || 0);
+    const [closeH, closeM] = (config.closeTime || "21:00").split(":").map(n => parseInt(n, 10) || 0);
     const openMin = openH * 60 + openM;
     const closeMin = closeH * 60 + closeM;
 
@@ -2002,7 +2022,7 @@ const CustomerApp = {
     bar.style.display = "flex";
 
     const openFmt = this.formatTime12h(status.config?.openTime || "10:00", isAr);
-    const closeFmt = this.formatTime12h(status.config?.closeTime || "19:00", isAr);
+    const closeFmt = this.formatTime12h(status.config?.closeTime || "21:00", isAr);
     const timeRangeStr = `(${openFmt} - ${closeFmt})`;
 
     let text = "";
@@ -2028,11 +2048,25 @@ const CustomerApp = {
   },
 
   checkAndShowWorkingHoursModal() {
-    const status = this.getKitchenWorkingStatus();
-    if (!status.enabled) return;
+    if (this._hoursModalTimer) {
+      clearTimeout(this._hoursModalTimer);
+      this._hoursModalTimer = null;
+    }
 
-    // Only show auto-popup when outside working hours (closed or Friday tawasi)
-    if (status.isOpen) return;
+    // Never evaluate auto-popup on stale localStorage/defaults before live Supabase load or timeout completes
+    if (typeof MoeStore !== "undefined" && !MoeStore.isLoaded) return;
+
+    const status = this.getKitchenWorkingStatus();
+    if (!status.enabled || status.isOpen) {
+      // If fresh remote data just arrived and confirms kitchen is actually open, dismiss any auto-opened popup
+      if (this._hoursModalIsAuto && document.getElementById("working-hours-modal-overlay")) {
+        this.closeWorkingHoursModal();
+        try {
+          sessionStorage.removeItem("moe_hours_modal_seen");
+        } catch (e) {}
+      }
+      return;
+    }
 
     // Show once per session so it never annoys the user ("ما يعجق اشي")
     try {
@@ -2040,7 +2074,13 @@ const CustomerApp = {
     } catch (e) {}
 
     // Delay slightly for smooth page entrance
-    setTimeout(() => {
+    this._hoursModalTimer = setTimeout(() => {
+      this._hoursModalTimer = null;
+      const latestStatus = this.getKitchenWorkingStatus();
+      if (!latestStatus.enabled || latestStatus.isOpen) return;
+      try {
+        if (sessionStorage.getItem("moe_hours_modal_seen")) return;
+      } catch (e) {}
       // Re-verify route in case user already navigated
       if (App.currentRoute === "menu" || App.currentRoute === "home") {
         this.openWorkingHoursModal(true);
@@ -2049,16 +2089,20 @@ const CustomerApp = {
   },
 
   openWorkingHoursModal(isAuto = false) {
+    const isAr = (typeof MoeStore !== "undefined" && MoeStore.getLang) ? MoeStore.getLang() === "ar" : true;
+    const settings = MoeStore.getSettings();
+    const config = MoeStore.getWorkingHoursConfig();
+    const status = this.getKitchenWorkingStatus();
+
+    // Never auto-popup while the kitchen is actually open
+    if (isAuto && (!status.enabled || status.isOpen)) return;
+
+    this._hoursModalIsAuto = !!isAuto;
     if (isAuto) {
       try {
         sessionStorage.setItem("moe_hours_modal_seen", "1");
       } catch (e) {}
     }
-
-    const isAr = (typeof MoeStore !== "undefined" && MoeStore.getLang) ? MoeStore.getLang() === "ar" : true;
-    const settings = MoeStore.getSettings();
-    const config = MoeStore.getWorkingHoursConfig();
-    const status = this.getKitchenWorkingStatus();
 
     let existingModal = document.getElementById("working-hours-modal-overlay");
     if (existingModal) existingModal.remove();
@@ -2066,8 +2110,8 @@ const CustomerApp = {
     const rawWa = (settings.whatsappNumber || "962792512221").replace(/[^0-9]/g, "");
     const dispPhone = (settings.phoneDisplay && settings.phoneDisplay !== "undefined") ? settings.phoneDisplay : "079-251-2221";
 
-    const defaultMsgAr = `أهلاً وسهلاً بكم في مطبخ Moe’s PureBite الخالي من الجلوتين .\n\nأوقات عملنا الحاليه من السبت إلى الخميس من الساعه ١٠ صباحا ولغاية 7 مساء .. ويوم الجمعة للتواصي فقط قبل بيوم.\n\nللطلبات والاستفسارات، يرجى الاتصال أو التواصل عبر واتساب على الرقم: ٠٧٩٢٥١٢٢٢١`;
-    const defaultMsgEn = `Welcome to Moe’s PureBite 100% Gluten-Free Kitchen.\n\nOur current operating hours are Saturday to Thursday from 10:00 AM to 7:00 PM. Fridays are dedicated to advance pre-orders only (1 day prior).\n\nFor inquiries and orders, please call or WhatsApp us at: 079-251-2221`;
+    const defaultMsgAr = `أهلاً وسهلاً بكم في مطبخ Moe’s PureBite الخالي من الجلوتين .\n\nنحن خارج اوقات العمل، سيتم الرد على طلباتكم واستفساراتكم في اوقات العمل. أوقات عملنا الحاليه من السبت إلى الخميس من الساعه ١٠ صباحا ولغاية 9 مساء .. ويوم الجمعة للتواصي فقط قبل بيوم.\n\nللطلبات والاستفسارات، يرجى الاتصال أو التواصل عبر واتساب على الرقم: ٠٧٩٢٥١٢٢٢١`;
+    const defaultMsgEn = `Welcome to Moe’s PureBite 100% Gluten-Free Kitchen.\n\nOur current operating hours are Saturday to Thursday from 10:00 AM to 9:00 PM. Fridays are dedicated to advance pre-orders only (1 day prior).\n\nFor inquiries and orders, please call or WhatsApp us at: 079-251-2221`;
 
     const noteText = isAr ? (config.messageAr || defaultMsgAr) : (config.messageEn || defaultMsgEn);
     const paragraphsHtml = noteText.split("\n\n").map(p => `<p class="hours-modal-p">${p.replace(/\n/g, "<br/>")}</p>`).join("");
@@ -2134,6 +2178,7 @@ const CustomerApp = {
   },
 
   closeWorkingHoursModal(browseMenu = false) {
+    this._hoursModalIsAuto = false;
     const overlay = document.getElementById("working-hours-modal-overlay");
     if (overlay) {
       overlay.classList.remove("active");
