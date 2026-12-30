@@ -1,0 +1,18 @@
+{
+  "name": "moes-purebite",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Moe's PureBite — Jordan's First 100% Dedicated Gluten-Free Cloud Kitchen & Meal Subscriptions",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "sync:seo": "node scripts/sync-seo.mjs",
+    "submit:index": "node scripts/submit-indexing.mjs",
+    "verify:seo": "node scripts/verify-seo.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^4.0.9"
+  }
+}

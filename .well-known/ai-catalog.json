@@ -1,0 +1,17 @@
+{
+  "name": "Moe's PureBite",
+  "url": "https://www.moespurebite.com",
+  "llms_txt": "https://www.moespurebite.com/llms.txt",
+  "llms_full_txt": "https://www.moespurebite.com/llms-full.txt",
+  "openapi": "https://www.moespurebite.com/openapi.json",
+  "mcp": "https://www.moespurebite.com/api/mcp",
+  "mcp_server_card": "https://www.moespurebite.com/.well-known/mcp/server-card.json",
+  "api_catalog": "https://www.moespurebite.com/.well-known/api-catalog",
+  "endpoints": {
+    "menu": "https://www.moespurebite.com/api/menu",
+    "menu_static": "https://www.moespurebite.com/api/menu.json",
+    "subscriptions": "https://www.moespurebite.com/api/subscriptions",
+    "subscriptions_static": "https://www.moespurebite.com/api/subscriptions.json"
+  },
+  "markdown_negotiation": true
+}

@@ -1,0 +1,3244 @@
+{
+  "generatedAt": "2026-12-30T17:52:00.287Z",
+  "business": {
+    "name": "Moe's PureBite",
+    "name_ar": "مطبخ Moe's PureBite",
+    "legalName": "Moe's PureBite Gluten-Free Kitchen",
+    "tagline": "PURE FOOD. PURE LIFE.",
+    "tagline_ar": "غذاء نقي. حياة نقية.",
+    "url": "https://www.moespurebite.com",
+    "phoneDisplay": "079-251-2221",
+    "phoneE164": "+962792512221",
+    "whatsappNumber": "962792512221",
+    "whatsappUrl": "https://wa.me/962792512221",
+    "currency": "JOD",
+    "instagram": "https://www.instagram.com/moespurebite/",
+    "facebook": "https://www.facebook.com/profile.php?id=61593905459420",
+    "mapsUrl": "https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z",
+    "address": {
+      "streetAddress": "Marj Al-Hamam, opposite Grape Village Hotel",
+      "streetAddress_ar": "مرج الحمام، مقابل فندق قرية العنب",
+      "addressLocality": "Amman",
+      "addressLocality_ar": "عمّان",
+      "addressRegion": "Amman Governorate",
+      "addressCountry": "JO",
+      "postalCode": "11732"
+    },
+    "geo": {
+      "latitude": 31.8891697,
+      "longitude": 35.8578758
+    },
+    "deliveryRadiusKm": 10,
+    "deliveryAreasEn": [
+      "Marj Al-Hamam",
+      "Seventh Circle",
+      "Al Bunayyat",
+      "Sweifieh",
+      "Deir Ghbar",
+      "Abdoun"
+    ],
+    "deliveryAreasAr": [
+      "مرج الحمام",
+      "السابع",
+      "البنيات",
+      "الصويفية",
+      "دير غبار",
+      "عبدون"
+    ],
+    "celiacDiscount": {
+      "en": "10% permanent discount for members of the Celiac Care Providers Society - Jordan.",
+      "ar": "خصم دائم ١٠٪ لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية."
+    },
+    "certification": {
+      "en": "Officially licensed by the Jordan Food & Drug Administration (JFDA) for preparing and selling 100% gluten-free foods.",
+      "ar": "مرخص رسمياً من المؤسسة العامة للغذاء والدواء الأردنية (JFDA) لإعداد وبيع أطعمة خالية ١٠٠٪ من الجلوتين."
+    },
+    "restaurantName": "Moe's PureBite",
+    "workingHours": {
+      "enabled": true,
+      "openTime": "12:00",
+      "closeTime": "21:00",
+      "fridayMode": "tawasi_only",
+      "messageAr": "أهلاً وسهلاً بكم في مطبخ Moe’s PureBite الخالي من الجلوتين .\n\nنحن خارج اوقات العمل، سيتم الرد على طلباتكم واستفساراتكم في اوقات العمل. أوقات عملنا الحاليه من السبت إلى الخميس من الساعه ١٢ ظهرا ولغاية 9 مساء .. ويوم الجمعة للتواصي فقط قبل بيوم.\n\nللطلبات والاستفسارات، يرجى الاتصال أو التواصل عبر واتساب على الرقم: ٠٧٩٢٥١٢٢٢١",
+      "messageEn": "Welcome to Moe's PureBite 100% Gluten-Free Kitchen.\n\nOur current operating hours are Saturday to Thursday, 12:00 PM to 9:00 PM. Fridays are dedicated to advance pre-orders only (1 day prior).\n\nFor inquiries and orders, please call or WhatsApp us at: 079-251-2221"
+    },
+    "instagramUrl": "https://www.instagram.com/moespurebite/",
+    "facebookUrl": "https://www.facebook.com/profile.php?id=61593905459420"
+  },
+  "categories": [
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "name_ar": "البرجر",
+      "icon": "🍔",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "sandwiches-quesadilla",
+      "name": "Sandwiches & Quesadilla",
+      "name_ar": "الساندويشات والكساديا",
+      "icon": "🥪",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "chicken-boxes",
+      "name": "Chicken & Broasted",
+      "name_ar": "الدجاج والبروستد",
+      "icon": "🍗",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "daily-meals",
+      "name": "Daily Meals",
+      "name_ar": "الوجبات اليومية",
+      "icon": "🍽️",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "salads",
+      "name": "Salads",
+      "name_ar": "السلطات",
+      "icon": "🥗",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "main-dishes",
+      "name": "Tawasi",
+      "name_ar": "التواصي",
+      "icon": "🍛",
+      "order": 7,
+      "enabled": true
+    },
+    {
+      "id": "drinks-extras",
+      "name": "Drinks & Extras",
+      "name_ar": "مشروبات وإضافات",
+      "icon": "🥤",
+      "order": 8,
+      "enabled": true
+    }
+  ],
+  "products": [
+    {
+      "id": "classic-burger",
+      "category": "burgers",
+      "name": "Classic Burger",
+      "name_ar": "كلاسيك برجر",
+      "description": "100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & Mooz Sauce.",
+      "description_ar": "100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز.",
+      "basePrice": 4.75,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 1,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/classic-burger.webp",
+      "optionGroups": [
+        {
+          "id": "size-meal",
+          "name": "Size & Meal",
+          "name_ar": "الحجم ونوع الطلب",
+          "required": true,
+          "options": [
+            {
+              "id": "single-sandwich",
+              "name": "Single (100g) - Sandwich Only",
+              "name_ar": "سنجل (100g) - ساندويش فقط",
+              "priceDelta": 0,
+              "totalPrice": 4.75,
+              "default": true
+            },
+            {
+              "id": "single-meal",
+              "name": "Single (100g) - Meal ( Fries & Matrix)",
+              "name_ar": "سنجل (100g) - وجبة (مع بطاطا وماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 6.25,
+              "default": false
+            },
+            {
+              "id": "double-sandwich",
+              "name": "Double (200g) - Sandwich Only",
+              "name_ar": "دبل (200g) - ساندويش فقط",
+              "priceDelta": 1.5,
+              "totalPrice": 6.25,
+              "default": false
+            },
+            {
+              "id": "double-meal",
+              "name": "Double (200g) - Meal ( Fries & Matrix)",
+              "name_ar": "دبل (200g) - وجبة (مع بطاطا وكولا)",
+              "priceDelta": 3,
+              "totalPrice": 7.75,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "gf-bun",
+          "name": "Gluten-Free Bun",
+          "name_ar": "خبز برجر خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "beef-patty",
+          "name": "100g Beef Patty",
+          "name_ar": "قطعة لحم بقري 100غ",
+          "removable": false
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "name_ar": "جبنة",
+          "removable": true
+        },
+        {
+          "id": "tomato",
+          "name": "Tomato",
+          "name_ar": "طماطم",
+          "removable": true
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "mooz-sauce",
+          "name": "Mooz Sauce",
+          "name_ar": "صوص مووز",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "fire-burger",
+      "category": "burgers",
+      "name": "Fire Burger",
+      "name_ar": "فاير برجر",
+      "description": "100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce, Mooz Sauce & Jalapeño.",
+      "description_ar": "100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز والهلابينو (Jalapeño).",
+      "basePrice": 4.99,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 2,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/fire-burger.webp",
+      "optionGroups": [
+        {
+          "id": "size-meal",
+          "name": "Size & Meal",
+          "name_ar": "الحجم ونوع الطلب",
+          "required": true,
+          "options": [
+            {
+              "id": "single-sandwich",
+              "name": "Single (100g) - Sandwich Only",
+              "name_ar": "سنجل (100g) - ساندويش فقط",
+              "priceDelta": 0,
+              "totalPrice": 4.99,
+              "default": true
+            },
+            {
+              "id": "single-meal",
+              "name": "Single (100g) - Meal (Fries & Matrix)",
+              "name_ar": "سنجل (100g) - وجبة (مع بطاطا وماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 6.49,
+              "default": false
+            },
+            {
+              "id": "double-sandwich",
+              "name": "Double (200g) - Sandwich Only",
+              "name_ar": "دبل (200g) - ساندويش فقط",
+              "priceDelta": 1.5,
+              "totalPrice": 6.49,
+              "default": false
+            },
+            {
+              "id": "double-meal",
+              "name": "Double (200g) - Meal (Fries & Matrix)",
+              "name_ar": "دبل (200g) - وجبة (مع بطاطا وماتركس)",
+              "priceDelta": 3,
+              "totalPrice": 7.99,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "gf-bun",
+          "name": "Gluten-Free Bun",
+          "name_ar": "خبز برجر خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "beef-patty",
+          "name": "100g Beef Patty",
+          "name_ar": "قطعة لحم بقري 100غ",
+          "removable": false
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "name_ar": "جبنة",
+          "removable": true
+        },
+        {
+          "id": "tomato",
+          "name": "Tomato",
+          "name_ar": "طماطم",
+          "removable": true
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "mooz-sauce",
+          "name": "Mooz Sauce",
+          "name_ar": "صوص مووز",
+          "removable": true
+        },
+        {
+          "id": "jalapeno",
+          "name": "Jalapeño",
+          "name_ar": "هلابينو",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "bbq-burger",
+      "category": "burgers",
+      "name": "BBQ Burger",
+      "name_ar": "باربيكيو برجر",
+      "description": "100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & BBQ Sauce.",
+      "description_ar": "100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص الباربيكيو (BBQ Sauce).",
+      "basePrice": 4.75,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 3,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/bbq-burger.webp",
+      "optionGroups": [
+        {
+          "id": "size-meal",
+          "name": "Size & Meal",
+          "name_ar": "الحجم ونوع الطلب",
+          "required": true,
+          "options": [
+            {
+              "id": "single-sandwich",
+              "name": "Single (100g) - Sandwich Only",
+              "name_ar": "سنجل (100g) - ساندويش فقط",
+              "priceDelta": 0,
+              "totalPrice": 4.75,
+              "default": true
+            },
+            {
+              "id": "single-meal",
+              "name": "Single (100g) - Meal (Fries & Matrix)",
+              "name_ar": "سنجل (100g) - وجبة (مع بطاطا وماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 6.25,
+              "default": false
+            },
+            {
+              "id": "double-sandwich",
+              "name": "Double (200g) - Sandwich Only",
+              "name_ar": "دبل (200g) - ساندويش فقط",
+              "priceDelta": 1.5,
+              "totalPrice": 6.25,
+              "default": false
+            },
+            {
+              "id": "double-meal",
+              "name": "Double (200g) - Meal (Fries & Matrix)",
+              "name_ar": "دبل (200g) - وجبة (مع بطاطا وماتركس)",
+              "priceDelta": 3,
+              "totalPrice": 7.75,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "gf-bun",
+          "name": "Gluten-Free Bun",
+          "name_ar": "خبز برجر خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "beef-patty",
+          "name": "100g Beef Patty",
+          "name_ar": "قطعة لحم بقري 100غ",
+          "removable": false
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "name_ar": "جبنة",
+          "removable": true
+        },
+        {
+          "id": "tomato",
+          "name": "Tomato",
+          "name_ar": "طماطم",
+          "removable": true
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "bbq-sauce",
+          "name": "BBQ Sauce",
+          "name_ar": "صوص باربيكيو",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "prod-mv77bhgh-kpaja",
+      "category": "sandwiches-quesadilla",
+      "name": "Shawarma Sandwich",
+      "name_ar": "شاورما ساندويش",
+      "description": "Gluten-free spiced saj chicken shawarma with garlic mayo and pickles.",
+      "description_ar": "دجاج على الصاج بالتوابل الخالية من الغلوتين مع مثومة مايونيز ومخلل.",
+      "basePrice": 2.95,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 4,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/prod-mv77bhgh-kpaja.webp",
+      "optionGroups": [
+        {
+          "id": "meal-type",
+          "name": "Meal Option",
+          "name_ar": "نوع الطلب",
+          "required": true,
+          "options": [
+            {
+              "id": "sandwich-only",
+              "name": "Sandwich Only",
+              "name_ar": "ساندويش فقط",
+              "priceDelta": 0,
+              "totalPrice": 2.95,
+              "default": true
+            },
+            {
+              "id": "meal",
+              "name": "Make it a Meal (Fries & Matrix)",
+              "name_ar": "إضافة وجبة (بطاطا وماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 4.45,
+              "default": false
+            },
+            {
+              "id": "opt-mxxgs8tt",
+              "name": "Add one more sandwich",
+              "name_ar": "اضافة ساندويش",
+              "priceDelta": 2.95,
+              "totalPrice": 5.9,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "gf-bread",
+          "name": "Gluten-Free Bread",
+          "name_ar": "خبز خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "gf-chicken",
+          "name": "GF Spiced Chicken",
+          "name_ar": "دجاج بالتوابل الخالية من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "garlic-mayo",
+          "name": "Garlic Mayo",
+          "name_ar": "مثومة مايونيز",
+          "removable": true
+        },
+        {
+          "id": "pickles",
+          "name": "Pickles",
+          "name_ar": "مخلل",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "fajita-sandwich",
+      "category": "sandwiches-quesadilla",
+      "name": "Fajita Sandwich",
+      "name_ar": "فاهيتا سندويش",
+      "description": "Seasoned chicken with bell peppers, onions, lettuce, melted cheese, and special fajita sauce in gluten-free bread.",
+      "description_ar": "دجاج، فلفل حلو، بصل، خس، جبنة وصوص الفاهيتا الخاص في خبز خالي من الغلوتين.",
+      "basePrice": 3.25,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 5,
+      "imageUrl": "https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg",
+      "optionGroups": [
+        {
+          "id": "meal-type",
+          "name": "Meal Option",
+          "name_ar": "نوع الطلب",
+          "required": true,
+          "options": [
+            {
+              "id": "sandwich-only",
+              "name": "Sandwich Only",
+              "name_ar": "ساندويش فقط",
+              "priceDelta": 0,
+              "totalPrice": 3.25,
+              "default": true
+            },
+            {
+              "id": "meal",
+              "name": "Make it a Meal (Fries & Matrix)",
+              "name_ar": "إضافة وجبة (بطاطا وماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 4.75,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "gf-bread",
+          "name": "Gluten-Free Bread",
+          "name_ar": "خبز خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "chicken",
+          "name": "Chicken",
+          "name_ar": "دجاج",
+          "removable": false
+        },
+        {
+          "id": "bell-pepper",
+          "name": "Bell Pepper",
+          "name_ar": "فلفل حلو",
+          "removable": true
+        },
+        {
+          "id": "onion",
+          "name": "Onion",
+          "name_ar": "بصل",
+          "removable": true
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "name_ar": "جبنة",
+          "removable": true
+        },
+        {
+          "id": "fajita-sauce",
+          "name": "Special Fajita Sauce",
+          "name_ar": "صوص الفاهيتا الخاص",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "bbq-chicken-sandwich",
+      "category": "sandwiches-quesadilla",
+      "name": "BBQ Chicken Sandwich",
+      "name_ar": "باربكيو شيكن ساندويش",
+      "description": "Chicken grilled with onions, melted cheese, lettuce, and smoky BBQ sauce in gluten-free bread.",
+      "description_ar": "دجاج مع بصل، جبنة، خس وصوص الباربيكيو في خبز خالي من الغلوتين.",
+      "basePrice": 3.25,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 6,
+      "imageUrl": "https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg",
+      "optionGroups": [
+        {
+          "id": "meal-type",
+          "name": "Meal Option",
+          "name_ar": "نوع الطلب",
+          "required": true,
+          "options": [
+            {
+              "id": "sandwich-only",
+              "name": "Sandwich Only",
+              "name_ar": "ساندويش فقط",
+              "priceDelta": 0,
+              "totalPrice": 3.25,
+              "default": true
+            },
+            {
+              "id": "meal",
+              "name": "Make it a Meal (Fries & Matrix)",
+              "name_ar": "إضافة وجبة (بطاطا وماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 4.75,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "gf-bread",
+          "name": "Gluten-Free Bread",
+          "name_ar": "خبز خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "chicken",
+          "name": "Chicken",
+          "name_ar": "دجاج",
+          "removable": false
+        },
+        {
+          "id": "onion",
+          "name": "Onion",
+          "name_ar": "بصل",
+          "removable": true
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "name_ar": "جبنة",
+          "removable": true
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "bbq-sauce",
+          "name": "BBQ Sauce",
+          "name_ar": "صوص الباربيكيو",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "zinger-wrap",
+      "category": "sandwiches-quesadilla",
+      "name": "Zinger Wrap Sandwich",
+      "name_ar": "زنجر راب ساندويش",
+      "description": "Crispy gluten-free fried chicken wrapped with cheddar cheese, lettuce, and special cocktail sauce.",
+      "description_ar": "دجاج مقلي مقرمش خالي من الغلوتين مع جبنة شيدر، خس وكوكتيل صوص خاص.",
+      "basePrice": 3.25,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 7,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/zinger-wrap.webp",
+      "optionGroups": [
+        {
+          "id": "meal-type",
+          "name": "Meal Option",
+          "name_ar": "نوع الطلب",
+          "required": true,
+          "options": [
+            {
+              "id": "sandwich-only",
+              "name": "Sandwich Only",
+              "name_ar": "ساندويش فقط",
+              "priceDelta": 0,
+              "totalPrice": 3.25,
+              "default": true
+            },
+            {
+              "id": "meal",
+              "name": "Make it a Meal (Fries & Matrix)",
+              "name_ar": "إضافة وجبة (بطاطا وماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 4.75,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "wrap-bread",
+          "name": "Gluten-Free Tortilla Wrap",
+          "name_ar": "خبز تورتيلا خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "fried-chicken",
+          "name": "Fried Chicken",
+          "name_ar": "دجاج مقلي",
+          "removable": false
+        },
+        {
+          "id": "cheddar-cheese",
+          "name": "Cheddar Cheese",
+          "name_ar": "جبنة شيدر",
+          "removable": true
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "cocktail-sauce",
+          "name": "Special Cocktail Sauce",
+          "name_ar": "كوكتيل صوص خاص",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "zinger-burger",
+      "category": "sandwiches-quesadilla",
+      "name": "Zinger Burger",
+      "name_ar": "زنجر برجر",
+      "description": "Consists of 2 pieces of crispy chicken with lettuce, tomatoes, cheese, and special sauce.",
+      "description_ar": "يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.",
+      "basePrice": 4.25,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 8,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/zinger-burger.webp",
+      "optionGroups": [
+        {
+          "id": "grp-mtrdx0ve",
+          "name": "Make it Meal (Fries & Matrix)",
+          "name_ar": "إجعلها وجبة (بطاطا وماتركس)",
+          "required": true,
+          "options": [
+            {
+              "id": "opt-mtrdxebg",
+              "name": "Meal",
+              "name_ar": "وجبة",
+              "priceDelta": 1.5,
+              "totalPrice": 5.75,
+              "default": false
+            },
+            {
+              "id": "opt-mtrkgv0z",
+              "name": "Sandwich",
+              "name_ar": "سندويشة",
+              "priceDelta": 0,
+              "totalPrice": 4.25,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-sauce",
+          "name": "Extra Special Sauce",
+          "name_ar": "صوص خاص إضافي",
+          "price": 0.3
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "gf-bun",
+          "name": "Gluten-Free Bun",
+          "name_ar": "خبز برجر خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "chicken-fillet",
+          "name": "Crispy Chicken Fillet",
+          "name_ar": "فيليه دجاج مقرمش",
+          "removable": false
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "name_ar": "جبنة",
+          "removable": true
+        },
+        {
+          "id": "tomato",
+          "name": "Tomato",
+          "name_ar": "طماطم",
+          "removable": true
+        },
+        {
+          "id": "special-sauce",
+          "name": "Special Sauce",
+          "name_ar": "صوص خاص",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "grilled-chicken-sandwich",
+      "category": "sandwiches-quesadilla",
+      "name": "Grilled Chicken Sandwich",
+      "name_ar": "جريلد تشيكن ساندويتش",
+      "description": "Grilled chicken breast (120g Chicken Breast) + lettuce + grilled tomato + cheese + burger bun.",
+      "description_ar": "صدر دجاج مشوي بوزن (120g Chicken Breast) + خس + بندورة مشوية + جبنة + خبز برجر بن (Burger Bun).",
+      "basePrice": 4.99,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 9,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/grilled-chicken-sandwich.webp",
+      "optionGroups": [
+        {
+          "id": "grp-mvyefjc9",
+          "name": "New Option Group",
+          "name_ar": "New Option Group",
+          "required": true,
+          "options": [
+            {
+              "id": "opt-1",
+              "name": "Standard",
+              "name_ar": "Standard",
+              "priceDelta": 0,
+              "totalPrice": 4.99,
+              "default": true
+            },
+            {
+              "id": "opt-2",
+              "name": "Make it Meal (Fries + Soda)",
+              "name_ar": "وجبة (بطاطا+ماتركس)",
+              "priceDelta": 1.5,
+              "totalPrice": 6.49,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "mod-mu01u4s8",
+          "name": "Extra Cheese",
+          "name_ar": "جبنة اضافية",
+          "price": 0.4
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "gf-bun",
+          "name": "Gluten-Free Bun",
+          "name_ar": "خبز برجر خالي من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "grilled-chicken",
+          "name": "120g Grilled Chicken",
+          "name_ar": "دجاج مشوي 120غ",
+          "removable": false
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": true
+        },
+        {
+          "id": "grilled-tomato",
+          "name": "Grilled Tomato",
+          "name_ar": "طماطم مشوية",
+          "removable": true
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "name_ar": "جبنة",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "broasted-4",
+      "category": "chicken-boxes",
+      "name": "Broasted 4 Pieces",
+      "name_ar": "بروستد 4 قطع",
+      "description": "4 pieces of crispy gluten-free broasted chicken, served with fries and garlic dip,",
+      "description_ar": "4 قطع بروستد دجاج مقرمش خالي من الغلوتين، يقدم مع البطاطا ,المثومة.",
+      "basePrice": 6,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 12,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/broasted-4.webp",
+      "optionGroups": [
+        {
+          "id": "flavor",
+          "name": "Flavor Preference",
+          "name_ar": "النكهة",
+          "required": true,
+          "options": [
+            {
+              "id": "regular",
+              "name": "Regular",
+              "name_ar": "عادي",
+              "priceDelta": 0,
+              "totalPrice": 6,
+              "default": true
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-garlic-sauce",
+          "name": "Garlic Dip Sauce",
+          "name_ar": "مثومة إضافية",
+          "price": 0.3
+        },
+        {
+          "id": "bun-bread",
+          "name": "Add Bun Bread",
+          "name_ar": "إضافة خبز البن",
+          "price": 1
+        },
+        {
+          "id": "mod-mw85dtsr",
+          "name": "Matrix Cola",
+          "name_ar": "ماتركس كولا",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "chk-4",
+          "name": "4 Chicken Pieces",
+          "name_ar": "4 قطع دجاج",
+          "removable": false
+        },
+        {
+          "id": "fries-1",
+          "name": "Fries (1 Person)",
+          "name_ar": "بطاطا (شخص واحد)",
+          "removable": false
+        },
+        {
+          "id": "ing-mw85au88",
+          "name": "Garlic Sauce",
+          "name_ar": "مثومة",
+          "removable": true
+        },
+        {
+          "id": "ing-mw85bx9d",
+          "name": "Hot Sauce on the side",
+          "name_ar": "صوص حار جانبي",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "broasted-8",
+      "category": "chicken-boxes",
+      "name": "Broasted 8 Pieces",
+      "name_ar": "بروستد 8 قطع",
+      "description": "8 pieces of crispy gluten-free broasted chicken, served with fries and garlic sauce for two persons.",
+      "description_ar": "8 قطع بروستد دجاج مقرمش خالي من الغلوتين، يقدم مع بطاطا ومثومة لشخصين.",
+      "basePrice": 11,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 13,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/broasted-8.webp",
+      "optionGroups": [
+        {
+          "id": "flavor",
+          "name": "Flavor Preference",
+          "name_ar": "النكهة",
+          "required": true,
+          "options": [
+            {
+              "id": "regular",
+              "name": "Regular",
+              "name_ar": "عادي",
+              "priceDelta": 0,
+              "totalPrice": 11,
+              "default": true
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-garlic-sauce",
+          "name": "Garlic Dip Sauce",
+          "name_ar": "مثومة إضافية",
+          "price": 0.3
+        },
+        {
+          "id": "bun-bread",
+          "name": "Add Bun Bread",
+          "name_ar": "إضافة خبز البن",
+          "price": 1
+        },
+        {
+          "id": "mod-mw8cyauh",
+          "name": "Matrix",
+          "name_ar": "ماتركس",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "chk-8",
+          "name": "8 Chicken Pieces",
+          "name_ar": "8 قطع دجاج",
+          "removable": false
+        },
+        {
+          "id": "fries-2",
+          "name": "Fries (2 People)",
+          "name_ar": "بطاطا (شخصين)",
+          "removable": false
+        },
+        {
+          "id": "kinza-2",
+          "name": "Garlic Sause",
+          "name_ar": "مثومة",
+          "removable": true
+        },
+        {
+          "id": "ing-mw8ctido",
+          "name": "Side hot sauce",
+          "name_ar": "صوص حار جانبي",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "zinger-box",
+      "category": "chicken-boxes",
+      "name": "Zinger Box",
+      "name_ar": "زنجر بوكس",
+      "description": "3 Pieces of Crispy Chicken Tender with Garlic Sauce.",
+      "description_ar": "3 قطع من الدجاج المقرمش (تندر) مع مثومة.",
+      "basePrice": 3.99,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 14,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/zinger-box.webp",
+      "optionGroups": [
+        {
+          "id": "sauce-choice",
+          "name": "Available Sauces",
+          "name_ar": "خيارات الصوصات المتاحة",
+          "required": true,
+          "options": [
+            {
+              "id": "garlic",
+              "name": "Garlic Sauce",
+              "name_ar": "ثومية (Garlic Sauce)",
+              "priceDelta": 0,
+              "totalPrice": 3.99,
+              "default": true
+            },
+            {
+              "id": "honey-mustard",
+              "name": "Honey Mustard",
+              "name_ar": "هاني ماسترد (Honey Mustard)",
+              "priceDelta": 0,
+              "totalPrice": 3.99,
+              "default": false
+            },
+            {
+              "id": "bbq",
+              "name": "BBQ Sauce",
+              "name_ar": "باربيكيو (BBQ Sauce)",
+              "priceDelta": 0,
+              "totalPrice": 3.99,
+              "default": false
+            },
+            {
+              "id": "mooz",
+              "name": "Mooz Sauce",
+              "name_ar": "صوص سبيشل (Mooz Sauce)",
+              "priceDelta": 0,
+              "totalPrice": 3.99,
+              "default": false
+            }
+          ]
+        },
+        {
+          "id": "qty",
+          "name": "Quantities Options",
+          "name_ar": "عروض الكميات الإضافية",
+          "required": true,
+          "options": [
+            {
+              "id": "qty-3",
+              "name": "3 Pieces (Base)",
+              "name_ar": "3 قطع الأساسي",
+              "priceDelta": 0,
+              "totalPrice": 3.99,
+              "default": true
+            },
+            {
+              "id": "qty-8",
+              "name": "One more Piece",
+              "name_ar": "اضافة 1 قطعة تندر",
+              "priceDelta": 1,
+              "totalPrice": 4.99,
+              "default": false
+            },
+            {
+              "id": "opt-mw85qaya",
+              "name": "Two more pieces",
+              "name_ar": "اضافة قطعتين تندر",
+              "priceDelta": 2,
+              "totalPrice": 5.99,
+              "default": false
+            },
+            {
+              "id": "opt-mw85rpeu",
+              "name": "Three more pieces",
+              "name_ar": "اضافة 3 قطع تندر",
+              "priceDelta": 3,
+              "totalPrice": 6.99,
+              "default": false
+            },
+            {
+              "id": "opt-mw85vmgy",
+              "name": "Make it meal (Matrix & Fries)",
+              "name_ar": "اجعلها وجبة (بطاطا+ماتركس)",
+              "priceDelta": 1.25,
+              "totalPrice": 5.24,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-sauce-box",
+          "name": "Extra Sauce",
+          "name_ar": "إضافة صوص إضافي",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "zinger-pcs",
+          "name": "Zinger Pieces",
+          "name_ar": "قطع زنجر",
+          "removable": false
+        },
+        {
+          "id": "kinza",
+          "name": "Garlic Sauce",
+          "name_ar": "مثومة",
+          "removable": true
+        },
+        {
+          "id": "ing-mw85npri",
+          "name": "Side Hot Sauce",
+          "name_ar": "صوص حار جانبي",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "daily-chicken-cashew",
+      "category": "daily-meals",
+      "name": "Chicken Cashew with Rice",
+      "name_ar": "شيكن كاجو مع الأرز",
+      "description": "Chicken sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.",
+      "description_ar": "دجاج مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الغلوتين، يقدم مع أرز أبيض.",
+      "basePrice": 7,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 15,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "chicken",
+          "name": "Chicken",
+          "name_ar": "دجاج",
+          "removable": false
+        },
+        {
+          "id": "white-rice",
+          "name": "White Rice",
+          "name_ar": "أرز أبيض",
+          "removable": false
+        },
+        {
+          "id": "bell-pepper",
+          "name": "Bell Pepper",
+          "name_ar": "فلفل حلو",
+          "removable": true
+        },
+        {
+          "id": "onion",
+          "name": "Onion",
+          "name_ar": "بصل",
+          "removable": true
+        },
+        {
+          "id": "roasted-cashews",
+          "name": "Roasted Cashews",
+          "name_ar": "كاجو محمص",
+          "removable": true
+        },
+        {
+          "id": "gf-soy-sauce",
+          "name": "GF Soy Sauce",
+          "name_ar": "صويا صوص GF",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "daily-shrimp-cashew",
+      "category": "daily-meals",
+      "name": "Shrimp Cashew with Rice",
+      "name_ar": "شرمب كاجو مع الأرز",
+      "description": "Shrimp sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.",
+      "description_ar": "روبيان مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الغلوتين، يقدم مع أرز أبيض.",
+      "basePrice": 9,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 16,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "shrimp",
+          "name": "Shrimp",
+          "name_ar": "روبيان",
+          "removable": false
+        },
+        {
+          "id": "white-rice",
+          "name": "White Rice",
+          "name_ar": "أرز أبيض",
+          "removable": false
+        },
+        {
+          "id": "bell-pepper",
+          "name": "Bell Pepper",
+          "name_ar": "فلفل حلو",
+          "removable": true
+        },
+        {
+          "id": "onion",
+          "name": "Onion",
+          "name_ar": "بصل",
+          "removable": true
+        },
+        {
+          "id": "roasted-cashews",
+          "name": "Roasted Cashews",
+          "name_ar": "كاجو محمص",
+          "removable": true
+        },
+        {
+          "id": "gf-soy-sauce",
+          "name": "GF Soy Sauce",
+          "name_ar": "صويا صوص GF",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "daily-chicken-biryani",
+      "category": "daily-meals",
+      "name": "Chicken Biryani",
+      "name_ar": "شيكن برياني",
+      "description": "Chicken cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.",
+      "description_ar": "دجاج مع بصل مكرمل، بهارات هندية خالية من الغلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز البرياني.",
+      "basePrice": 6,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 17,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "chicken",
+          "name": "Chicken",
+          "name_ar": "دجاج",
+          "removable": false
+        },
+        {
+          "id": "white-rice",
+          "name": "White Rice",
+          "name_ar": "أرز أبيض",
+          "removable": false
+        },
+        {
+          "id": "caramelized-onion",
+          "name": "Caramelized Onion",
+          "name_ar": "بصل مكرمل",
+          "removable": true
+        },
+        {
+          "id": "tomato",
+          "name": "Tomato",
+          "name_ar": "طماطم",
+          "removable": true
+        },
+        {
+          "id": "gf-indian-spices",
+          "name": "GF Indian Spices",
+          "name_ar": "بهارات هندية GF",
+          "removable": false
+        },
+        {
+          "id": "ginger-garlic",
+          "name": "Ginger & Garlic",
+          "name_ar": "زنجبيل وثوم",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "daily-shrimp-biryani",
+      "category": "daily-meals",
+      "name": "Shrimp Biryani",
+      "name_ar": "شرمب برياني",
+      "description": "Shrimp cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.",
+      "description_ar": "روبيان مع بصل مكرمل، بهارات هندية خالية من الغلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز برياني.",
+      "basePrice": 9,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 18,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "shrimp",
+          "name": "Shrimp",
+          "name_ar": "روبيان",
+          "removable": false
+        },
+        {
+          "id": "white-rice",
+          "name": "White Rice",
+          "name_ar": "أرز أبيض",
+          "removable": false
+        },
+        {
+          "id": "caramelized-onion",
+          "name": "Caramelized Onion",
+          "name_ar": "بصل مكرمل",
+          "removable": true
+        },
+        {
+          "id": "tomato",
+          "name": "Tomato",
+          "name_ar": "طماطم",
+          "removable": true
+        },
+        {
+          "id": "gf-indian-spices",
+          "name": "GF Indian Spices",
+          "name_ar": "بهارات هندية GF",
+          "removable": false
+        },
+        {
+          "id": "ginger-garlic",
+          "name": "Ginger & Garlic",
+          "name_ar": "زنجبيل وثوم",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "daily-chicken-sweet-sour",
+      "category": "daily-meals",
+      "name": "Chicken Sweet & Sour",
+      "name_ar": "شيكن سويت اند سور",
+      "description": "Chicken with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.",
+      "description_ar": "دجاج مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.",
+      "basePrice": 7,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 19,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "chicken",
+          "name": "Chicken",
+          "name_ar": "دجاج",
+          "removable": false
+        },
+        {
+          "id": "white-rice",
+          "name": "White Rice",
+          "name_ar": "أرز أبيض",
+          "removable": false
+        },
+        {
+          "id": "bell-pepper",
+          "name": "Bell Pepper",
+          "name_ar": "فلفل حلو",
+          "removable": true
+        },
+        {
+          "id": "pineapple",
+          "name": "Pineapple Slices",
+          "name_ar": "شرائح أناناس",
+          "removable": true
+        },
+        {
+          "id": "sweet-sour-sauce",
+          "name": "Special Sweet & Sour Sauce",
+          "name_ar": "صوص الحامض الحلو الخاص",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "daily-shrimp-sweet-sour",
+      "category": "daily-meals",
+      "name": "Shrimp Sweet & Sour",
+      "name_ar": "شرمب سويت اند سور",
+      "description": "Shrimp with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.",
+      "description_ar": "روبيان مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.",
+      "basePrice": 9,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 20,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "shrimp",
+          "name": "Shrimp",
+          "name_ar": "روبيان",
+          "removable": false
+        },
+        {
+          "id": "white-rice",
+          "name": "White Rice",
+          "name_ar": "أرز أبيض",
+          "removable": false
+        },
+        {
+          "id": "bell-pepper",
+          "name": "Bell Pepper",
+          "name_ar": "فلفل حلو",
+          "removable": true
+        },
+        {
+          "id": "pineapple",
+          "name": "Pineapple Slices",
+          "name_ar": "شرائح أناناس",
+          "removable": true
+        },
+        {
+          "id": "sweet-sour-sauce",
+          "name": "Special Sweet & Sour Sauce",
+          "name_ar": "صوص الحامض الحلو الخاص",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "daily-shrimp-tempura",
+      "category": "daily-meals",
+      "name": "Shrimp Tempura (5 Pieces)",
+      "name_ar": "شرمب تيمبورا 5 حبات",
+      "description": "Crispy shrimp fried in special gluten-free tempura batter, served with white rice.",
+      "description_ar": "روبيان مقلي بعجينة التيمبورا الخاصة الخالية من الغلوتين، يقدم مع أرز أبيض.",
+      "basePrice": 9.5,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 21,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [
+        {
+          "id": "tempura-pieces",
+          "name": "Pieces Option",
+          "name_ar": "عدد الحبات",
+          "required": true,
+          "options": [
+            {
+              "id": "pcs-5",
+              "name": "5 Pieces (Base)",
+              "name_ar": "5 حبات (الأساسي)",
+              "priceDelta": 0,
+              "totalPrice": 9.5,
+              "default": true
+            },
+            {
+              "id": "pcs-6",
+              "name": "6 Pieces (+1 Extra Piece)",
+              "name_ar": "6 حبات (إضافة حبة)",
+              "priceDelta": 1.75,
+              "totalPrice": 11.25,
+              "default": false
+            },
+            {
+              "id": "pcs-7",
+              "name": "7 Pieces (+2 Extra Pieces)",
+              "name_ar": "7 حبات (إضافة حبتين)",
+              "priceDelta": 3.5,
+              "totalPrice": 13,
+              "default": false
+            },
+            {
+              "id": "pcs-8",
+              "name": "8 Pieces (+3 Extra Pieces)",
+              "name_ar": "8 حبات (إضافة 3 حبات)",
+              "priceDelta": 5.25,
+              "totalPrice": 14.75,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "shrimp-tempura",
+          "name": "Tempura Fried Shrimp",
+          "name_ar": "روبيان مقلي بعجينة التيمبورا الخاصة",
+          "removable": false
+        },
+        {
+          "id": "white-rice",
+          "name": "White Rice",
+          "name_ar": "أرز أبيض",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "daily-chicken-pizzaiola",
+      "category": "daily-meals",
+      "name": "Chicken Pizzaiola with Potatoes",
+      "name_ar": "شيكن بيتزايولا مع بطاطا",
+      "description": "Chicken in oregano tomato sauce topped with bell peppers, sliced olives, and mozzarella cheese, served with potatoes.",
+      "description_ar": "دجاج بصوص الطماطم الخاص بالأوريجانو مع فلفل حلو، شرائح الزيتون وجبنة الموزاريلا، يقدم مع بطاطا.",
+      "basePrice": 7,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 22,
+      "imageUrl": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "chicken",
+          "name": "Chicken",
+          "name_ar": "دجاج",
+          "removable": false
+        },
+        {
+          "id": "potatoes",
+          "name": "Potatoes",
+          "name_ar": "بطاطا",
+          "removable": false
+        },
+        {
+          "id": "oregano-tomato-sauce",
+          "name": "Oregano Tomato Sauce",
+          "name_ar": "صوص الطماطم الخاص بالأوريجانو",
+          "removable": false
+        },
+        {
+          "id": "bell-pepper",
+          "name": "Bell Pepper",
+          "name_ar": "فلفل حلو",
+          "removable": true
+        },
+        {
+          "id": "olives",
+          "name": "Sliced Olives",
+          "name_ar": "شرائح الزيتون",
+          "removable": true
+        },
+        {
+          "id": "mozzarella",
+          "name": "Mozzarella Cheese",
+          "name_ar": "جبنة الموزاريلا",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "greek-salad",
+      "category": "salads",
+      "name": "Greek Salad",
+      "name_ar": "سلطة يونانية",
+      "description": "Fresh cucumber, tomato, feta cheese, kalamata olives, red onion, and house herb vinaigrette.",
+      "description_ar": "خس، خيار، بندورة، زيتون أسود، وجبنة فيتا مع صوص الليمون والزيت.",
+      "basePrice": 2.99,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 23,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/greek-salad.webp",
+      "optionGroups": [],
+      "modifiers": [
+        {
+          "id": "extra-feta",
+          "name": "Extra Feta Cheese",
+          "name_ar": "جبنة فيتا إضافية",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "cucumber",
+          "name": "Cucumber",
+          "name_ar": "خيار",
+          "removable": true
+        },
+        {
+          "id": "tomato",
+          "name": "Tomato",
+          "name_ar": "طماطم",
+          "removable": true
+        },
+        {
+          "id": "feta",
+          "name": "Feta Cheese",
+          "name_ar": "جبنة فيتا",
+          "removable": true
+        },
+        {
+          "id": "olives",
+          "name": "Olives",
+          "name_ar": "زيتون",
+          "removable": true
+        },
+        {
+          "id": "red-onion",
+          "name": "Red Onion",
+          "name_ar": "بصل أحمر",
+          "removable": true
+        },
+        {
+          "id": "special-dressing",
+          "name": "Special Dressing",
+          "name_ar": "تتبيلة خاصة",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "caesar-salad",
+      "category": "salads",
+      "name": "Classic Caesar Salad",
+      "name_ar": "سلطة سيزر كلاسيكية",
+      "description": "Crisp romaine, parmesan, croutons, and Caesar dressing.",
+      "description_ar": "خس رومين طازج، بارميزان، كروتون وصوص السيزر.",
+      "basePrice": 2.99,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": true,
+      "order": 24,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/caesar-salad.webp",
+      "optionGroups": [],
+      "modifiers": [
+        {
+          "id": "extra-chicken",
+          "name": "Extra Grilled Chicken",
+          "name_ar": "دجاج مشوي إضافي",
+          "price": 1
+        },
+        {
+          "id": "extra-dressing",
+          "name": "Extra Caesar Dressing",
+          "name_ar": "صوص سيزر إضافي",
+          "price": 0.3
+        },
+        {
+          "id": "add-chicken",
+          "name": "Add Grilled Chicken",
+          "name_ar": "إضافة دجاج مشوي",
+          "price": 1
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "name_ar": "خس",
+          "removable": false
+        },
+        {
+          "id": "grilled-chicken",
+          "name": "Grilled Chicken",
+          "name_ar": "دجاج مشوي",
+          "removable": true
+        },
+        {
+          "id": "parmesan",
+          "name": "Parmesan Cheese",
+          "name_ar": "جبنة بارميزان",
+          "removable": true
+        },
+        {
+          "id": "caesar-dressing",
+          "name": "Caesar Dressing",
+          "name_ar": "صوص سيزر",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "uzbekian",
+      "category": "main-dishes",
+      "name": "Uzbekian (Meat / Chicken)",
+      "name_ar": "أوزبكيان (لحمة / دجاج)",
+      "description": "Authentic Uzbekian pilaf rice cooked with lamb meat or chicken, sweet carrots, raisins, and chickpeas.",
+      "description_ar": "أرز أوزبكي مطبوخ مع لحم الخاروف او الدجاج ، الجزر ، الزبيب، والحمص الحب.",
+      "basePrice": 10,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 25,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/uzbekian.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 10,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 16,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 9,
+              "totalPrice": 19,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 17,
+              "totalPrice": 27,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 40,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 62,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-chickpeas",
+          "name": "Extra Chickpeas & Raisins",
+          "name_ar": "حمص حب وزبيب إضافي",
+          "price": 0.75
+        },
+        {
+          "id": "mod-mu02iemb",
+          "name": "Almonds",
+          "name_ar": "لوز",
+          "price": 0.5
+        },
+        {
+          "id": "mod-mwkywhjv",
+          "name": "Additional Daqoos",
+          "name_ar": "دقوس اضافي",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Spiced Rice",
+          "name_ar": "أرز مبهر",
+          "removable": false
+        },
+        {
+          "id": "carrots",
+          "name": "Carrots",
+          "name_ar": "جزر",
+          "removable": true
+        },
+        {
+          "id": "raisins",
+          "name": "Raisins",
+          "name_ar": "زبيب",
+          "removable": true
+        },
+        {
+          "id": "chickpeas",
+          "name": "Chickpeas",
+          "name_ar": "حمص حب",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "kabsa",
+      "category": "main-dishes",
+      "name": "Kabsa (Meat / Chicken)",
+      "name_ar": "كبسة (لحمة / دجاج)",
+      "description": "Classic Kabsa with savory spiced basmati rice and roasted chicken, served with Daqoos.",
+      "description_ar": "كبسة مع أرز بسمتي مبهر ودجاج محمر ، تقدم مع صلصة الدقوس.",
+      "basePrice": 10,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 26,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/kabsa.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 10,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 16,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 9,
+              "totalPrice": 19,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 17,
+              "totalPrice": 27,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 40,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 62,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-daqoos",
+          "name": "Extra Daqoos Sauce",
+          "name_ar": "دقوس إضافي",
+          "price": 0.5
+        },
+        {
+          "id": "mod-mu01suk3",
+          "name": "Almonds",
+          "name_ar": "لوز",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Kabsa Spiced Rice",
+          "name_ar": "أرز كبسة",
+          "removable": false
+        },
+        {
+          "id": "chicken",
+          "name": "Roasted Chicken",
+          "name_ar": "دجاج محمر",
+          "removable": false
+        },
+        {
+          "id": "daqoos",
+          "name": "Daqoos Sauce",
+          "name_ar": "صلصة الدقوس",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "mandi",
+      "category": "main-dishes",
+      "name": "Mandi (Meat / Chicken)",
+      "name_ar": "مندي (لحمة / دجاج)",
+      "description": "Traditional Mandi rice with chicken and Daqoos sauce.",
+      "description_ar": "أرز مندي تقليدي مع الدجاج وصلصة الدقوس.",
+      "basePrice": 9,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 27,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/mandi.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 9,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 15,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 8,
+              "totalPrice": 17,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 16,
+              "totalPrice": 25,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 41,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 63,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-daqoos",
+          "name": "Extra Daqoos Sauce",
+          "name_ar": "دقوس إضافي",
+          "price": 0.5
+        },
+        {
+          "id": "mod-mtrrr07m",
+          "name": "Almonds",
+          "name_ar": "لوز",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Fragrant Mandi Rice",
+          "name_ar": "أرز مندي",
+          "removable": false
+        },
+        {
+          "id": "roasted-chicken",
+          "name": "Roasted Chicken",
+          "name_ar": "دجاج محمر",
+          "removable": false
+        },
+        {
+          "id": "daqoos",
+          "name": "Daqoos Sauce",
+          "name_ar": "صلصة الدقوس",
+          "removable": true
+        }
+      ]
+    },
+    {
+      "id": "biryani",
+      "category": "main-dishes",
+      "name": "Biryani (Meat / Chicken)",
+      "name_ar": "برياني (لحمة / دجاج)",
+      "description": "Traditional fragrant Biryani rice cooked with saffron, rich spices, and fresh herbs.",
+      "description_ar": "أرز برياني مبهر غني بنكهات الزعفران والتوابل العطرية الأصيلة والمكسرات.",
+      "basePrice": 10,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 28,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/biryani.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 10,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 16,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 9,
+              "totalPrice": 19,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 17,
+              "totalPrice": 27,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 40,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 62,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-daqoos",
+          "name": "Extra Daqoos Sauce",
+          "name_ar": "دقوس إضافي",
+          "price": 0.5
+        },
+        {
+          "id": "extra-almonds",
+          "name": "Roasted Almonds & Nuts",
+          "name_ar": "لوز ومكسرات محمصة",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Fragrant Biryani Rice",
+          "name_ar": "أرز برياني معطر",
+          "removable": false
+        },
+        {
+          "id": "protein",
+          "name": "Fresh Chicken or Tender Meat",
+          "name_ar": "دجاج طازج أو لحم طري",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "zarb",
+      "category": "main-dishes",
+      "name": "Zarb (Meat / Chicken)",
+      "name_ar": "زرب (لحمة / دجاج)",
+      "description": "Authentic slow-cooked underground Zarb with smoked spiced basmati rice.",
+      "description_ar": "زرب بلدي مدخن على الأصول مع الأرز المبهر بالنكهة الغنية والشهية.",
+      "basePrice": 11,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 29,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/zarb.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 11,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 7,
+              "totalPrice": 18,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 10,
+              "totalPrice": 21,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 19,
+              "totalPrice": 30,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 39,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 61,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-daqoos",
+          "name": "Extra Daqoos Sauce",
+          "name_ar": "دقوس إضافي",
+          "price": 0.5
+        },
+        {
+          "id": "extra-almonds",
+          "name": "Roasted Almonds & Nuts",
+          "name_ar": "لوز ومكسرات محمصة",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Smoked Zarb Rice",
+          "name_ar": "أرز زرب مدخن",
+          "removable": false
+        },
+        {
+          "id": "protein",
+          "name": "Fresh Chicken or Tender Meat",
+          "name_ar": "دجاج طازج أو لحم طري",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "ouzi",
+      "category": "main-dishes",
+      "name": "Ouzi (Meat / Chicken)",
+      "name_ar": "أوزي (لحمة / دجاج)",
+      "description": "Rich oriental spiced rice with sweet peas, carrots, warm spices, and roasted nuts.",
+      "description_ar": "أرز أوزي شرقي فاخر بالبازيلاء والجزر والتوابل الخاصة والمكسرات المحمصة.",
+      "basePrice": 10,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 30,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/ouzi.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 10,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 16,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 9,
+              "totalPrice": 19,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 17,
+              "totalPrice": 27,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 40,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 62,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-almonds",
+          "name": "Roasted Almonds & Nuts",
+          "name_ar": "لوز ومكسرات محمصة",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Ouzi Spiced Rice with Veggies",
+          "name_ar": "أرز أوزي بالخضار والبهارات",
+          "removable": false
+        },
+        {
+          "id": "protein",
+          "name": "Fresh Chicken or Tender Meat",
+          "name_ar": "دجاج طازج أو لحم طري",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "zurbian",
+      "category": "main-dishes",
+      "name": "Zurbian (Meat / Chicken)",
+      "name_ar": "زربيان (لحمة / دجاج)",
+      "description": "Aromatic Zurbian rice slow-cooked with spiced golden potatoes and caramelized onions.",
+      "description_ar": "أرز زربيان عدني مطبوخ مع قطع البطاطا الذهبية والبصل المكرمل والتوابل الغنية.",
+      "basePrice": 10,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 31,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/zurbian.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 10,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 16,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 9,
+              "totalPrice": 19,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 17,
+              "totalPrice": 27,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 40,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 62,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-daqoos",
+          "name": "Extra Daqoos Sauce",
+          "name_ar": "دقوس إضافي",
+          "price": 0.5
+        },
+        {
+          "id": "extra-almonds",
+          "name": "Roasted Almonds & Nuts",
+          "name_ar": "لوز ومكسرات محمصة",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Spiced Zurbian Rice",
+          "name_ar": "أرز زربيان مبهر",
+          "removable": false
+        },
+        {
+          "id": "potato",
+          "name": "Golden Potatoes",
+          "name_ar": "قطع بطاطا ذهبية",
+          "removable": true
+        },
+        {
+          "id": "protein",
+          "name": "Fresh Chicken or Tender Meat",
+          "name_ar": "دجاج طازج أو لحم طري",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "qidreh-khaliliyeh",
+      "category": "main-dishes",
+      "name": "Qidreh Khaliliyeh (Meat / Chicken)",
+      "name_ar": "قدرة خليلية (لحمة / دجاج)",
+      "description": "Authentic Hebron Qidreh cooked with ghee, chickpeas, whole garlic cloves, and traditional spices.",
+      "description_ar": "قدرة خليلية على الأصول بالسمن البلدي وحب الحمص وفصوص الثوم والبهارات التراثية.",
+      "basePrice": 10,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 32,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/qidreh-khaliliyeh.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 10,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 16,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 9,
+              "totalPrice": 19,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 17,
+              "totalPrice": 27,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 40,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 62,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-almonds",
+          "name": "Roasted Almonds & Nuts",
+          "name_ar": "لوز ومكسرات محمصة",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Qidreh Rice with Chickpeas & Garlic",
+          "name_ar": "أرز قدرة بالحمص والثوم",
+          "removable": false
+        },
+        {
+          "id": "protein",
+          "name": "Fresh Chicken or Tender Meat",
+          "name_ar": "دجاج طازج أو لحم طري",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "chicken-madghout",
+      "category": "main-dishes",
+      "name": "Madghout (Meat / Chicken)",
+      "name_ar": "مضغوط (لحمة / دجاج)",
+      "description": "Savory pressure-cooked chicken and rice in rich spiced tomato sauce.",
+      "description_ar": "مضغوط دجاج شهي محضر بالضغط مع الأرز وصلصة الطماطم الغنية والبهارات الخاصة.",
+      "basePrice": 9,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 33,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/chicken-madghout.webp",
+      "optionGroups": [
+        {
+          "id": "meat-selection",
+          "name": "Dish Protein & Weight (Required)",
+          "name_ar": "نوع اللحم والكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "chk-1",
+              "name": "Chicken (1 Chicken) + 1 Daqoos",
+              "name_ar": "دجاج (دجاجة واحدة) + 1 دقوس",
+              "priceDelta": 0,
+              "totalPrice": 9,
+              "default": true
+            },
+            {
+              "id": "chk-1-5",
+              "name": "Chicken (1.5 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجة ونصف) + 2 دقوس",
+              "priceDelta": 6,
+              "totalPrice": 15,
+              "default": false
+            },
+            {
+              "id": "chk-2",
+              "name": "Chicken (2 Chickens) + 2 Daqoos",
+              "name_ar": "دجاج (دجاجتين) + 2 دقوس",
+              "priceDelta": 8,
+              "totalPrice": 17,
+              "default": false
+            },
+            {
+              "id": "chk-3",
+              "name": "Chicken (3 Chickens) + 3 Daqoos",
+              "name_ar": "دجاج (3 دجاجات) + 3 دقوس",
+              "priceDelta": 16,
+              "totalPrice": 25,
+              "default": false
+            },
+            {
+              "id": "meat-2kg",
+              "name": "Lamb Meat (2 KG) + 3 Daqoos",
+              "name_ar": "لحم خروف (2 كيلو) + 3 دقوس",
+              "priceDelta": 41,
+              "totalPrice": 50,
+              "default": false
+            },
+            {
+              "id": "meat-3kg",
+              "name": "Lamb Meat (3 KG) + 5 Daqoos",
+              "name_ar": "لحم خروف (3 كيلو) + 5 دقوس",
+              "priceDelta": 63,
+              "totalPrice": 72,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-daqoos",
+          "name": "Extra Daqoos Sauce",
+          "name_ar": "دقوس إضافي",
+          "price": 0.5
+        },
+        {
+          "id": "extra-almonds",
+          "name": "Roasted Almonds & Nuts",
+          "name_ar": "لوز ومكسرات محمصة",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "rice",
+          "name": "Madghout Spiced Rice",
+          "name_ar": "أرز مضغوط مبهر",
+          "removable": false
+        },
+        {
+          "id": "protein",
+          "name": "Fresh Chicken or Tender Meat",
+          "name_ar": "دجاج طازج أو لحم طري",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "dawood-basha",
+      "category": "main-dishes",
+      "name": "Dawood Basha",
+      "name_ar": "داوود باشا",
+      "description": "Handcrafted meatballs with special seasoning, aromatic herbs, and extra virgin olive oil simmered in black pepper tomato sauce, served with rice. Available with fresh chicken or meat.",
+      "description_ar": "كرات اللحم بالتتبيلة الخاصة، أعشاب عطرية، زيت زيتون، وصلصة الطماطم الخاصة بالفلفل الأسود، يقدم مع الأرز. متوفر بالدجاج أو اللحم.",
+      "basePrice": 20,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 34,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/dawood-basha.webp",
+      "optionGroups": [
+        {
+          "id": "portion-choice",
+          "name": "Portion Size (Required)",
+          "name_ar": "الكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "meat-1kg",
+              "name": "1 KG",
+              "name_ar": "1 كغم",
+              "priceDelta": 0,
+              "totalPrice": 20,
+              "default": true
+            },
+            {
+              "id": "meat-2kg",
+              "name": "2 KG",
+              "name_ar": "2 كغم",
+              "priceDelta": 18,
+              "totalPrice": 38,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "meatballs",
+          "name": "Special Seasoned Meatballs",
+          "name_ar": "كرات اللحم بالتتبيلة الخاصة",
+          "removable": false
+        },
+        {
+          "id": "herbs-oil",
+          "name": "Aromatic Herbs & Olive Oil",
+          "name_ar": "أعشاب عطرية وزيت زيتون",
+          "removable": false
+        },
+        {
+          "id": "sauce",
+          "name": "Black Pepper Tomato Sauce",
+          "name_ar": "صلصة الطماطم الخاصة بالفلفل الأسود",
+          "removable": false
+        },
+        {
+          "id": "rice",
+          "name": "Steamed Rice",
+          "name_ar": "أرز فاخر",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "armenian-kofta",
+      "category": "main-dishes",
+      "name": "Armenian Kofta with Potatoes",
+      "name_ar": "كفتة أرمنية بالبطاطا",
+      "description": "Grilled kofta with tomato slices and gluten-free seasonings, served with rice or mashed potatoes. Available with fresh chicken or meat.",
+      "description_ar": "كفتة مشوية، شرحات الطماطم، بهارات خالية من الغلوتين، تقدم مع الرز أو بطاطا مهروسة. متوفرة بالدجاج أو اللحم.",
+      "basePrice": 22,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 35,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/armenian-kofta.webp",
+      "optionGroups": [
+        {
+          "id": "portion-choice",
+          "name": "Portion Size (Required)",
+          "name_ar": "الكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "opt-1kg",
+              "name": "1 KG",
+              "name_ar": "1 كغم",
+              "priceDelta": 0,
+              "totalPrice": 22,
+              "default": true
+            },
+            {
+              "id": "opt-2kg",
+              "name": "2 KG",
+              "name_ar": "2 كغم",
+              "priceDelta": 18,
+              "totalPrice": 40,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "kofta",
+          "name": "Grilled Kofta",
+          "name_ar": "كفتة مشوية",
+          "removable": false
+        },
+        {
+          "id": "tomatoes",
+          "name": "Tomato Slices",
+          "name_ar": "شرحات الطماطم",
+          "removable": false
+        },
+        {
+          "id": "spices",
+          "name": "Gluten-Free Seasoning",
+          "name_ar": "بهارات خالية من الغلوتين",
+          "removable": false
+        },
+        {
+          "id": "side",
+          "name": "Rice or Mashed Potatoes",
+          "name_ar": "تقدم مع الرز أو بطاطا مهروسة",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "tahini-kofta",
+      "category": "main-dishes",
+      "name": "Tahini Kofta",
+      "name_ar": "كفتة بالطحينية",
+      "description": "Oven-baked kofta fingers with potato and onion slices in creamy lemon tahini sauce with garlic and pepper, served with basmati rice. Available with fresh chicken or meat.",
+      "description_ar": "أصابع الكفتة مشوية بالفرن مع شرحات البطاطا والبصل بصوص الطحينية والليمون، ثوم، فلفل، يقدم مع رز بسمتي. متوفرة بالدجاج أو اللحم.",
+      "basePrice": 22,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 36,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/tahini-kofta.webp",
+      "optionGroups": [
+        {
+          "id": "portion-choice",
+          "name": "Portion Size (Required)",
+          "name_ar": "الكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "opt-1kg",
+              "name": "1 KG",
+              "name_ar": "1 كغم",
+              "priceDelta": 0,
+              "totalPrice": 22,
+              "default": true
+            },
+            {
+              "id": "opt-2kg",
+              "name": "2 KG",
+              "name_ar": "2 كغم",
+              "priceDelta": 18,
+              "totalPrice": 40,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "kofta",
+          "name": "Baked Kofta Fingers",
+          "name_ar": "أصابع الكفتة مشوية بالفرن",
+          "removable": false
+        },
+        {
+          "id": "potato-onion",
+          "name": "Potatoes & Sliced Onions",
+          "name_ar": "شرحات البطاطا والبصل",
+          "removable": false
+        },
+        {
+          "id": "tahini",
+          "name": "Lemon Tahini Sauce, Garlic & Pepper",
+          "name_ar": "صوص الطحينية والليمون وثوم وفلفل",
+          "removable": false
+        },
+        {
+          "id": "rice",
+          "name": "Basmati Rice",
+          "name_ar": "أرز بسمتي",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "kebab-hindi",
+      "category": "main-dishes",
+      "name": "Indian Kebab",
+      "name_ar": "كباب هندي",
+      "description": "Oven-baked kebab fingers with olive oil served over roasted tomato sauce with toasted nuts, served with basmati rice. Available with fresh chicken or meat.",
+      "description_ar": "كباب مشوي بالفرن، زيت زيتون، يقدم على أرضية من صوص الطماطم المشوية، مكسرات، يقدم مع الرز البسمتي. متوفر بالدجاج أو اللحم.",
+      "basePrice": 22,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 37,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/kebab-hindi.webp",
+      "optionGroups": [
+        {
+          "id": "portion-choice",
+          "name": "Portion Size (Required)",
+          "name_ar": "الكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "opt-1kg",
+              "name": "1 KG",
+              "name_ar": "1 كغم",
+              "priceDelta": 0,
+              "totalPrice": 22,
+              "default": true
+            },
+            {
+              "id": "opt-2kg",
+              "name": "2 KG",
+              "name_ar": "2 كغم",
+              "priceDelta": 18,
+              "totalPrice": 40,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [],
+      "ingredients": [
+        {
+          "id": "kebab",
+          "name": "Baked Kebab Fingers",
+          "name_ar": "كباب مشوي بالفرن",
+          "removable": false
+        },
+        {
+          "id": "sauce",
+          "name": "Roasted Tomato Sauce & Olive Oil",
+          "name_ar": "أرضية من صوص الطماطم المشوية وزيت زيتون",
+          "removable": false
+        },
+        {
+          "id": "nuts",
+          "name": "Toasted Nuts",
+          "name_ar": "مكسرات محمصة",
+          "removable": false
+        },
+        {
+          "id": "rice",
+          "name": "Basmati Rice",
+          "name_ar": "أرز بسمتي",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "sayadieh-fish",
+      "category": "main-dishes",
+      "name": "Fish Sayadieh",
+      "name_ar": "صيادية سمك",
+      "description": "Crispy fried fish fillet, caramelized onions, tomatoes, dried lime, cooked with rice in rich gluten-free seafood spices. Available in 1 KG or 2 KG fish portion.",
+      "description_ar": "فيلية سمك مقلي، بصل مكرمل، طماطم، لومي، مطبوخ مع الرز بالبهارات البحرية الغنية والخالية من الجلوتين. متوفر بخيار 1 ك أو 2 ك سمك.",
+      "basePrice": 15,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": true,
+      "isImmediateDelivery": false,
+      "order": 38,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/sayadieh-fish.webp",
+      "optionGroups": [
+        {
+          "id": "fish-portion",
+          "name": "Portion Size (Required)",
+          "name_ar": "الكمية (مطلوب)",
+          "required": true,
+          "options": [
+            {
+              "id": "fish-1kg",
+              "name": "1 KG",
+              "name_ar": "1 كغم سمك",
+              "priceDelta": 0,
+              "totalPrice": 15,
+              "default": true
+            },
+            {
+              "id": "fish-2kg",
+              "name": "2 KG",
+              "name_ar": "2 كغم سمك",
+              "priceDelta": 13,
+              "totalPrice": 28,
+              "default": false
+            }
+          ]
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "extra-daqoos",
+          "name": "Extra Daqoos Sauce",
+          "name_ar": "دقوس إضافي",
+          "price": 0.5
+        },
+        {
+          "id": "extra-almonds",
+          "name": "Roasted Almonds & Nuts",
+          "name_ar": "لوز ومكسرات محمصة",
+          "price": 0.5
+        }
+      ],
+      "ingredients": [
+        {
+          "id": "fish",
+          "name": "Fried Fish Fillet",
+          "name_ar": "فيلية سمك مقلي",
+          "removable": false
+        },
+        {
+          "id": "rice",
+          "name": "Caramelized Onion Rice",
+          "name_ar": "أرز مطبوخ بالبصل المكرمل",
+          "removable": false
+        },
+        {
+          "id": "aromatics",
+          "name": "Tomatoes & Dried Lime",
+          "name_ar": "طماطم ولومي",
+          "removable": false
+        },
+        {
+          "id": "spices",
+          "name": "Gluten-Free Seafood Spices",
+          "name_ar": "بهارات بحرية غنية خالية من الجلوتين",
+          "removable": false
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "category": "drinks-extras",
+      "name": "Matrix Cola 330 ml",
+      "name_ar": "ماتركس كولا ٣٣٠ مل",
+      "description": "Refreshing Matrix Cola.",
+      "description_ar": "ماتركس كولا المنعشة.",
+      "basePrice": 0.5,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": false,
+      "order": 40,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/soft-drinks.png",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": []
+    },
+    {
+      "id": "prod-mtqa8mw5-0mf2w",
+      "category": "drinks-extras",
+      "name": "Matrix Cola Zero 330 ml",
+      "name_ar": "ماتركس كولا زيرو ٣٣٠ مل",
+      "description": "Refreshing Matrix Cola Zero Calories.",
+      "description_ar": "ماتركس كولا زيرو سعرات حرارية.",
+      "basePrice": 0.5,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": false,
+      "order": 41,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/prod-mtqa8mw5-0mf2w.png",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": []
+    },
+    {
+      "id": "matrix-orange",
+      "category": "drinks-extras",
+      "name": "Matrix Orange 330 ml",
+      "name_ar": "ماتركس برتقال ٣٣٠ مل",
+      "description": "Refreshing Matrix Orange.",
+      "description_ar": "ماتركس برتقال المنعش.",
+      "basePrice": 0.5,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": false,
+      "order": 42,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/matrix-orange.png",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": []
+    },
+    {
+      "id": "matrix-up",
+      "category": "drinks-extras",
+      "name": "Matrix Up 330 ml",
+      "name_ar": "ماتركس اب ٣٣٠ مل",
+      "description": "Refreshing Matrix Up.",
+      "description_ar": "ماتركس اب المنعش.",
+      "basePrice": 0.5,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": false,
+      "order": 43,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/matrix-up.png",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": []
+    },
+    {
+      "id": "matrix-up-zero",
+      "category": "drinks-extras",
+      "name": "Matrix Up Zero 330 ml",
+      "name_ar": "ماتركس اب زيرو ٣٣٠ مل",
+      "description": "Refreshing Matrix Up Zero Calories.",
+      "description_ar": "ماتركس اب زيرو سعرات حرارية.",
+      "basePrice": 0.5,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": false,
+      "order": 44,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/matrix-up-zero.png",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": []
+    },
+    {
+      "id": "mineral-water",
+      "category": "drinks-extras",
+      "name": "Mineral Water",
+      "name_ar": "ماء",
+      "description": "Pure bottled mineral water (500ml).",
+      "description_ar": "مياه معدنية طبيعية (500 مل).",
+      "basePrice": 0.5,
+      "currency": "JOD",
+      "available": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "isPreOrder24h": false,
+      "isImmediateDelivery": false,
+      "order": 45,
+      "imageUrl": "https://www.moespurebite.com/assets/images/products/mineral-water.avif",
+      "optionGroups": [],
+      "modifiers": [],
+      "ingredients": []
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Moe's PureBite Public Menu & Subscriptions API",
+    "version": "2.0.0",
+    "description": "Read-only AI-ready API for Moe's PureBite — Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman. Provides live menu items, prices in JOD, options, ingredients, JFDA accreditation details, working hours, and 4-week meal subscription schedules.",
+    "contact": {
+      "name": "Moe's PureBite",
+      "url": "https://www.moespurebite.com/contact"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://www.moespurebite.com",
+      "description": "Production"
+    }
+  ],
+  "paths": {
+    "/api/menu": {
+      "get": {
+        "operationId": "getMenu",
+        "summary": "Get complete gluten-free menu, categories, prices, and kitchen info",
+        "description": "Returns all active menu categories and dishes with Arabic/English names, descriptions, JOD prices, options, modifiers, ingredients, availability, and restaurant contact details.",
+        "parameters": [
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "description": "Optional category ID filter (e.g., burgers, sandwiches-quesadilla, chicken-boxes, daily-meals, salads, main-dishes, drinks-extras)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Optional search keyword across Arabic and English dish names/descriptions",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured menu JSON payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/subscriptions": {
+      "get": {
+        "operationId": "getSubscriptions",
+        "summary": "Get gluten-free meal subscription plans, prices, and 4-week rotating schedule",
+        "description": "Returns 14-day and monthly subscription prices, 4-week rotating schedule (Saturday–Thursday), meal library descriptions, delivery zone, and today's/tomorrow's Jordan-time daily meal window.",
+        "responses": {
+          "200": {
+            "description": "Structured subscription plans & schedule JSON payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/mcp": {
+      "post": {
+        "operationId": "mcpEndpoint",
+        "summary": "Model Context Protocol (MCP) Streamable HTTP JSON-RPC endpoint",
+        "description": "Supports MCP JSON-RPC 2.0 methods: initialize, tools/list, tools/call, resources/list, resources/read.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 MCP response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

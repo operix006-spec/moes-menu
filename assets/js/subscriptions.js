@@ -96,8 +96,8 @@ const SubscriptionApp = {
       'monthly': { '5_meals': '135', '6_meals': '160' }
     },
     mix: {
-      '14_days': { '5_meals': '85', '6_meals': '98' },
-      'monthly': { '5_meals': '160', '6_meals': '185' }
+      '14_days': { '5_meals': '50', '6_meals': '60' },
+      'monthly': { '5_meals': '95', '6_meals': '110' }
     },
     currency: { en: 'JOD', ar: 'دينار' }
   },

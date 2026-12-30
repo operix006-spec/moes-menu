@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Moe's PureBite",
+  "name_for_model": "moes_purebite_gluten_free_kitchen",
+  "description_for_human": "Jordan's first 100% dedicated gluten-free cloud kitchen in Amman — burgers, shawarma, crispy broasted chicken, daily bowls, Tawasi platters, and meal subscriptions.",
+  "description_for_model": "Query Moe's PureBite live gluten-free menu, prices in JOD, ingredients, 24h Tawasi catering platters, JFDA license details, operating hours (Sat-Thu 12:00-21:00 Amman), and 4-week meal subscription plans. Safe for celiac disease with zero cross-contamination.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://www.moespurebite.com/openapi.json"
+  },
+  "logo_url": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+  "contact_email": "wa.me/962792512221",
+  "legal_info_url": "https://www.moespurebite.com/privacy"
+}

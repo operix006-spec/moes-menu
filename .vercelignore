@@ -1,0 +1,15 @@
+node_modules/
+scratch/
+*.log
+*.ps1
+*.sql
+*.exe
+HOME.png
+MENU.png
+ORDER.png
+SIDE BAR.png
+ABOUT US.png
+generate_dish_cards.js
+generate_migration.js
+.github/
+SESSION_SUMMARY.md

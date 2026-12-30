@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.moespurebite.com/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/logo_new.jpg</image:loc>
+      <image:title>Moe's PureBite 100% Gluten-Free Kitchen Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/hero_home_sec.webp</image:loc>
+      <image:title>Moe's PureBite Gluten-Free Dishes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/menu</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/classic-burger.webp</image:loc>
+      <image:title>Classic Burger - كلاسيك برجر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/fire-burger.webp</image:loc>
+      <image:title>Fire Burger - فاير برجر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/bbq-burger.webp</image:loc>
+      <image:title>BBQ Burger - باربيكيو برجر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/prod-mv77bhgh-kpaja.webp</image:loc>
+      <image:title>Shawarma Sandwich - شاورما ساندويش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg</image:loc>
+      <image:title>Fajita Sandwich - فاهيتا سندويش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg</image:loc>
+      <image:title>BBQ Chicken Sandwich - باربكيو شيكن ساندويش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/zinger-wrap.webp</image:loc>
+      <image:title>Zinger Wrap Sandwich - زنجر راب ساندويش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/zinger-burger.webp</image:loc>
+      <image:title>Zinger Burger - زنجر برجر</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/grilled-chicken-sandwich.webp</image:loc>
+      <image:title>Grilled Chicken Sandwich - جريلد تشيكن ساندويتش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/broasted-4.webp</image:loc>
+      <image:title>Broasted 4 Pieces - بروستد 4 قطع</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/broasted-8.webp</image:loc>
+      <image:title>Broasted 8 Pieces - بروستد 8 قطع</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/zinger-box.webp</image:loc>
+      <image:title>Zinger Box - زنجر بوكس</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/greek-salad.webp</image:loc>
+      <image:title>Greek Salad - سلطة يونانية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/caesar-salad.webp</image:loc>
+      <image:title>Classic Caesar Salad - سلطة سيزر كلاسيكية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/uzbekian.webp</image:loc>
+      <image:title>Uzbekian (Meat / Chicken) - أوزبكيان (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/kabsa.webp</image:loc>
+      <image:title>Kabsa (Meat / Chicken) - كبسة (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/mandi.webp</image:loc>
+      <image:title>Mandi (Meat / Chicken) - مندي (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/biryani.webp</image:loc>
+      <image:title>Biryani (Meat / Chicken) - برياني (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/zarb.webp</image:loc>
+      <image:title>Zarb (Meat / Chicken) - زرب (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/ouzi.webp</image:loc>
+      <image:title>Ouzi (Meat / Chicken) - أوزي (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/zurbian.webp</image:loc>
+      <image:title>Zurbian (Meat / Chicken) - زربيان (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/qidreh-khaliliyeh.webp</image:loc>
+      <image:title>Qidreh Khaliliyeh (Meat / Chicken) - قدرة خليلية (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/chicken-madghout.webp</image:loc>
+      <image:title>Madghout (Meat / Chicken) - مضغوط (لحمة / دجاج)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/dawood-basha.webp</image:loc>
+      <image:title>Dawood Basha - داوود باشا</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/armenian-kofta.webp</image:loc>
+      <image:title>Armenian Kofta with Potatoes - كفتة أرمنية بالبطاطا</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/tahini-kofta.webp</image:loc>
+      <image:title>Tahini Kofta - كفتة بالطحينية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/kebab-hindi.webp</image:loc>
+      <image:title>Indian Kebab - كباب هندي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/sayadieh-fish.webp</image:loc>
+      <image:title>Fish Sayadieh - صيادية سمك</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/soft-drinks.png</image:loc>
+      <image:title>Matrix Cola 330 ml - ماتركس كولا ٣٣٠ مل</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/products/prod-mtqa8mw5-0mf2w.png</image:loc>
+      <image:title>Matrix Cola Zero 330 ml - ماتركس كولا زيرو ٣٣٠ مل</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/subscriptions</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/subscription_hero.jpg</image:loc>
+      <image:title>Moe's PureBite Gluten-Free Meal Subscriptions</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/about</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.moespurebite.com/assets/images/jfda_cert.jpg</image:loc>
+      <image:title>JFDA Official Gluten-Free License Certificate</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/contact</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/privacy</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.50</priority>
+  </url>
+</urlset>

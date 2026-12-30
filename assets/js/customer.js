@@ -433,6 +433,13 @@ const CustomerApp = {
 
         <!-- Footer -->
         <footer class="home-footer-compact">
+          <nav aria-label="Site links" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:10px;font-size:0.8rem;font-weight:700;color:var(--c-forest);">
+            <a href="/menu">${i18n("nav_menu")}</a>
+            <a href="/subscriptions">${i18n("nav_subscriptions")}</a>
+            <a href="/about">${i18n("nav_about")}</a>
+            <a href="/contact">${MoeStore.getLang() === "ar" ? "التواصل والموقع" : "Contact"}</a>
+            <a href="/privacy">${MoeStore.getLang() === "ar" ? "الخصوصية" : "Privacy"}</a>
+          </nav>
           <div class="footer-copyright">
             © ${new Date().getFullYear()} ${settings.restaurantName}. ${i18n("footer_rights")}
           </div>
@@ -1827,6 +1834,13 @@ const CustomerApp = {
 
         <!-- 8. Minimal Footer -->
         <footer class="about-minimal-footer">
+          <nav aria-label="Site links" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:10px;font-size:0.8rem;font-weight:700;color:var(--c-forest);">
+            <a href="/">${i18n("nav_home")}</a>
+            <a href="/menu">${i18n("nav_menu")}</a>
+            <a href="/subscriptions">${i18n("nav_subscriptions")}</a>
+            <a href="/contact">${MoeStore.getLang() === "ar" ? "التواصل والموقع" : "Contact"}</a>
+            <a href="/privacy">${MoeStore.getLang() === "ar" ? "الخصوصية" : "Privacy"}</a>
+          </nav>
           <p><span dir="ltr">© ${new Date().getFullYear()} ${settings.restaurantName || "Moe's PureBite"}</span> - ${i18n("footer_rights")}</p>
           <div style="margin-top: 12px; font-size: 0.85rem; color: var(--c-text-muted); display: flex; align-items: center; justify-content: center; gap: 6px;">
             <span>${i18n("powered_by")}</span>
@@ -1928,6 +1942,14 @@ const CustomerApp = {
         </div>
       </section>
       <footer class="about-minimal-footer">
+        <nav aria-label="Site links" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:10px;font-size:0.8rem;font-weight:700;color:var(--c-forest);">
+          <a href="/">${i18n("nav_home")}</a>
+          <a href="/menu">${i18n("nav_menu")}</a>
+          <a href="/subscriptions">${i18n("nav_subscriptions")}</a>
+          <a href="/about">${i18n("nav_about")}</a>
+          <a href="/contact">${MoeStore.getLang() === "ar" ? "التواصل والموقع" : "Contact"}</a>
+          <a href="/privacy">${MoeStore.getLang() === "ar" ? "الخصوصية" : "Privacy"}</a>
+        </nav>
         <p><span dir="ltr">© ${new Date().getFullYear()} ${restName}</span> - ${i18n("footer_rights")}</p>
         <div style="margin-top: 12px; font-size: 0.85rem; color: var(--c-text-muted); display: flex; align-items: center; justify-content: center; gap: 6px;">
           <span>${i18n("powered_by")}</span>
