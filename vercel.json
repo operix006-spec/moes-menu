@@ -8,7 +8,7 @@
   "proxy": {
     "entrypoint": "proxy.js",
     "matcher": [
-      "/((?!assets/|api/|\\.well-known/|favicon\\.ico|robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt|openapi\\.json|7c9e4b2a1f8d4e609a3c5b7d2e8f1a4c\\.txt).*)"
+      "/((?!assets/|api/|_vercel/|\\.well-known/|.*\\.(?:md|txt|xml|json|ico|png|jpg|webp|webmanifest)$).*)"
     ]
   },
   "functions": {
@@ -17,22 +17,36 @@
     }
   },
   "rewrites": [
-    { "source": "/subscriptions", "destination": "/subscriptions.html" },
-    { "source": "/menu", "destination": "/menu.html" },
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/docs", "destination": "/docs.html" },
-    { "source": "/mcp", "destination": "/mcp.html" },
-    { "source": "/api/v1/menu", "destination": "/api/menu" },
-    { "source": "/api/v1/menu.json", "destination": "/api/menu" },
-    { "source": "/api/v1/subscriptions", "destination": "/api/subscriptions" },
-    { "source": "/api/v1/subscriptions.json", "destination": "/api/subscriptions" },
-    { "source": "/api/v1/mcp", "destination": "/api/mcp" },
-    { "source": "/api/menu.json", "destination": "/api/menu" },
-    { "source": "/api/subscriptions.json", "destination": "/api/subscriptions" },
     {
-      "source": "/api/((?!menu$|menu\\.json$|subscriptions$|subscriptions\\.json$|mcp$|markdown$|not-found$|v1/menu$|v1/menu\\.json$|v1/subscriptions$|v1/subscriptions\\.json$|v1/mcp$).+)",
+      "source": "/api/v1/menu",
+      "destination": "/api/menu"
+    },
+    {
+      "source": "/api/v1/menu.json",
+      "destination": "/api/menu"
+    },
+    {
+      "source": "/api/v1/subscriptions",
+      "destination": "/api/subscriptions"
+    },
+    {
+      "source": "/api/v1/subscriptions.json",
+      "destination": "/api/subscriptions"
+    },
+    {
+      "source": "/api/v1/mcp",
+      "destination": "/api/mcp"
+    },
+    {
+      "source": "/api/menu.json",
+      "destination": "/api/menu"
+    },
+    {
+      "source": "/api/subscriptions.json",
+      "destination": "/api/subscriptions"
+    },
+    {
+      "source": "/api/((?!menu$|menu\\.json$|subscriptions$|subscriptions\\.json$|mcp$|product-image$|not-found$|v1/menu$|v1/menu\\.json$|v1/subscriptions$|v1/subscriptions\\.json$|v1/mcp$).+)",
       "destination": "/api/not-found"
     }
   ],
@@ -40,52 +54,155 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/((?!assets/|api/|_vercel/|\\.well-known/|.*\\.\\w+$).*)",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Vary", "value": "Accept" }
+        {
+          "key": "Link",
+          "value": "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/api-catalog>; rel=\"api-catalog\", </openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\", </docs>; rel=\"service-doc\"; type=\"text/html\""
+        }
       ]
     },
     {
-      "source": "/(menu|subscriptions|about|contact|privacy|docs|mcp)",
+      "source": "/(.*)\\.md",
       "headers": [
-        { "key": "Vary", "value": "Accept" }
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(build|fonts|share)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/opt/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/((?!opt/).*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/assets/icons/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
       ]
     },
     {
       "source": "/(llms\\.txt|llms-full\\.txt|robots\\.txt)",
       "headers": [
-        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
       ]
     },
     {
       "source": "/sitemap.xml",
       "headers": [
-        { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/site.webmanifest",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/manifest+json; charset=utf-8"
+        }
       ]
     },
     {
       "source": "/.well-known/api-catalog",
       "headers": [
-        { "key": "Content-Type", "value": "application/linkset+json; charset=utf-8" },
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        {
+          "key": "Content-Type",
+          "value": "application/linkset+json; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
       ]
     },
     {
-      "source": "/(.well-known/.*|openapi\\.json|api/.*\\.json)",
+      "source": "/(.well-known/.*|openapi\\.json)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
       ]
     },
     {
-      "source": "/(admin\\.html|scratch/.*)",
+      "source": "/(admin|admin\\.html)",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     }
   ]

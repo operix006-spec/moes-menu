@@ -85,15 +85,29 @@ const CustomerApp = {
     let url = path;
     let size = "";
     if (path.startsWith("/api/product-image")) {
+      // Photo stored inside the database. If the service is unreachable, use the copy made by the last build.
       url = `${path}&w=${full ? 960 : 480}`;
-      size = ' width="480" height="402"';
-      attrs += ` onerror="this.onerror=null;this.src='assets/images/logo_circle.png'"`;
+      size = known ? ` width="${known[1]}" height="${known[2]}"` : ' width="480" height="402"';
+      attrs += ` data-copy="${known ? known[0] : ""}" onerror="CustomerApp.photoFailed(this)"`;
     } else if (known) {
       url = full ? path : known[0];
       size = full ? ` width="${known[3]}" height="${known[4]}"` : ` width="${known[1]}" height="${known[2]}"`;
     }
     const safeAlt = String(alt || "").replace(/"/g, "&quot;");
     return `<img src="${url}" alt="${safeAlt}"${size}${cls ? ` class="${cls}"` : ""}${style ? ` style="${style}"` : ""} loading="${eager ? "eager" : "lazy"}"${eager ? ' fetchpriority="high"' : ""} decoding="async"${attrs ? " " + attrs.trim() : ""} />`;
+  },
+
+  photoFailed(img) {
+    const copy = img.dataset.copy;
+    img.dataset.copy = "";
+    if (!copy) img.onerror = null;
+    img.src = copy || "assets/images/logo_circle.png";
+  },
+
+  // Light version of a photo used as a CSS background
+  lightSrc(src) {
+    const known = typeof MOE_IMAGES !== "undefined" && MOE_IMAGES[String(src).replace(/^\//, "")];
+    return known ? known[0] : src;
   },
 
   waLink() {
@@ -279,7 +293,7 @@ const CustomerApp = {
     const isSub = window.location.pathname.includes("subscriptions");
     const links = document.querySelectorAll(".sidebar-nav-item");
     links.forEach(l => {
-      const href = l.getAttribute("href");
+      const href = l.dataset.route || l.getAttribute("href");
       if ((isSub && href.includes("subscriptions")) || (!isSub && href === hash)) {
         l.classList.add("active");
       } else {
@@ -374,7 +388,7 @@ const CustomerApp = {
       <div class="home-view">
         
         <!-- Compact Restaurant Hero -->
-        <section class="home-hero-compact" style="background: linear-gradient(135deg, rgba(4, 43, 30, 0.88) 0%, rgba(6, 59, 41, 0.70) 50%, rgba(4, 43, 30, 0.88) 100%), url('${CustomerApp.T(homeContent, 'heroImageBg') || 'assets/images/hero_home_bg.webp'}') center/cover no-repeat; background-size: 200% 200%, cover;">
+        <section class="home-hero-compact" style="background: linear-gradient(135deg, rgba(4, 43, 30, 0.88) 0%, rgba(6, 59, 41, 0.70) 50%, rgba(4, 43, 30, 0.88) 100%), url('${this.lightSrc(CustomerApp.T(homeContent, 'heroImageBg') || 'assets/images/hero_home_bg.webp')}') center/cover no-repeat; background-size: 200% 200%, cover;">
           <div class="hero-brand-col">
             <div class="hero-logo-small logo-subtle-glow">
               ${this.pic(CustomerApp.T(homeContent, 'heroLogo') || settings.logoPath || 'assets/images/logo_new.jpg', `${settings.restaurantName} Logo`, { eager: true })}
@@ -2136,6 +2150,8 @@ const CustomerApp = {
   updateWorkingHoursTopBar() {
     const bar = document.getElementById("working-hours-sticky-bar");
     if (!bar) return;
+    // The page arrives with the right hours; replace them only once the live settings are here
+    if (window.MoeStore && !MoeStore.isLoaded && MoeStore.getLang() === "ar" && bar.textContent.trim()) return;
 
     const status = this.getKitchenWorkingStatus();
     if (!status.enabled) {

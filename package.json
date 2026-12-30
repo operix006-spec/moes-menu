@@ -3,11 +3,12 @@
   "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Moe's PureBite — Jordan's First 100% Dedicated Gluten-Free Cloud Kitchen & Meal Subscriptions",
+  "description": "Moe's PureBite: gluten-free kitchen and meal subscriptions in Amman, Jordan",
   "scripts": {
-    "sync:seo": "node scripts/sync-seo.mjs",
-    "submit:index": "node scripts/submit-indexing.mjs",
-    "verify:seo": "node scripts/verify-seo.mjs"
+    "build:site": "node scripts/build.mjs",
+    "sync:seo": "node scripts/build.mjs",
+    "verify:seo": "node scripts/verify-seo.mjs",
+    "submit:index": "node scripts/submit-indexing.mjs"
   },
   "dependencies": {
     "@vercel/functions": "^4.0.9",

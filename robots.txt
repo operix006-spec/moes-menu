@@ -1,75 +1,26 @@
-# Moe's PureBite — Robots & AI Crawler Policy
+# Moe's PureBite. Every search engine and AI assistant is welcome.
 User-agent: *
 Allow: /
-Disallow: /admin.html
-Disallow: /scratch/
+Disallow: /admin
 
-# Major Search Engines
-User-agent: Googlebot
-Allow: /
-Disallow: /admin.html
-
-User-agent: Bingbot
-Allow: /
-Disallow: /admin.html
-
-User-agent: Applebot
-Allow: /
-Disallow: /admin.html
-
-# AI Search & Generative Engines (GEO)
+# AI search and assistants
 User-agent: GPTBot
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
+User-agent: Claude-User
+User-agent: Claude-SearchBot
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: Perplexity-User
-Allow: /
-
 User-agent: Google-Extended
-Allow: /
-
 User-agent: Applebot-Extended
-Allow: /
-
 User-agent: Meta-ExternalAgent
-Allow: /
-
 User-agent: meta-externalfetcher
-Allow: /
-
 User-agent: Amazonbot
-Allow: /
-
-User-agent: Cohere-ai
-Allow: /
-
 User-agent: DuckAssistBot
-Allow: /
-
-User-agent: YouBot
-Allow: /
-
+User-agent: MistralAI-User
 User-agent: CCBot
 Allow: /
+Disallow: /admin
 
 Sitemap: https://www.moespurebite.com/sitemap.xml
-# LLMs & Agent Docs: https://www.moespurebite.com/llms.txt
-# Full Catalog Markdown: https://www.moespurebite.com/llms-full.txt
-# MCP Server Endpoint: https://www.moespurebite.com/api/mcp

@@ -1,295 +1,1952 @@
-# Moe's PureBite — Complete Bilingual Reference (SEO / GEO / AI Knowledge Base)
+# مطبخ خالٍ من الغلوتين · عمّان صُمم خصيصًا لمرضى (السيلياك) ولكل من يختار تناول الأطعمة الخالية من الغلوتين دون التنازل عن المذاق
 
-> Moe's PureBite Gluten-Free Kitchen — PURE FOOD. PURE LIFE. (غذاء نقي. حياة نقية.)
-> Website: https://www.moespurebite.com | WhatsApp: https://wa.me/962792512221 | Phone: +962792512221
+[تصفح المنيو](https://www.moespurebite.com/#menu) [استكشف الاشتراكات](https://www.moespurebite.com/subscriptions)
 
-## Business Overview
-- **Name**: Moe's PureBite / مطبخ Moe's PureBite
-- **Type**: 100% Dedicated Gluten-Free Cloud Kitchen (Delivery & Pickup Only, No Dine-In)
-- **Address**: Marj Al-Hamam, opposite Grape Village Hotel, Amman, Jordan (مرج الحمام، مقابل فندق قرية العنب)
-- **Coordinates**: 31.8891697, 35.8578758 — https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z
-- **Hours**: Saturday–Thursday 12:00–21:00 (Asia/Amman); Friday: 24h advance Tawasi pre-orders only
-- **JFDA License**: Officially licensed by the Jordan Food & Drug Administration (JFDA) for preparing and selling 100% gluten-free foods. / مرخص رسمياً من المؤسسة العامة للغذاء والدواء الأردنية (JFDA) لإعداد وبيع أطعمة خالية ١٠٠٪ من الجلوتين.
-- **Celiac Society Discount**: 10% permanent discount for members of the Celiac Care Providers Society - Jordan. / خصم دائم ١٠٪ لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية.
-- **Delivery Radius (Subscriptions)**: 10 km (Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun)
-- **Social**: Instagram https://www.instagram.com/moespurebite/ | Facebook https://www.facebook.com/profile.php?id=61593905459420
+خالٍ من الجلوتين • آمن للسيلياك • لا للتلوث التبادلي • مكونات طازجة
 
-## Complete Menu (42 Items across 7 Categories)
+## ماذا تشتهي اليوم؟
 
-### Burgers / البرجر (3 items)
+[الكل](https://www.moespurebite.com/#menu) [البرجر](https://www.moespurebite.com/#menu) [الساندويشات والكساديا](https://www.moespurebite.com/#menu) [الدجاج والبروستد](https://www.moespurebite.com/#menu) [الوجبات اليومية](https://www.moespurebite.com/#menu) [السلطات](https://www.moespurebite.com/#menu) [التواصي](https://www.moespurebite.com/#menu) [مشروبات وإضافات](https://www.moespurebite.com/#menu)
 
-- **Classic Burger (كلاسيك برجر)** — **4.75 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: 100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & Mooz Sauce.
-  - AR: 100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز.
-  - Option [Size & Meal / الحجم ونوع الطلب, Required]: Single (100g) - Sandwich Only (سنجل (100g) - ساندويش فقط): 4.75 JOD; Single (100g) - Meal ( Fries & Matrix) (سنجل (100g) - وجبة (مع بطاطا وماتركس)): 6.25 JOD; Double (200g) - Sandwich Only (دبل (200g) - ساندويش فقط): 6.25 JOD; Double (200g) - Meal ( Fries & Matrix) (دبل (200g) - وجبة (مع بطاطا وكولا)): 7.75 JOD
-  - Ingredients: Gluten-Free Bun, 100g Beef Patty, Cheese (removable), Tomato (removable), Lettuce (removable), Mooz Sauce (removable)
-- **Fire Burger (فاير برجر)** — **4.99 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: 100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce, Mooz Sauce & Jalapeño.
-  - AR: 100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز والهلابينو (Jalapeño).
-  - Option [Size & Meal / الحجم ونوع الطلب, Required]: Single (100g) - Sandwich Only (سنجل (100g) - ساندويش فقط): 4.99 JOD; Single (100g) - Meal (Fries & Matrix) (سنجل (100g) - وجبة (مع بطاطا وماتركس)): 6.49 JOD; Double (200g) - Sandwich Only (دبل (200g) - ساندويش فقط): 6.49 JOD; Double (200g) - Meal (Fries & Matrix) (دبل (200g) - وجبة (مع بطاطا وماتركس)): 7.99 JOD
-  - Ingredients: Gluten-Free Bun, 100g Beef Patty, Cheese (removable), Tomato (removable), Lettuce (removable), Mooz Sauce (removable), Jalapeño (removable)
-- **BBQ Burger (باربيكيو برجر)** — **4.75 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: 100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & BBQ Sauce.
-  - AR: 100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص الباربيكيو (BBQ Sauce).
-  - Option [Size & Meal / الحجم ونوع الطلب, Required]: Single (100g) - Sandwich Only (سنجل (100g) - ساندويش فقط): 4.75 JOD; Single (100g) - Meal (Fries & Matrix) (سنجل (100g) - وجبة (مع بطاطا وماتركس)): 6.25 JOD; Double (200g) - Sandwich Only (دبل (200g) - ساندويش فقط): 6.25 JOD; Double (200g) - Meal (Fries & Matrix) (دبل (200g) - وجبة (مع بطاطا وماتركس)): 7.75 JOD
-  - Ingredients: Gluten-Free Bun, 100g Beef Patty, Cheese (removable), Tomato (removable), Lettuce (removable), BBQ Sauce (removable)
+### سلطة سيزر كلاسيكية
 
-### Sandwiches & Quesadilla / الساندويشات والكساديا (6 items)
+خس رومين طازج، بارميزان، كروتون وصوص السيزر.
 
-- **Shawarma Sandwich (شاورما ساندويش)** — **2.95 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Gluten-free spiced saj chicken shawarma with garlic mayo and pickles.
-  - AR: دجاج على الصاج بالتوابل الخالية من الغلوتين مع مثومة مايونيز ومخلل.
-  - Option [Meal Option / نوع الطلب, Required]: Sandwich Only (ساندويش فقط): 2.95 JOD; Make it a Meal (Fries & Matrix) (إضافة وجبة (بطاطا وماتركس)): 4.45 JOD; Add one more sandwich (اضافة ساندويش): 5.90 JOD
-  - Ingredients: Gluten-Free Bread, GF Spiced Chicken, Garlic Mayo (removable), Pickles (removable)
-- **Fajita Sandwich (فاهيتا سندويش)** — **3.25 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Seasoned chicken with bell peppers, onions, lettuce, melted cheese, and special fajita sauce in gluten-free bread.
-  - AR: دجاج، فلفل حلو، بصل، خس، جبنة وصوص الفاهيتا الخاص في خبز خالي من الغلوتين.
-  - Option [Meal Option / نوع الطلب, Required]: Sandwich Only (ساندويش فقط): 3.25 JOD; Make it a Meal (Fries & Matrix) (إضافة وجبة (بطاطا وماتركس)): 4.75 JOD
-  - Ingredients: Gluten-Free Bread, Chicken, Bell Pepper (removable), Onion (removable), Lettuce (removable), Cheese (removable), Special Fajita Sauce (removable)
-- **BBQ Chicken Sandwich (باربكيو شيكن ساندويش)** — **3.25 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Chicken grilled with onions, melted cheese, lettuce, and smoky BBQ sauce in gluten-free bread.
-  - AR: دجاج مع بصل، جبنة، خس وصوص الباربيكيو في خبز خالي من الغلوتين.
-  - Option [Meal Option / نوع الطلب, Required]: Sandwich Only (ساندويش فقط): 3.25 JOD; Make it a Meal (Fries & Matrix) (إضافة وجبة (بطاطا وماتركس)): 4.75 JOD
-  - Ingredients: Gluten-Free Bread, Chicken, Onion (removable), Cheese (removable), Lettuce (removable), BBQ Sauce (removable)
-- **Zinger Wrap Sandwich (زنجر راب ساندويش)** — **3.25 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Crispy gluten-free fried chicken wrapped with cheddar cheese, lettuce, and special cocktail sauce.
-  - AR: دجاج مقلي مقرمش خالي من الغلوتين مع جبنة شيدر، خس وكوكتيل صوص خاص.
-  - Option [Meal Option / نوع الطلب, Required]: Sandwich Only (ساندويش فقط): 3.25 JOD; Make it a Meal (Fries & Matrix) (إضافة وجبة (بطاطا وماتركس)): 4.75 JOD
-  - Ingredients: Gluten-Free Tortilla Wrap, Fried Chicken, Cheddar Cheese (removable), Lettuce (removable), Special Cocktail Sauce (removable)
-- **Zinger Burger (زنجر برجر)** — **4.25 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Consists of 2 pieces of crispy chicken with lettuce, tomatoes, cheese, and special sauce.
-  - AR: يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.
-  - Option [Make it Meal (Fries & Matrix) / إجعلها وجبة (بطاطا وماتركس), Required]: Meal (وجبة): 5.75 JOD; Sandwich (سندويشة): 4.25 JOD
-  - Extras: Extra Special Sauce (صوص خاص إضافي): +0.30 JOD
-  - Ingredients: Gluten-Free Bun, Crispy Chicken Fillet, Lettuce (removable), Cheese (removable), Tomato (removable), Special Sauce (removable)
-- **Grilled Chicken Sandwich (جريلد تشيكن ساندويتش)** — **4.99 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Grilled chicken breast (120g Chicken Breast) + lettuce + grilled tomato + cheese + burger bun.
-  - AR: صدر دجاج مشوي بوزن (120g Chicken Breast) + خس + بندورة مشوية + جبنة + خبز برجر بن (Burger Bun).
-  - Option [New Option Group / New Option Group, Required]: Standard (Standard): 4.99 JOD; Make it Meal (Fries + Soda) (وجبة (بطاطا+ماتركس)): 6.49 JOD
-  - Extras: Extra Cheese (جبنة اضافية): +0.40 JOD
-  - Ingredients: Gluten-Free Bun, 120g Grilled Chicken, Lettuce (removable), Grilled Tomato (removable), Cheese (removable)
+2.99 JOD
 
-### Chicken & Broasted / الدجاج والبروستد (3 items)
+### زنجر برجر
 
-- **Broasted 4 Pieces (بروستد 4 قطع)** — **6.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: 4 pieces of crispy gluten-free broasted chicken, served with fries and garlic dip,
-  - AR: 4 قطع بروستد دجاج مقرمش خالي من الغلوتين، يقدم مع البطاطا ,المثومة.
-  - Option [Flavor Preference / النكهة, Required]: Regular (عادي): 6.00 JOD
-  - Extras: Garlic Dip Sauce (مثومة إضافية): +0.30 JOD; Add Bun Bread (إضافة خبز البن): +1.00 JOD; Matrix Cola (ماتركس كولا): +0.50 JOD
-  - Ingredients: 4 Chicken Pieces, Fries (1 Person), Garlic Sauce (removable), Hot Sauce on the side (removable)
-- **Broasted 8 Pieces (بروستد 8 قطع)** — **11.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: 8 pieces of crispy gluten-free broasted chicken, served with fries and garlic sauce for two persons.
-  - AR: 8 قطع بروستد دجاج مقرمش خالي من الغلوتين، يقدم مع بطاطا ومثومة لشخصين.
-  - Option [Flavor Preference / النكهة, Required]: Regular (عادي): 11.00 JOD
-  - Extras: Garlic Dip Sauce (مثومة إضافية): +0.30 JOD; Add Bun Bread (إضافة خبز البن): +1.00 JOD; Matrix (ماتركس): +0.50 JOD
-  - Ingredients: 8 Chicken Pieces, Fries (2 People), Garlic Sause (removable), Side hot sauce (removable)
-- **Zinger Box (زنجر بوكس)** — **3.99 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: 3 Pieces of Crispy Chicken Tender with Garlic Sauce.
-  - AR: 3 قطع من الدجاج المقرمش (تندر) مع مثومة.
-  - Option [Available Sauces / خيارات الصوصات المتاحة, Required]: Garlic Sauce (ثومية (Garlic Sauce)): 3.99 JOD; Honey Mustard (هاني ماسترد (Honey Mustard)): 3.99 JOD; BBQ Sauce (باربيكيو (BBQ Sauce)): 3.99 JOD; Mooz Sauce (صوص سبيشل (Mooz Sauce)): 3.99 JOD
-  - Option [Quantities Options / عروض الكميات الإضافية, Required]: 3 Pieces (Base) (3 قطع الأساسي): 3.99 JOD; One more Piece (اضافة 1 قطعة تندر): 4.99 JOD; Two more pieces (اضافة قطعتين تندر): 5.99 JOD; Three more pieces (اضافة 3 قطع تندر): 6.99 JOD; Make it meal (Matrix & Fries) (اجعلها وجبة (بطاطا+ماتركس)): 5.24 JOD
-  - Extras: Extra Sauce (إضافة صوص إضافي): +0.50 JOD
-  - Ingredients: Zinger Pieces, Garlic Sauce (removable), Side Hot Sauce (removable)
+يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.
 
-### Daily Meals / الوجبات اليومية (8 items)
+4.25 JOD
 
-- **Chicken Cashew with Rice (شيكن كاجو مع الأرز)** — **7.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Chicken sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.
-  - AR: دجاج مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الغلوتين، يقدم مع أرز أبيض.
-  - Ingredients: Chicken, White Rice, Bell Pepper (removable), Onion (removable), Roasted Cashews (removable), GF Soy Sauce
-- **Shrimp Cashew with Rice (شرمب كاجو مع الأرز)** — **9.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Shrimp sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.
-  - AR: روبيان مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الغلوتين، يقدم مع أرز أبيض.
-  - Ingredients: Shrimp, White Rice, Bell Pepper (removable), Onion (removable), Roasted Cashews (removable), GF Soy Sauce
-- **Chicken Biryani (شيكن برياني)** — **6.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Chicken cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.
-  - AR: دجاج مع بصل مكرمل، بهارات هندية خالية من الغلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز البرياني.
-  - Ingredients: Chicken, White Rice, Caramelized Onion (removable), Tomato (removable), GF Indian Spices, Ginger & Garlic
-- **Shrimp Biryani (شرمب برياني)** — **9.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Shrimp cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.
-  - AR: روبيان مع بصل مكرمل، بهارات هندية خالية من الغلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز برياني.
-  - Ingredients: Shrimp, White Rice, Caramelized Onion (removable), Tomato (removable), GF Indian Spices, Ginger & Garlic
-- **Chicken Sweet & Sour (شيكن سويت اند سور)** — **7.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Chicken with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.
-  - AR: دجاج مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.
-  - Ingredients: Chicken, White Rice, Bell Pepper (removable), Pineapple Slices (removable), Special Sweet & Sour Sauce
-- **Shrimp Sweet & Sour (شرمب سويت اند سور)** — **9.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Shrimp with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.
-  - AR: روبيان مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.
-  - Ingredients: Shrimp, White Rice, Bell Pepper (removable), Pineapple Slices (removable), Special Sweet & Sour Sauce
-- **Shrimp Tempura (5 Pieces) (شرمب تيمبورا 5 حبات)** — **9.50 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Crispy shrimp fried in special gluten-free tempura batter, served with white rice.
-  - AR: روبيان مقلي بعجينة التيمبورا الخاصة الخالية من الغلوتين، يقدم مع أرز أبيض.
-  - Option [Pieces Option / عدد الحبات, Required]: 5 Pieces (Base) (5 حبات (الأساسي)): 9.50 JOD; 6 Pieces (+1 Extra Piece) (6 حبات (إضافة حبة)): 11.25 JOD; 7 Pieces (+2 Extra Pieces) (7 حبات (إضافة حبتين)): 13.00 JOD; 8 Pieces (+3 Extra Pieces) (8 حبات (إضافة 3 حبات)): 14.75 JOD
-  - Ingredients: Tempura Fried Shrimp, White Rice
-- **Chicken Pizzaiola with Potatoes (شيكن بيتزايولا مع بطاطا)** — **7.00 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Chicken in oregano tomato sauce topped with bell peppers, sliced olives, and mozzarella cheese, served with potatoes.
-  - AR: دجاج بصوص الطماطم الخاص بالأوريجانو مع فلفل حلو، شرائح الزيتون وجبنة الموزاريلا، يقدم مع بطاطا.
-  - Ingredients: Chicken, Potatoes, Oregano Tomato Sauce, Bell Pepper (removable), Sliced Olives (removable), Mozzarella Cheese (removable)
+### زنجر بوكس
 
-### Salads / السلطات (2 items)
+3 قطع من الدجاج المقرمش (تندر) مع مثومة.
 
-- **Greek Salad (سلطة يونانية)** — **2.99 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Fresh cucumber, tomato, feta cheese, kalamata olives, red onion, and house herb vinaigrette.
-  - AR: خس، خيار، بندورة، زيتون أسود، وجبنة فيتا مع صوص الليمون والزيت.
-  - Extras: Extra Feta Cheese (جبنة فيتا إضافية): +0.50 JOD
-  - Ingredients: Cucumber (removable), Tomato (removable), Feta Cheese (removable), Olives (removable), Red Onion (removable), Special Dressing (removable)
-- **Classic Caesar Salad (سلطة سيزر كلاسيكية)** — **2.99 JOD** [Available | Immediate Delivery (توصيل فوري)]
-  - EN: Crisp romaine, parmesan, croutons, and Caesar dressing.
-  - AR: خس رومين طازج، بارميزان، كروتون وصوص السيزر.
-  - Extras: Extra Grilled Chicken (دجاج مشوي إضافي): +1.00 JOD; Extra Caesar Dressing (صوص سيزر إضافي): +0.30 JOD; Add Grilled Chicken (إضافة دجاج مشوي): +1.00 JOD
-  - Ingredients: Lettuce, Grilled Chicken (removable), Parmesan Cheese (removable), Caesar Dressing (removable)
+3.99 JOD
 
-### Tawasi / التواصي (14 items)
+[تصفح المنيو الكامل](https://www.moespurebite.com/#menu)
 
-- **Uzbekian (Meat / Chicken) (أوزبكيان (لحمة / دجاج))** — **10.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Authentic Uzbekian pilaf rice cooked with lamb meat or chicken, sweet carrots, raisins, and chickpeas.
-  - AR: أرز أوزبكي مطبوخ مع لحم الخاروف او الدجاج ، الجزر ، الزبيب، والحمص الحب.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 10.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 16.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 19.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 27.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Extra Chickpeas & Raisins (حمص حب وزبيب إضافي): +0.75 JOD; Almonds (لوز): +0.50 JOD; Additional Daqoos (دقوس اضافي): +0.50 JOD
-  - Ingredients: Spiced Rice, Carrots (removable), Raisins (removable), Chickpeas (removable)
-- **Kabsa (Meat / Chicken) (كبسة (لحمة / دجاج))** — **10.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Classic Kabsa with savory spiced basmati rice and roasted chicken, served with Daqoos.
-  - AR: كبسة مع أرز بسمتي مبهر ودجاج محمر ، تقدم مع صلصة الدقوس.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 10.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 16.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 19.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 27.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Extra Daqoos Sauce (دقوس إضافي): +0.50 JOD; Almonds (لوز): +0.50 JOD
-  - Ingredients: Kabsa Spiced Rice, Roasted Chicken, Daqoos Sauce (removable)
-- **Mandi (Meat / Chicken) (مندي (لحمة / دجاج))** — **9.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Traditional Mandi rice with chicken and Daqoos sauce.
-  - AR: أرز مندي تقليدي مع الدجاج وصلصة الدقوس.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 9.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 15.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 17.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 25.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Extra Daqoos Sauce (دقوس إضافي): +0.50 JOD; Almonds (لوز): +0.50 JOD
-  - Ingredients: Fragrant Mandi Rice, Roasted Chicken, Daqoos Sauce (removable)
-- **Biryani (Meat / Chicken) (برياني (لحمة / دجاج))** — **10.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Traditional fragrant Biryani rice cooked with saffron, rich spices, and fresh herbs.
-  - AR: أرز برياني مبهر غني بنكهات الزعفران والتوابل العطرية الأصيلة والمكسرات.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 10.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 16.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 19.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 27.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Extra Daqoos Sauce (دقوس إضافي): +0.50 JOD; Roasted Almonds & Nuts (لوز ومكسرات محمصة): +0.50 JOD
-  - Ingredients: Fragrant Biryani Rice, Fresh Chicken or Tender Meat
-- **Zarb (Meat / Chicken) (زرب (لحمة / دجاج))** — **11.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Authentic slow-cooked underground Zarb with smoked spiced basmati rice.
-  - AR: زرب بلدي مدخن على الأصول مع الأرز المبهر بالنكهة الغنية والشهية.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 11.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 18.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 21.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 30.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Extra Daqoos Sauce (دقوس إضافي): +0.50 JOD; Roasted Almonds & Nuts (لوز ومكسرات محمصة): +0.50 JOD
-  - Ingredients: Smoked Zarb Rice, Fresh Chicken or Tender Meat
-- **Ouzi (Meat / Chicken) (أوزي (لحمة / دجاج))** — **10.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Rich oriental spiced rice with sweet peas, carrots, warm spices, and roasted nuts.
-  - AR: أرز أوزي شرقي فاخر بالبازيلاء والجزر والتوابل الخاصة والمكسرات المحمصة.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 10.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 16.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 19.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 27.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Roasted Almonds & Nuts (لوز ومكسرات محمصة): +0.50 JOD
-  - Ingredients: Ouzi Spiced Rice with Veggies, Fresh Chicken or Tender Meat
-- **Zurbian (Meat / Chicken) (زربيان (لحمة / دجاج))** — **10.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Aromatic Zurbian rice slow-cooked with spiced golden potatoes and caramelized onions.
-  - AR: أرز زربيان عدني مطبوخ مع قطع البطاطا الذهبية والبصل المكرمل والتوابل الغنية.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 10.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 16.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 19.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 27.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Extra Daqoos Sauce (دقوس إضافي): +0.50 JOD; Roasted Almonds & Nuts (لوز ومكسرات محمصة): +0.50 JOD
-  - Ingredients: Spiced Zurbian Rice, Golden Potatoes (removable), Fresh Chicken or Tender Meat
-- **Qidreh Khaliliyeh (Meat / Chicken) (قدرة خليلية (لحمة / دجاج))** — **10.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Authentic Hebron Qidreh cooked with ghee, chickpeas, whole garlic cloves, and traditional spices.
-  - AR: قدرة خليلية على الأصول بالسمن البلدي وحب الحمص وفصوص الثوم والبهارات التراثية.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 10.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 16.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 19.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 27.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Roasted Almonds & Nuts (لوز ومكسرات محمصة): +0.50 JOD
-  - Ingredients: Qidreh Rice with Chickpeas & Garlic, Fresh Chicken or Tender Meat
-- **Madghout (Meat / Chicken) (مضغوط (لحمة / دجاج))** — **9.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Savory pressure-cooked chicken and rice in rich spiced tomato sauce.
-  - AR: مضغوط دجاج شهي محضر بالضغط مع الأرز وصلصة الطماطم الغنية والبهارات الخاصة.
-  - Option [Dish Protein & Weight (Required) / نوع اللحم والكمية (مطلوب), Required]: Chicken (1 Chicken) + 1 Daqoos (دجاج (دجاجة واحدة) + 1 دقوس): 9.00 JOD; Chicken (1.5 Chickens) + 2 Daqoos (دجاج (دجاجة ونصف) + 2 دقوس): 15.00 JOD; Chicken (2 Chickens) + 2 Daqoos (دجاج (دجاجتين) + 2 دقوس): 17.00 JOD; Chicken (3 Chickens) + 3 Daqoos (دجاج (3 دجاجات) + 3 دقوس): 25.00 JOD; Lamb Meat (2 KG) + 3 Daqoos (لحم خروف (2 كيلو) + 3 دقوس): 50.00 JOD; Lamb Meat (3 KG) + 5 Daqoos (لحم خروف (3 كيلو) + 5 دقوس): 72.00 JOD
-  - Extras: Extra Daqoos Sauce (دقوس إضافي): +0.50 JOD; Roasted Almonds & Nuts (لوز ومكسرات محمصة): +0.50 JOD
-  - Ingredients: Madghout Spiced Rice, Fresh Chicken or Tender Meat
-- **Dawood Basha (داوود باشا)** — **20.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Handcrafted meatballs with special seasoning, aromatic herbs, and extra virgin olive oil simmered in black pepper tomato sauce, served with rice. Available with fresh chicken or meat.
-  - AR: كرات اللحم بالتتبيلة الخاصة، أعشاب عطرية، زيت زيتون، وصلصة الطماطم الخاصة بالفلفل الأسود، يقدم مع الأرز. متوفر بالدجاج أو اللحم.
-  - Option [Portion Size (Required) / الكمية (مطلوب), Required]: 1 KG (1 كغم): 20.00 JOD; 2 KG (2 كغم): 38.00 JOD
-  - Ingredients: Special Seasoned Meatballs, Aromatic Herbs & Olive Oil, Black Pepper Tomato Sauce, Steamed Rice
-- **Armenian Kofta with Potatoes (كفتة أرمنية بالبطاطا)** — **22.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Grilled kofta with tomato slices and gluten-free seasonings, served with rice or mashed potatoes. Available with fresh chicken or meat.
-  - AR: كفتة مشوية، شرحات الطماطم، بهارات خالية من الغلوتين، تقدم مع الرز أو بطاطا مهروسة. متوفرة بالدجاج أو اللحم.
-  - Option [Portion Size (Required) / الكمية (مطلوب), Required]: 1 KG (1 كغم): 22.00 JOD; 2 KG (2 كغم): 40.00 JOD
-  - Ingredients: Grilled Kofta, Tomato Slices, Gluten-Free Seasoning, Rice or Mashed Potatoes
-- **Tahini Kofta (كفتة بالطحينية)** — **22.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Oven-baked kofta fingers with potato and onion slices in creamy lemon tahini sauce with garlic and pepper, served with basmati rice. Available with fresh chicken or meat.
-  - AR: أصابع الكفتة مشوية بالفرن مع شرحات البطاطا والبصل بصوص الطحينية والليمون، ثوم، فلفل، يقدم مع رز بسمتي. متوفرة بالدجاج أو اللحم.
-  - Option [Portion Size (Required) / الكمية (مطلوب), Required]: 1 KG (1 كغم): 22.00 JOD; 2 KG (2 كغم): 40.00 JOD
-  - Ingredients: Baked Kofta Fingers, Potatoes & Sliced Onions, Lemon Tahini Sauce, Garlic & Pepper, Basmati Rice
-- **Indian Kebab (كباب هندي)** — **22.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Oven-baked kebab fingers with olive oil served over roasted tomato sauce with toasted nuts, served with basmati rice. Available with fresh chicken or meat.
-  - AR: كباب مشوي بالفرن، زيت زيتون، يقدم على أرضية من صوص الطماطم المشوية، مكسرات، يقدم مع الرز البسمتي. متوفر بالدجاج أو اللحم.
-  - Option [Portion Size (Required) / الكمية (مطلوب), Required]: 1 KG (1 كغم): 22.00 JOD; 2 KG (2 كغم): 40.00 JOD
-  - Ingredients: Baked Kebab Fingers, Roasted Tomato Sauce & Olive Oil, Toasted Nuts, Basmati Rice
-- **Fish Sayadieh (صيادية سمك)** — **15.00 JOD** [Available | 24-Hour Advance Pre-Order (طلب مسبق قبل 24 ساعة)]
-  - EN: Crispy fried fish fillet, caramelized onions, tomatoes, dried lime, cooked with rice in rich gluten-free seafood spices. Available in 1 KG or 2 KG fish portion.
-  - AR: فيلية سمك مقلي، بصل مكرمل، طماطم، لومي، مطبوخ مع الرز بالبهارات البحرية الغنية والخالية من الجلوتين. متوفر بخيار 1 ك أو 2 ك سمك.
-  - Option [Portion Size (Required) / الكمية (مطلوب), Required]: 1 KG (1 كغم سمك): 15.00 JOD; 2 KG (2 كغم سمك): 28.00 JOD
-  - Extras: Extra Daqoos Sauce (دقوس إضافي): +0.50 JOD; Roasted Almonds & Nuts (لوز ومكسرات محمصة): +0.50 JOD
-  - Ingredients: Fried Fish Fillet, Caramelized Onion Rice, Tomatoes & Dried Lime, Gluten-Free Seafood Spices
+من نحن
 
-### Drinks & Extras / مشروبات وإضافات (6 items)
+## Moe's Pure Bite
 
-- **Matrix Cola 330 ml (ماتركس كولا ٣٣٠ مل)** — **0.50 JOD** [Available | Standard Delivery / Add-on]
-  - EN: Refreshing Matrix Cola.
-  - AR: ماتركس كولا المنعشة.
-- **Matrix Cola Zero 330 ml (ماتركس كولا زيرو ٣٣٠ مل)** — **0.50 JOD** [Available | Standard Delivery / Add-on]
-  - EN: Refreshing Matrix Cola Zero Calories.
-  - AR: ماتركس كولا زيرو سعرات حرارية.
-- **Matrix Orange 330 ml (ماتركس برتقال ٣٣٠ مل)** — **0.50 JOD** [Available | Standard Delivery / Add-on]
-  - EN: Refreshing Matrix Orange.
-  - AR: ماتركس برتقال المنعش.
-- **Matrix Up 330 ml (ماتركس اب ٣٣٠ مل)** — **0.50 JOD** [Available | Standard Delivery / Add-on]
-  - EN: Refreshing Matrix Up.
-  - AR: ماتركس اب المنعش.
-- **Matrix Up Zero 330 ml (ماتركس اب زيرو ٣٣٠ مل)** — **0.50 JOD** [Available | Standard Delivery / Add-on]
-  - EN: Refreshing Matrix Up Zero Calories.
-  - AR: ماتركس اب زيرو سعرات حرارية.
-- **Mineral Water (ماء)** — **0.50 JOD** [Available | Standard Delivery / Add-on]
-  - EN: Pure bottled mineral water (500ml).
-  - AR: مياه معدنية طبيعية (500 مل).
+تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الغلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الغلوتين لتستمتع بها أينما كنت.
 
-## Meal Subscriptions & 4-Week Rotating Schedule
+[اقرأ قصتنا](https://www.moespurebite.com/#about)
 
-### Subscription Packages
-- 14 Days (2 Weeks), 5 Meals/Week (Sun–Thu, 10 meals): **50 JOD**
-- 14 Days (2 Weeks), 6 Meals/Week (Sat–Thu, 12 meals): **60 JOD**
-- Monthly (4 Weeks), 5 Meals/Week (Sun–Thu, 20 meals): **95 JOD**
-- Monthly (4 Weeks), 6 Meals/Week (Sat–Thu, 24 meals): **110 JOD**
+## أسئلة سريعة
 
-### Weekly Meal Rotation (Single-Meal Pre-Order Also Available)
-Ordering cutoff in Jordan Time: 12:00 AM – 11:00 AM orders Today's meals; 11:00 AM – 12:00 AM orders Tomorrow's meals. Friday is OFF for subscriptions.
+### أين يقع Moe's PureBite؟
 
-#### WEEK1
-- **Saturday (السبت)**: Khaleeji Chicken Kabsa (كبسة خليجية بالدجاج) — 5.00 JOD [chicken] | Khaleeji Meat Kabsa (كبسة خليجية باللحم) — 6.25 JOD [meat]
-- **Sunday (الأحد)**: Creamy Mushroom Chicken (دجاج بالكريمة والفطر) — 5.00 JOD [chicken] | Creamy Mushroom Meatballs (كرات اللحم بالكريمة والفطر) — 6.25 JOD [meat]
-- **Monday (الاثنين)**: Indian Chicken Biryani (برياني هندي بالدجاج) — 5.00 JOD [chicken] | Indian Meat Biryani (برياني هندي باللحم) — 6.25 JOD [meat]
-- **Tuesday (الثلاثاء)**: Chicken Penne Pesto (بيني بيستو بالدجاج) — 4.50 JOD [chicken] | Meat Fusilli (فوسيلي باللحم) — 5.75 JOD [meat]
-- **Wednesday (الأربعاء)**: Chicken Zarb (زرب الدجاج) — 5.00 JOD [chicken] | Meat Zarb (زرب اللحم) — 6.25 JOD [meat]
-- **Thursday (الخميس)**: BBQ Chicken Breast (صدر دجاج باربيكيو) — 4.50 JOD [chicken] | Fish with Cream & Lemon (سمك بالكريمة والليمون) — 6.50 JOD [fish]
+مطبخنا في مرج الحمام في عمّان، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط، بدون صالة طعام.
 
-#### WEEK2
-- **Saturday (السبت)**: Chicken Mandi (مندي بالدجاج) — 5.00 JOD [chicken] | Meat Mandi (مندي باللحم) — 6.25 JOD [meat]
-- **Sunday (الأحد)**: Chicken Fajita (فاهيتا الدجاج) — 5.00 JOD [chicken] | Meat Fajita (فاهيتا اللحم) — 6.25 JOD [meat]
-- **Monday (الاثنين)**: Chinese Style Chicken and Vegetables (صيني دجاج وخضار) — 5.25 JOD [chicken] | Chinese Style Meat and Vegetables (صيني باللحم والخضار) — 6.50 JOD [meat]
-- **Tuesday (الثلاثاء)**: Chicken Fettuccine (فيتوتشيني بالدجاج) — 4.50 JOD [chicken] | Dawood Basha (Meat) (داوود باشا - لحم) — 5.75 JOD [meat]
-- **Wednesday (الأربعاء)**: Chicken Ouzi (أوزي الدجاج) — 5.00 JOD [chicken] | Meat Ouzi (أوزي اللحم) — 6.25 JOD [meat]
-- **Thursday (الخميس)**: Chicken Strips (ستريبس الدجاج) — 4.50 JOD [chicken] | Fish with Lemon & Herbs (سمك بالليمون والأعشاب) — 6.50 JOD [fish]
+### هل الأكل مناسب لمرضى السيلياك؟
 
-#### WEEK3
-- **Saturday (السبت)**: Chicken Zurbian (زربيان دجاج) — 5.00 JOD [chicken] | Meat Zurbian (زربيان لحم) — 6.25 JOD [meat]
-- **Sunday (الأحد)**: Lemon Garlic Chicken (دجاج بالليمون والثوم) — 5.00 JOD [chicken] | Meat & Potato Tajin (طاجن بطاطا باللحم) — 6.25 JOD [meat]
-- **Monday (الاثنين)**: Indian Chicken Curry (كاري دجاج هندي) — 5.00 JOD [chicken] | Indian Fish Curry (كاري السمك الهندي) — 6.25 JOD [fish]
-- **Tuesday (الثلاثاء)**: Chicken Spaghetti Marinara (سباغيتي مارينارا بالدجاج) — 4.50 JOD [chicken] | Meat Spaghetti Bolognese (سباغيتي بولونيز باللحم) — 5.75 JOD [meat]
-- **Wednesday (الأربعاء)**: Chicken Stroganoff (دجاج ستراجانوف) — 5.00 JOD [chicken] | Meatball Stroganoff (كرات لحم ستراجانوف) — 6.25 JOD [chicken]
-- **Thursday (الخميس)**: Chicken in Mushroom Sauce (صدر دجاج بصوص الفطر) — 4.50 JOD [chicken] | Armenian Kofta with Potatoes (Meat) (كفتة أرمنية بالبطاطا - لحم) — 6.50 JOD [meat]
+نعم. المطبخ كله مخصص للأكل الخالي من الجلوتين، بمعدات خاصة وخطوات تمنع التلوث المتبادل. ومعنا تصريح من المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين. إذا كانت عندك حساسية ثانية، أخبرنا قبل الطلب.
 
-#### WEEK4
-- **Saturday (السبت)**: Uzbekian Chicken (أوزباكيان الدجاج) — 5.00 JOD [chicken] | Uzbekian Meat (أوزباكيان اللحم) — 5.75 JOD [meat]
-- **Sunday (الأحد)**: Mexican Chicken (دجاج مكسيكي) — 5.00 JOD [chicken] | Mexican Meat (لحم مكسيكي) — 6.25 JOD [meat]
-- **Monday (الاثنين)**: Sweet & Sour Chicken (سويت ساور دجاج) — 5.25 JOD [chicken] | Kofta with Tahini (Meat) (كفتة بالطحينية - لحم) — 6.50 JOD [meat]
-- **Tuesday (الثلاثاء)**: Shell Pasta with Tomato Cream (Chicken) (شيل باستا بكريمة الطماطم (دجاج)) — 4.50 JOD [chicken] | Indian Kebab (Meat) (كباب هندي - لحم) — 5.75 JOD [meat]
-- **Wednesday (الأربعاء)**: Madghoot Chicken (دجاج مضغوط) — 5.00 JOD [chicken] | Minced Zucchini with Meat (كوسا مخشي باللحم (قطع كوسا)) — 6.25 JOD [meat]
-- **Thursday (الخميس)**: Chicken Fillet with Lemon and Coriander (فيليه دجاج بالليمون والكزبرة) — 4.50 JOD [chicken] | Fish Sayadieh (صيادية سمك) — 6.50 JOD [fish]
+### ماذا يمكنني أن أطلب؟
 
-## Frequently Asked Questions (FAQ)
-1. **Is Moe's PureBite 100% gluten-free?** Yes, the entire kitchen is dedicated exclusively to gluten-free preparation with zero wheat/gluten ingredients on site, safe for people with celiac disease.
-2. **Is it licensed?** Yes, officially licensed by the Jordan Food & Drug Administration (JFDA).
-3. **How do I order?** Order directly on WhatsApp (+962792512221), by phone (079-251-2221), via the web cart at https://www.moespurebite.com/#menu, or through the My Things delivery app.
-4. **Do Tawasi main dishes require advance notice?** Yes, Tawasi platters (Kabsa, Mandi, Biryani, Zarb, Ouzi, Zurbian, Qidreh, Madghout, Uzbekian, Kofta, Kebab Hindi, Sayadieh) require 24-hour pre-order.
-5. **Is there a Celiac Society discount?** Yes, 10% permanent discount for members of the Celiac Care Providers Society - Jordan.
+برجر، وساندويشات شاورما وزنجر، وبروستد، ووجبات يومية مع الأرز، وسلطات، وتواصي مثل المندي والكبسة والأوزي والزرب. كلها خالية من الجلوتين، والخبز كذلك.
+
+### كيف أطلب؟
+
+اختر أطباقك من المنيو وأرسل الطلب على واتساب. التواصي تحتاج طلباً مسبقاً قبل 24 ساعة.
+
+### هل عندكم اشتراك وجبات؟
+
+نعم. اختر 14 يوماً أو شهراً كاملاً، بخمس أو ست وجبات في الأسبوع. الجدول والأسعار في صفحة الاشتراكات.
+
+[كل الأسئلة](https://www.moespurebite.com/faq) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين؟](https://www.moespurebite.com/gluten-free)
+
+موقعنا
+
+## مرج الحمام، مقابل فندق قرية العنب
+
+عَمّان، الأردن • استلام من المطعم وتوصيل
+
+[فتح الموقع في خرائط Google](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z/data=!3m1!4b1!4m4!3m3!8m2!3d31.8891697!4d35.8578758?hl=en&entry=ttu&g_ep=EgoyMDI2MTAxNC4wIKXMDSoASAFQAw%3D%3D)
+
+## تواصل معنا
+
+[اتصل بنا](tel:+962792512221) [واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite!%20%D8%A3%D8%AA%D8%B5%D9%81%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [إنستغرام](https://www.instagram.com/moespurebite/) [فيسبوك](https://www.facebook.com/profile.php?id=61593905459420)
+
+[المنيو](https://www.moespurebite.com/menu) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en)
+
+© 2026 Moe's PureBite. جميع الحقوق محفوظة. مطبخ خالٍ من الجلوتين.
+
+بدعم من [Operix](https://www.operixsys.online/)
+
+
+---
+
+# منيو خالي من الجلوتين في عمّان
+
+عندنا 36 طبقاً، وكلها خالية من الجلوتين: برجر، شاورما، بروستد، وجبات يومية مع الأرز، سلطات وتواصي. الأسعار تبدأ من 2.95 دينار، والطلب على واتساب للتوصيل أو الاستلام من مرج الحمام.
+
+[ابدأ الطلب](https://www.moespurebite.com/#menu) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88.)
+
+[البرجر](https://www.moespurebite.com/menu#cat-burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu#cat-sandwiches-quesadilla) [الدجاج والبروستد](https://www.moespurebite.com/menu#cat-chicken-boxes) [الوجبات اليومية](https://www.moespurebite.com/menu#cat-daily-meals) [السلطات](https://www.moespurebite.com/menu#cat-salads) [التواصي](https://www.moespurebite.com/menu#cat-main-dishes) [مشروبات وإضافات](https://www.moespurebite.com/menu#cat-drinks-extras)
+
+## البرجر
+
+[كل التفاصيل عن قسم البرجر](https://www.moespurebite.com/menu/burgers)
+
+### كلاسيك برجر
+
+100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز.
+
+- سنجل (100g) - ساندويش فقط 4.75 دينار
+- سنجل (100g) - وجبة (مع بطاطا وماتركس) 6.25 دينار
+- دبل (200g) - ساندويش فقط 6.25 دينار
+- دبل (200g) - وجبة (مع بطاطا وكولا) 7.75 دينار
+
+**4.75 دينار** [اطلب](https://www.moespurebite.com/#order/classic-burger)
+
+### فاير برجر
+
+100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز والهلابينو (Jalapeño).
+
+- سنجل (100g) - ساندويش فقط 4.99 دينار
+- سنجل (100g) - وجبة (مع بطاطا وماتركس) 6.49 دينار
+- دبل (200g) - ساندويش فقط 6.49 دينار
+- دبل (200g) - وجبة (مع بطاطا وماتركس) 7.99 دينار
+
+**4.99 دينار** [اطلب](https://www.moespurebite.com/#order/fire-burger)
+
+### باربيكيو برجر
+
+100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص الباربيكيو (BBQ Sauce).
+
+- سنجل (100g) - ساندويش فقط 4.75 دينار
+- سنجل (100g) - وجبة (مع بطاطا وماتركس) 6.25 دينار
+- دبل (200g) - ساندويش فقط 6.25 دينار
+- دبل (200g) - وجبة (مع بطاطا وماتركس) 7.75 دينار
+
+**4.75 دينار** [اطلب](https://www.moespurebite.com/#order/bbq-burger)
+
+## الساندويشات والكساديا
+
+[كل التفاصيل عن قسم الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches)
+
+### شاورما ساندويش
+
+دجاج على الصاج بالتوابل الخالية من الجلوتين مع مثومة مايونيز ومخلل.
+
+- ساندويش فقط 2.95 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.45 دينار
+- اضافة ساندويش 5.9 دينار
+
+**2.95 دينار** [اطلب](https://www.moespurebite.com/#order/prod-mv77bhgh-kpaja)
+
+### فاهيتا سندويش
+
+دجاج، فلفل حلو، بصل، خس، جبنة وصوص الفاهيتا الخاص في خبز خالي من الجلوتين.
+
+- ساندويش فقط 3.25 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.75 دينار
+
+**3.25 دينار** [اطلب](https://www.moespurebite.com/#order/fajita-sandwich)
+
+### باربكيو شيكن ساندويش
+
+دجاج مع بصل، جبنة، خس وصوص الباربيكيو في خبز خالي من الجلوتين.
+
+- ساندويش فقط 3.25 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.75 دينار
+
+**3.25 دينار** [اطلب](https://www.moespurebite.com/#order/bbq-chicken-sandwich)
+
+### زنجر راب ساندويش
+
+دجاج مقلي مقرمش خالي من الجلوتين مع جبنة شيدر، خس وكوكتيل صوص خاص.
+
+- ساندويش فقط 3.25 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.75 دينار
+
+**3.25 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-wrap)
+
+### زنجر برجر
+
+يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.
+
+- وجبة 5.75 دينار
+- سندويشة 4.25 دينار
+
+**4.25 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-burger)
+
+### جريلد تشيكن ساندويتش
+
+صدر دجاج مشوي بوزن (120g Chicken Breast) + خس + بندورة مشوية + جبنة + خبز برجر بن (Burger Bun).
+
+- Standard 4.99 دينار
+- وجبة (بطاطا+ماتركس) 6.49 دينار
+
+**4.99 دينار** [اطلب](https://www.moespurebite.com/#order/grilled-chicken-sandwich)
+
+## الدجاج والبروستد
+
+[كل التفاصيل عن قسم الدجاج والبروستد](https://www.moespurebite.com/menu/broasted)
+
+### بروستد 4 قطع
+
+4 قطع بروستد دجاج مقرمش خالي من الجلوتين، يقدم مع البطاطا,المثومة.
+
+**6 دنانير** [اطلب](https://www.moespurebite.com/#order/broasted-4)
+
+### بروستد 8 قطع
+
+8 قطع بروستد دجاج مقرمش خالي من الجلوتين، يقدم مع بطاطا ومثومة لشخصين.
+
+**11 دينار** [اطلب](https://www.moespurebite.com/#order/broasted-8)
+
+### زنجر بوكس
+
+3 قطع من الدجاج المقرمش (تندر) مع مثومة.
+
+- ثومية (Garlic Sauce) 3.99 دينار
+- هاني ماسترد (Honey Mustard) 3.99 دينار
+- باربيكيو (BBQ Sauce) 3.99 دينار
+- صوص سبيشل (Mooz Sauce) 3.99 دينار
+- 3 قطع الأساسي 3.99 دينار
+- اضافة 1 قطعة تندر 4.99 دينار
+- اضافة قطعتين تندر 5.99 دينار
+- اضافة 3 قطع تندر 6.99 دينار
+- اجعلها وجبة (بطاطا+ماتركس) 5.24 دينار
+
+**3.99 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-box)
+
+## الوجبات اليومية
+
+[كل التفاصيل عن قسم الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals)
+
+### شيكن كاجو مع الأرز
+
+دجاج مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الجلوتين، يقدم مع أرز أبيض.
+
+**7 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-cashew)
+
+### شرمب كاجو مع الأرز
+
+روبيان مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الجلوتين، يقدم مع أرز أبيض.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-cashew)
+
+### شيكن برياني
+
+دجاج مع بصل مكرمل، بهارات هندية خالية من الجلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز البرياني.
+
+**6 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-biryani)
+
+### شرمب برياني
+
+روبيان مع بصل مكرمل، بهارات هندية خالية من الجلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز برياني.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-biryani)
+
+### شيكن سويت اند سور
+
+دجاج مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.
+
+**7 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-sweet-sour)
+
+### شرمب سويت اند سور
+
+روبيان مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-sweet-sour)
+
+### شرمب تيمبورا 5 حبات
+
+روبيان مقلي بعجينة التيمبورا الخاصة الخالية من الجلوتين، يقدم مع أرز أبيض.
+
+- 5 حبات (الأساسي) 9.5 دينار
+- 6 حبات (إضافة حبة) 11.25 دينار
+- 7 حبات (إضافة حبتين) 13 دينار
+- 8 حبات (إضافة 3 حبات) 14.75 دينار
+
+**9.5 دينار** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-tempura)
+
+### شيكن بيتزايولا مع بطاطا
+
+دجاج بصوص الطماطم الخاص بالأوريجانو مع فلفل حلو، شرائح الزيتون وجبنة الموزاريلا، يقدم مع بطاطا.
+
+**7 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-pizzaiola)
+
+## السلطات
+
+### سلطة يونانية
+
+خس، خيار، بندورة، زيتون أسود، وجبنة فيتا مع صوص الليمون والزيت.
+
+**2.99 دينار** [اطلب](https://www.moespurebite.com/#order/greek-salad)
+
+### سلطة سيزر كلاسيكية
+
+خس رومين طازج، بارميزان، كروتون وصوص السيزر.
+
+**2.99 دينار** [اطلب](https://www.moespurebite.com/#order/caesar-salad)
+
+## التواصي
+
+[كل التفاصيل عن قسم التواصي](https://www.moespurebite.com/menu/tawasi)
+
+### أوزبكيان (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز أوزبكي مطبوخ مع لحم الخاروف او الدجاج، الجزر، الزبيب، والحمص الحب.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/uzbekian)
+
+### كبسة (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+كبسة مع أرز بسمتي مبهر ودجاج محمر، تقدم مع صلصة الدقوس.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/kabsa)
+
+### مندي (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز مندي تقليدي مع الدجاج وصلصة الدقوس.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/mandi)
+
+### برياني (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز برياني مبهر غني بنكهات الزعفران والتوابل العطرية الأصيلة والمكسرات.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/biryani)
+
+### زرب (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+زرب بلدي مدخن على الأصول مع الأرز المبهر بالنكهة الغنية والشهية.
+
+**11 دينار** [اطلب](https://www.moespurebite.com/#order/zarb)
+
+### أوزي (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز أوزي شرقي فاخر بالبازيلاء والجزر والتوابل الخاصة والمكسرات المحمصة.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/ouzi)
+
+### زربيان (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز زربيان عدني مطبوخ مع قطع البطاطا الذهبية والبصل المكرمل والتوابل الغنية.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/zurbian)
+
+### قدرة خليلية (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+قدرة خليلية على الأصول بالسمن البلدي وحب الحمص وفصوص الثوم والبهارات التراثية.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/qidreh-khaliliyeh)
+
+### مضغوط (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+مضغوط دجاج شهي محضر بالضغط مع الأرز وصلصة الطماطم الغنية والبهارات الخاصة.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/chicken-madghout)
+
+### داوود باشا
+
+اطلب قبل 24 ساعة
+
+كرات اللحم بالتتبيلة الخاصة، أعشاب عطرية، زيت زيتون، وصلصة الطماطم الخاصة بالفلفل الأسود، يقدم مع الأرز. متوفر بالدجاج أو اللحم.
+
+- 1 كغم 20 دينار
+- 2 كغم 38 دينار
+
+**20 دينار** [اطلب](https://www.moespurebite.com/#order/dawood-basha)
+
+### كفتة أرمنية بالبطاطا
+
+اطلب قبل 24 ساعة
+
+كفتة مشوية، شرحات الطماطم، بهارات خالية من الجلوتين، تقدم مع الرز أو بطاطا مهروسة. متوفرة بالدجاج أو اللحم.
+
+- 1 كغم 22 دينار
+- 2 كغم 40 دينار
+
+**22 دينار** [اطلب](https://www.moespurebite.com/#order/armenian-kofta)
+
+### كفتة بالطحينية
+
+اطلب قبل 24 ساعة
+
+أصابع الكفتة مشوية بالفرن مع شرحات البطاطا والبصل بصوص الطحينية والليمون، ثوم، فلفل، يقدم مع رز بسمتي. متوفرة بالدجاج أو اللحم.
+
+- 1 كغم 22 دينار
+- 2 كغم 40 دينار
+
+**22 دينار** [اطلب](https://www.moespurebite.com/#order/tahini-kofta)
+
+### كباب هندي
+
+اطلب قبل 24 ساعة
+
+كباب مشوي بالفرن، زيت زيتون، يقدم على أرضية من صوص الطماطم المشوية، مكسرات، يقدم مع الرز البسمتي. متوفر بالدجاج أو اللحم.
+
+- 1 كغم 22 دينار
+- 2 كغم 40 دينار
+
+**22 دينار** [اطلب](https://www.moespurebite.com/#order/kebab-hindi)
+
+### صيادية سمك
+
+اطلب قبل 24 ساعة
+
+فيلية سمك مقلي، بصل مكرمل، طماطم، لومي، مطبوخ مع الرز بالبهارات البحرية الغنية والخالية من الجلوتين. متوفر بخيار 1 ك أو 2 ك سمك.
+
+- 1 كغم سمك 15 دينار
+- 2 كغم سمك 28 دينار
+
+**15 دينار** [اطلب](https://www.moespurebite.com/#order/sayadieh-fish)
+
+## مشروبات وإضافات
+
+### ماتركس كولا ٣٣٠ مل
+
+ماتركس كولا المنعشة.
+
+**0.5 دينار** [اطلب](https://www.moespurebite.com/#order/soft-drinks)
+
+### ماتركس كولا زيرو ٣٣٠ مل
+
+ماتركس كولا زيرو سعرات حرارية.
+
+**0.5 دينار** [اطلب](https://www.moespurebite.com/#order/prod-mtqa8mw5-0mf2w)
+
+### ماتركس برتقال ٣٣٠ مل
+
+ماتركس برتقال المنعش.
+
+**0.5 دينار** [اطلب](https://www.moespurebite.com/#order/matrix-orange)
+
+### ماتركس اب ٣٣٠ مل
+
+ماتركس اب المنعش.
+
+**0.5 دينار** [اطلب](https://www.moespurebite.com/#order/matrix-up)
+
+### ماتركس اب زيرو ٣٣٠ مل
+
+ماتركس اب زيرو سعرات حرارية.
+
+**0.5 دينار** [اطلب](https://www.moespurebite.com/#order/matrix-up-zero)
+
+### ماء
+
+مياه معدنية طبيعية (500 مل).
+
+**0.5 دينار** [اطلب](https://www.moespurebite.com/#order/mineral-water)
+
+## أسئلة شائعة
+
+### هل كل المنيو خالي من الجلوتين؟
+
+نعم. كل الأطباق والخبز والصوصات خالية من الجلوتين، لأن المطبخ كله مخصص لهذا الأكل.
+
+### هل المشروبات والسلطات خالية من الجلوتين أيضاً؟
+
+نعم، بما فيها قطع الخبز المحمص في سلطة السيزر.
+
+### كيف أطلب؟
+
+اختر الطبق من [المنيو](https://www.moespurebite.com/menu) واضغط «اطلب»، ثم أرسل السلة على واتساب. يمكنك أيضاً الاتصال على [079-251-2221](tel:+962792512221). ساعات العمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً.
+
+### عندي حساسية ثانية غير الجلوتين، ماذا أفعل؟
+
+أخبرنا بها قبل الطلب. مطبخنا خالٍ من الجلوتين، لكن بعض الأطباق فيها حليب أو بيض أو مكسرات أو سمسم أو سمك وروبيان.
+
+
+---
+
+# منيو الاشتراكات خالي من الجلوتين
+
+اشتراك وجبات خالية من الجلوتين في عمّان، لمدة 14 يوماً أو شهر، بخمس أو ست وجبات في الأسبوع. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين ومناسبة لمرضى السيلياك. اختر خطتك وأكّدها على واتساب.
+
+## نشرات وباقات الوجبات
+
+تصفح النشرات الرسمية للوجبات، الأسعار، وتفاصيل المطبخ المعتمد
+
+١ من ٥
+
+للاشتراك او الاستفسار عن التوصيل الرجاء التواصل عبر
+
+[079-251-2221](tel:+962792512221)
+
+## خيارات الاشتراك
+
+اختر المدة وعدد الوجبات الأسبوعية المناسبة لك
+
+المدة
+
+الوجبات الأسبوعية
+
+ملخص اختيارك
+
+شهري - ٦ وجبات / أسبوع
+
+لا يتطلب دفع إلكتروني • يتم التأكيد والتنسيق مباشرة عبر واتساب
+
+السعر الإجمالي
+
+185 دينار
+
+[تواصل عبر واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20%D9%88%D8%AC%D8%A8%D8%A7%D8%AA%20Moe's%20PureBite%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
+
+للتأكيد والتنسيق مباشرة مع المطبخ
+
+[أو اتصل بمويز مباشرة: 07 9251 2221](tel:+962792512221)
+
+## أسعار اشتراك الوجبات
+
+**أسعار الاشتراك**
+
+| المدة | في الأسبوع | عدد الوجبات | السعر | للوجبة الواحدة |
+| --- | --- | --- | --- | --- |
+| 14 يوماً | 5 وجبات (الأحد إلى الخميس) | 10 | 50 دينار | 5 دنانير |
+| 14 يوماً | 6 وجبات (السبت إلى الخميس) | 12 | 60 دينار | 5 دنانير |
+| شهر | 5 وجبات (الأحد إلى الخميس) | 20 | 95 دينار | 4.75 دينار |
+| شهر | 6 وجبات (السبت إلى الخميس) | 24 | 110 دينار | 4.58 دينار |
+
+## كيف يعمل الاشتراك؟
+
+1. تختار المدة: 14 يوماً أو شهراً.
+2. تختار خمس أو ست وجبات في الأسبوع.
+3. ترسل اختيارك على واتساب، ونؤكد معك العنوان وموعد البداية.
+4. لكل يوم خياران من الجدول، ويتغير الجدول على أربعة أسابيع.
+
+## أسئلة عن الاشتراك
+
+### كم سعر اشتراك الوجبات الخالية من الجلوتين؟
+
+14 يوماً، 5 وجبات (الأحد إلى الخميس): 50 دينار. 14 يوماً، 6 وجبات (السبت إلى الخميس): 60 دينار. شهر، 5 وجبات (الأحد إلى الخميس): 95 دينار. شهر، 6 وجبات (السبت إلى الخميس): 110 دينار.
+
+### ما أيام التوصيل؟
+
+خطة الخمس وجبات من الأحد إلى الخميس، وخطة الست وجبات من السبت إلى الخميس. الجمعة عطلة.
+
+### هل يصل الاشتراك إلى بيتي؟
+
+نوصل ضمن 10 كم من مرج الحمام، مثل مرج الحمام، السابع، البنيات، الصويفية، دير غبار، عبدون. خارج هذه المناطق راسلنا لننسّق معك.
+
+### هل الوجبات مناسبة لمرضى السيلياك؟
+
+نعم. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين.
+
+### كيف أشترك؟
+
+اختر المدة وعدد الوجبات في هذه الصفحة، ثم أرسل اختيارك على واتساب لنؤكد الموعد والعنوان. لا يوجد دفع إلكتروني في الموقع.
+
+
+---
+
+# برجر خالي من الجلوتين في عمّان
+
+نحضّر برجر لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك، فاير بالهلابينو، وباربيكيو. تختار سنجل 100 غرام أو دبل 200 غرام، وحده أو وجبة مع بطاطا ومشروب، والسعر من 4.75 دينار.
+
+[اطلب برجر](https://www.moespurebite.com/#menu/burgers) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AC%D8%B1%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
+
+## برجر اللحم
+
+### كلاسيك برجر
+
+100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز.
+
+- سنجل (100g) - ساندويش فقط 4.75 دينار
+- سنجل (100g) - وجبة (مع بطاطا وماتركس) 6.25 دينار
+- دبل (200g) - ساندويش فقط 6.25 دينار
+- دبل (200g) - وجبة (مع بطاطا وكولا) 7.75 دينار
+
+**4.75 دينار** [اطلب](https://www.moespurebite.com/#order/classic-burger)
+
+### فاير برجر
+
+100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز والهلابينو (Jalapeño).
+
+- سنجل (100g) - ساندويش فقط 4.99 دينار
+- سنجل (100g) - وجبة (مع بطاطا وماتركس) 6.49 دينار
+- دبل (200g) - ساندويش فقط 6.49 دينار
+- دبل (200g) - وجبة (مع بطاطا وماتركس) 7.99 دينار
+
+**4.99 دينار** [اطلب](https://www.moespurebite.com/#order/fire-burger)
+
+### باربيكيو برجر
+
+100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص الباربيكيو (BBQ Sauce).
+
+- سنجل (100g) - ساندويش فقط 4.75 دينار
+- سنجل (100g) - وجبة (مع بطاطا وماتركس) 6.25 دينار
+- دبل (200g) - ساندويش فقط 6.25 دينار
+- دبل (200g) - وجبة (مع بطاطا وماتركس) 7.75 دينار
+
+**4.75 دينار** [اطلب](https://www.moespurebite.com/#order/bbq-burger)
+
+## برجر الدجاج
+
+### زنجر برجر
+
+يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.
+
+- وجبة 5.75 دينار
+- سندويشة 4.25 دينار
+
+**4.25 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-burger)
+
+### جريلد تشيكن ساندويتش
+
+صدر دجاج مشوي بوزن (120g Chicken Breast) + خس + بندورة مشوية + جبنة + خبز برجر بن (Burger Bun).
+
+- Standard 4.99 دينار
+- وجبة (بطاطا+ماتركس) 6.49 دينار
+
+**4.99 دينار** [اطلب](https://www.moespurebite.com/#order/grilled-chicken-sandwich)
+
+## أين يختبئ الجلوتين في البرجر العادي؟
+
+الخبز هو المصدر الأول، لكنه ليس الوحيد. في المطاعم العادية انتبه إلى:
+
+- خلطة اللحم، إذا أُضيف إليها البقسماط أو الطحين.
+- الصوصات المكثّفة بالطحين.
+- البطاطا المقلية في زيت قُلي فيه دجاج مغطى بالطحين.
+- سطح الشوي والسكاكين التي يمر عليها الخبز العادي.
+
+لهذا لا يكفي تبديل الخبز وحده. اقرأ أكثر في [دليل الجلوتين](https://www.moespurebite.com/gluten-free).
+
+## أقسام ثانية من المنيو
+
+[الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+
+## أسئلة شائعة
+
+### هل خبز البرجر خالي من الجلوتين؟
+
+نعم. كل الخبز الذي نستخدمه خالي من الجلوتين.
+
+### هل البطاطا المقلية مناسبة لمرضى السيلياك؟
+
+نعم. لا يُقلى في مطبخنا أي شيء فيه قمح، فالزيت لا يختلط بالجلوتين.
+
+### كم سعر وجبة البرجر؟
+
+الساندويش من 4.75 دينار، والوجبة مع بطاطا ومشروب بزيادة 1.5 دينار.
+
+### كيف أطلب؟
+
+اختر الطبق من [المنيو](https://www.moespurebite.com/menu) واضغط «اطلب»، ثم أرسل السلة على واتساب. يمكنك أيضاً الاتصال على [079-251-2221](tel:+962792512221). ساعات العمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً.
+
+
+---
+
+# شاورما وساندويشات خالية من الجلوتين
+
+نعم، توجد في عمّان شاورما خالية من الجلوتين. نحضّر شاورما الدجاج بتوابل وخبز خاليين من الجلوتين مع المثومة والمخلل، ومعها زنجر وفاهيتا وباربيكيو تشيكن. الأسعار من 2.95 دينار.
+
+[اطلب ساندويش](https://www.moespurebite.com/#menu/sandwiches-quesadilla) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D9%8A%D8%B4%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
+
+## الساندويشات
+
+### شاورما ساندويش
+
+دجاج على الصاج بالتوابل الخالية من الجلوتين مع مثومة مايونيز ومخلل.
+
+- ساندويش فقط 2.95 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.45 دينار
+- اضافة ساندويش 5.9 دينار
+
+**2.95 دينار** [اطلب](https://www.moespurebite.com/#order/prod-mv77bhgh-kpaja)
+
+### فاهيتا سندويش
+
+دجاج، فلفل حلو، بصل، خس، جبنة وصوص الفاهيتا الخاص في خبز خالي من الجلوتين.
+
+- ساندويش فقط 3.25 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.75 دينار
+
+**3.25 دينار** [اطلب](https://www.moespurebite.com/#order/fajita-sandwich)
+
+### باربكيو شيكن ساندويش
+
+دجاج مع بصل، جبنة، خس وصوص الباربيكيو في خبز خالي من الجلوتين.
+
+- ساندويش فقط 3.25 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.75 دينار
+
+**3.25 دينار** [اطلب](https://www.moespurebite.com/#order/bbq-chicken-sandwich)
+
+### زنجر راب ساندويش
+
+دجاج مقلي مقرمش خالي من الجلوتين مع جبنة شيدر، خس وكوكتيل صوص خاص.
+
+- ساندويش فقط 3.25 دينار
+- إضافة وجبة (بطاطا وماتركس) 4.75 دينار
+
+**3.25 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-wrap)
+
+### زنجر برجر
+
+يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.
+
+- وجبة 5.75 دينار
+- سندويشة 4.25 دينار
+
+**4.25 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-burger)
+
+### جريلد تشيكن ساندويتش
+
+صدر دجاج مشوي بوزن (120g Chicken Breast) + خس + بندورة مشوية + جبنة + خبز برجر بن (Burger Bun).
+
+- Standard 4.99 دينار
+- وجبة (بطاطا+ماتركس) 6.49 دينار
+
+**4.99 دينار** [اطلب](https://www.moespurebite.com/#order/grilled-chicken-sandwich)
+
+## هل الشاورما فيها جلوتين عادة؟
+
+في الغالب نعم. الدجاج واللحم خاليان من الجلوتين بطبيعتهما، لكن الشاورما العادية تُلف بخبز قمح، وقد تحتوي خلطة التتبيل على طحين أو صويا صوص مصنوعة من القمح. كما أن السكين وسطح التحضير يلمسان الخبز طوال اليوم.
+
+عندنا المطبخ كله خالٍ من الجلوتين، فلا يوجد خبز عادي يلامس طعامك.
+
+## أقسام ثانية من المنيو
+
+[البرجر](https://www.moespurebite.com/menu/burgers) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+
+## أسئلة شائعة
+
+### من ماذا يُصنع خبز الشاورما عندكم؟
+
+من خلطة خالية من الجلوتين. إذا أردت معرفة المكونات بالتفصيل، اسألنا على واتساب قبل الطلب.
+
+### هل الزنجر المقرمش خالي من الجلوتين؟
+
+نعم. تغطية الدجاج نفسها خالية من الجلوتين، ونقليه في زيت لا يدخله القمح.
+
+### هل يمكن أن أطلب الساندويش كوجبة؟
+
+نعم، بزيادة 1.5 دينار تحصل على بطاطا ومشروب.
+
+### كيف أطلب؟
+
+اختر الطبق من [المنيو](https://www.moespurebite.com/menu) واضغط «اطلب»، ثم أرسل السلة على واتساب. يمكنك أيضاً الاتصال على [079-251-2221](tel:+962792512221). ساعات العمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً.
+
+
+---
+
+# بروستد خالي من الجلوتين
+
+بروستد دجاج مقرمش بتغطية خالية من الجلوتين، مع بطاطا ومثومة: 4 قطع بـ 6 دنانير، و8 قطع بـ 11 دينار. وعندنا زنجر بوكس من 3 قطع تندر بـ 3.99 دينار.
+
+[اطلب بروستد](https://www.moespurebite.com/#menu/chicken-boxes) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%B3%D8%AA%D8%AF%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
+
+## البروستد والزنجر
+
+### بروستد 4 قطع
+
+4 قطع بروستد دجاج مقرمش خالي من الجلوتين، يقدم مع البطاطا,المثومة.
+
+**6 دنانير** [اطلب](https://www.moespurebite.com/#order/broasted-4)
+
+### بروستد 8 قطع
+
+8 قطع بروستد دجاج مقرمش خالي من الجلوتين، يقدم مع بطاطا ومثومة لشخصين.
+
+**11 دينار** [اطلب](https://www.moespurebite.com/#order/broasted-8)
+
+### زنجر بوكس
+
+3 قطع من الدجاج المقرمش (تندر) مع مثومة.
+
+- ثومية (Garlic Sauce) 3.99 دينار
+- هاني ماسترد (Honey Mustard) 3.99 دينار
+- باربيكيو (BBQ Sauce) 3.99 دينار
+- صوص سبيشل (Mooz Sauce) 3.99 دينار
+- 3 قطع الأساسي 3.99 دينار
+- اضافة 1 قطعة تندر 4.99 دينار
+- اضافة قطعتين تندر 5.99 دينار
+- اضافة 3 قطع تندر 6.99 دينار
+- اجعلها وجبة (بطاطا+ماتركس) 5.24 دينار
+
+**3.99 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-box)
+
+## لماذا البروستد العادي ممنوع على مريض السيلياك؟
+
+لأن الدجاج يُغطى بطحين القمح قبل القلي. وحتى البطاطا التي تأتي معه تُقلى غالباً في الزيت نفسه، فينتقل إليها الجلوتين.
+
+عندنا التغطية خالية من الجلوتين، والمقلاة لا يدخلها القمح، فالوجبة كلها مناسبة: الدجاج والبطاطا والصوص.
+
+## أقسام ثانية من المنيو
+
+[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+
+## أسئلة شائعة
+
+### هل الصوصات خالية من الجلوتين؟
+
+نعم. المثومة والهاني ماسترد والباربيكيو والصوص الخاص كلها خالية من الجلوتين.
+
+### كم قطعة تكفي شخصين؟
+
+وجبة 8 قطع محضّرة لشخصين، مع بطاطا ومثومة.
+
+### هل البروستد مناسب للأطفال المصابين بالسيلياك؟
+
+نعم من ناحية الجلوتين. وإذا كانت عند طفلك حساسية ثانية، أخبرنا قبل الطلب.
+
+### كيف أطلب؟
+
+اختر الطبق من [المنيو](https://www.moespurebite.com/menu) واضغط «اطلب»، ثم أرسل السلة على واتساب. يمكنك أيضاً الاتصال على [079-251-2221](tel:+962792512221). ساعات العمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً.
+
+
+---
+
+# وجبات يومية خالية من الجلوتين
+
+وجبات كاملة للغداء أو العشاء، دجاج أو روبيان مع الأرز أو البطاطا: كاجو، برياني، سويت أند سور، تيمبورا وبيتزايولا. كلها خالية من الجلوتين، والصويا صوص أيضاً، والأسعار من 6 دنانير.
+
+[اطلب وجبتك](https://www.moespurebite.com/#menu/daily-meals) [شاهد الاشتراك](https://www.moespurebite.com/subscriptions)
+
+## وجبات اليوم
+
+### شيكن كاجو مع الأرز
+
+دجاج مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الجلوتين، يقدم مع أرز أبيض.
+
+**7 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-cashew)
+
+### شرمب كاجو مع الأرز
+
+روبيان مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الجلوتين، يقدم مع أرز أبيض.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-cashew)
+
+### شيكن برياني
+
+دجاج مع بصل مكرمل، بهارات هندية خالية من الجلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز البرياني.
+
+**6 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-biryani)
+
+### شرمب برياني
+
+روبيان مع بصل مكرمل، بهارات هندية خالية من الجلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز برياني.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-biryani)
+
+### شيكن سويت اند سور
+
+دجاج مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.
+
+**7 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-sweet-sour)
+
+### شرمب سويت اند سور
+
+روبيان مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-sweet-sour)
+
+### شرمب تيمبورا 5 حبات
+
+روبيان مقلي بعجينة التيمبورا الخاصة الخالية من الجلوتين، يقدم مع أرز أبيض.
+
+- 5 حبات (الأساسي) 9.5 دينار
+- 6 حبات (إضافة حبة) 11.25 دينار
+- 7 حبات (إضافة حبتين) 13 دينار
+- 8 حبات (إضافة 3 حبات) 14.75 دينار
+
+**9.5 دينار** [اطلب](https://www.moespurebite.com/#order/daily-shrimp-tempura)
+
+### شيكن بيتزايولا مع بطاطا
+
+دجاج بصوص الطماطم الخاص بالأوريجانو مع فلفل حلو، شرائح الزيتون وجبنة الموزاريلا، يقدم مع بطاطا.
+
+**7 دنانير** [اطلب](https://www.moespurebite.com/#order/daily-chicken-pizzaiola)
+
+## لماذا نهتم بالصويا صوص؟
+
+الصويا صوص العادية تُصنع من القمح، ولهذا فإن معظم الأطباق الآسيوية لا تناسب مريض السيلياك حتى لو كانت مع الأرز. نستخدم صويا صوص خالية من الجلوتين، وعجينة تيمبورا خالية منه كذلك.
+
+## تأكل عندنا أكثر من مرة في الأسبوع؟
+
+الاشتراك أوفر: تبدأ الخطة من 50 دينار، والجدول يتغير على أربعة أسابيع. [شاهد جدول الاشتراك وأسعاره](https://www.moespurebite.com/subscriptions).
+
+## أقسام ثانية من المنيو
+
+[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+
+## أسئلة شائعة
+
+### هل الأرز خالي من الجلوتين؟
+
+نعم، الأرز خالٍ من الجلوتين بطبيعته، ونطبخه ببهارات خالية منه.
+
+### هل عندكم خيارات بدون لحم أحمر؟
+
+نعم. كل الوجبات اليومية بالدجاج أو الروبيان.
+
+### هل يمكن طلب الوجبة لليوم نفسه؟
+
+نعم، خلال ساعات العمل: من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً.
+
+### كيف أطلب؟
+
+اختر الطبق من [المنيو](https://www.moespurebite.com/menu) واضغط «اطلب»، ثم أرسل السلة على واتساب. يمكنك أيضاً الاتصال على [079-251-2221](tel:+962792512221). ساعات العمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً.
+
+
+---
+
+# تواصي خالية من الجلوتين في عمّان
+
+نطبخ تواصي للعائلة والعزائم خالية من الجلوتين: مندي، كبسة، برياني، أوزي، زرب، زربيان وقدرة خليلية، بالدجاج أو لحم الخروف. الأسعار من 9 دنانير، والطلب قبل 24 ساعة، ونستقبل تواصي يوم الجمعة أيضاً.
+
+[اختر التوصية](https://www.moespurebite.com/#menu/main-dishes) [احجز على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AA%D9%88%D8%B5%D9%8A%D8%A9%20%D8%AE%D8%A7%D9%84%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
+
+## أسعار التواصي
+
+السعر يشمل الأرز والدقوس مع أطباق الدجاج والخروف.
+
+**أسعار التواصي بالدينار الأردني**
+
+| الطبق | دجاجة | دجاجة ونصف | دجاجتان | 3 دجاجات | خروف 2 كغم | خروف 3 كغم |
+| --- | --- | --- | --- | --- | --- | --- |
+| أوزبكيان | 10 | 16 | 19 | 27 | 50 | 72 |
+| كبسة | 10 | 16 | 19 | 27 | 50 | 72 |
+| مندي | 9 | 15 | 17 | 25 | 50 | 72 |
+| برياني | 10 | 16 | 19 | 27 | 50 | 72 |
+| زرب | 11 | 18 | 21 | 30 | 50 | 72 |
+| أوزي | 10 | 16 | 19 | 27 | 50 | 72 |
+| زربيان | 10 | 16 | 19 | 27 | 50 | 72 |
+| قدرة خليلية | 10 | 16 | 19 | 27 | 50 | 72 |
+| مضغوط | 9 | 15 | 17 | 25 | 50 | 72 |
+
+**أطباق تُطلب بالكيلو، الأسعار بالدينار الأردني**
+
+| الطبق | 1 كغم | 2 كغم |
+| --- | --- | --- |
+| داوود باشا | 20 | 38 |
+| كفتة أرمنية بالبطاطا | 22 | 40 |
+| كفتة بالطحينية | 22 | 40 |
+| كباب هندي | 22 | 40 |
+| صيادية سمك | 15 | 28 |
+
+## الأطباق
+
+### أوزبكيان (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز أوزبكي مطبوخ مع لحم الخاروف او الدجاج، الجزر، الزبيب، والحمص الحب.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/uzbekian)
+
+### كبسة (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+كبسة مع أرز بسمتي مبهر ودجاج محمر، تقدم مع صلصة الدقوس.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/kabsa)
+
+### مندي (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز مندي تقليدي مع الدجاج وصلصة الدقوس.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/mandi)
+
+### برياني (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز برياني مبهر غني بنكهات الزعفران والتوابل العطرية الأصيلة والمكسرات.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/biryani)
+
+### زرب (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+زرب بلدي مدخن على الأصول مع الأرز المبهر بالنكهة الغنية والشهية.
+
+**11 دينار** [اطلب](https://www.moespurebite.com/#order/zarb)
+
+### أوزي (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز أوزي شرقي فاخر بالبازيلاء والجزر والتوابل الخاصة والمكسرات المحمصة.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/ouzi)
+
+### زربيان (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+أرز زربيان عدني مطبوخ مع قطع البطاطا الذهبية والبصل المكرمل والتوابل الغنية.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/zurbian)
+
+### قدرة خليلية (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+قدرة خليلية على الأصول بالسمن البلدي وحب الحمص وفصوص الثوم والبهارات التراثية.
+
+**10 دنانير** [اطلب](https://www.moespurebite.com/#order/qidreh-khaliliyeh)
+
+### مضغوط (لحمة / دجاج)
+
+اطلب قبل 24 ساعة
+
+مضغوط دجاج شهي محضر بالضغط مع الأرز وصلصة الطماطم الغنية والبهارات الخاصة.
+
+**9 دنانير** [اطلب](https://www.moespurebite.com/#order/chicken-madghout)
+
+### داوود باشا
+
+اطلب قبل 24 ساعة
+
+كرات اللحم بالتتبيلة الخاصة، أعشاب عطرية، زيت زيتون، وصلصة الطماطم الخاصة بالفلفل الأسود، يقدم مع الأرز. متوفر بالدجاج أو اللحم.
+
+- 1 كغم 20 دينار
+- 2 كغم 38 دينار
+
+**20 دينار** [اطلب](https://www.moespurebite.com/#order/dawood-basha)
+
+### كفتة أرمنية بالبطاطا
+
+اطلب قبل 24 ساعة
+
+كفتة مشوية، شرحات الطماطم، بهارات خالية من الجلوتين، تقدم مع الرز أو بطاطا مهروسة. متوفرة بالدجاج أو اللحم.
+
+- 1 كغم 22 دينار
+- 2 كغم 40 دينار
+
+**22 دينار** [اطلب](https://www.moespurebite.com/#order/armenian-kofta)
+
+### كفتة بالطحينية
+
+اطلب قبل 24 ساعة
+
+أصابع الكفتة مشوية بالفرن مع شرحات البطاطا والبصل بصوص الطحينية والليمون، ثوم، فلفل، يقدم مع رز بسمتي. متوفرة بالدجاج أو اللحم.
+
+- 1 كغم 22 دينار
+- 2 كغم 40 دينار
+
+**22 دينار** [اطلب](https://www.moespurebite.com/#order/tahini-kofta)
+
+### كباب هندي
+
+اطلب قبل 24 ساعة
+
+كباب مشوي بالفرن، زيت زيتون، يقدم على أرضية من صوص الطماطم المشوية، مكسرات، يقدم مع الرز البسمتي. متوفر بالدجاج أو اللحم.
+
+- 1 كغم 22 دينار
+- 2 كغم 40 دينار
+
+**22 دينار** [اطلب](https://www.moespurebite.com/#order/kebab-hindi)
+
+### صيادية سمك
+
+اطلب قبل 24 ساعة
+
+فيلية سمك مقلي، بصل مكرمل، طماطم، لومي، مطبوخ مع الرز بالبهارات البحرية الغنية والخالية من الجلوتين. متوفر بخيار 1 ك أو 2 ك سمك.
+
+- 1 كغم سمك 15 دينار
+- 2 كغم سمك 28 دينار
+
+**15 دينار** [اطلب](https://www.moespurebite.com/#order/sayadieh-fish)
+
+## عزيمة فيها ضيف يتجنب الجلوتين؟
+
+أسهل حل أن يكون الطبق الرئيسي كله خالياً من الجلوتين، فيأكل الجميع من السدر نفسه ولا يحتاج الضيف طبقاً لوحده. وفي البيت انتبه إلى ثلاثة أشياء:
+
+- لا تضع خبز الشراك العادي تحت الأرز أو فوقه.
+- خصّص ملعقة تقديم لا تلمس الخبز.
+- قدّم المقبلات التي فيها برغل أو خبز، مثل التبولة والفتوش، بعيداً عن الطبق.
+
+## أقسام ثانية من المنيو
+
+[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+
+## أسئلة شائعة
+
+### قبل كم أطلب التوصية؟
+
+قبل 24 ساعة على الأقل، لأن كل طبق يُطبخ على الطلب.
+
+### هل تستقبلون تواصي يوم الجمعة؟
+
+نعم، الجمعة للتواصي المحجوزة مسبقاً فقط.
+
+### هل المندي والكبسة خاليان من الجلوتين عادة؟
+
+الأرز واللحم خاليان منه، لكن خلطات البهارات ومكعبات المرق والخبز المقدم معها قد تحتوي عليه. عندنا كل المكونات خالية من الجلوتين.
+
+### هل عندكم منسف؟
+
+المنسف غير موجود في المنيو الحالي. أقرب الأطباق إليه الأوزي والقدرة الخليلية.
+
+
+---
+
+# من هو Moe's PureBite؟
+
+Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص بالكامل للأكل الخالي من الجلوتين. نقدّم التوصيل والاستلام بدون صالة طعام، ومعنا تصريح من المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين.
+
+[تصفح المنيو](https://www.moespurebite.com/menu) [تواصل معنا](https://www.moespurebite.com/contact)
+
+## لماذا بدأنا؟
+
+مريض السيلياك لا يختار الابتعاد عن الجلوتين، بل يحتاج ذلك كل يوم. ومع هذا يصعب عليه أن يطلب برجراً أو شاورما وهو مطمئن. بدأنا المطبخ ليصير الأكل الخالي من الجلوتين تجربة ممتعة، لا مجرد بديل.
+
+## كيف نحمي طعامك من الجلوتين؟
+
+- المطبخ كله خالٍ من الجلوتين، فلا يُحضّر فيه أكل عادي.
+- كل وجبة تُحضّر بمعدات وأدوات مخصصة.
+- نختار المكونات والبهارات والصوصات الخالية من الجلوتين.
+- نتبع خطوات تمنع التلوث المتبادل في كل مرحلة.
+
+## تصريح المؤسسة العامة للغذاء والدواء
+
+التصريح لإعداد وبيع أطعمة خالية من الجلوتين، وصادر باسم شركة كرمنا الأردني لتوريد الأطعمة.
+
+## خصم لأعضاء جمعية السيلياك
+
+خصم دائم 10% لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية. اذكر عضويتك عند الطلب.
+
+
+---
+
+# التواصل والموقع وساعات العمل
+
+مطبخنا في مرج الحمام في عمّان، مقابل فندق قرية العنب. نعمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً، والجمعة للتواصي المحجوزة مسبقاً. للطلب والاستفسار: [079-251-2221](tel:+962792512221)، اتصالاً أو واتساب.
+
+[راسلنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [افتح الموقع على الخريطة](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
+
+## ساعات العمل
+
+**ساعات العمل بتوقيت عمّان**
+
+| اليوم | الوقت |
+| --- | --- |
+| السبت إلى الخميس | 12 ظهراً – 9 مساءً |
+| الجمعة | تواصي محجوزة مسبقاً فقط |
+
+## التوصيل والاستلام
+
+- **الاستلام:** من المطبخ في مرج الحمام، بعد تأكيد الطلب.
+- **توصيل الطلبات:** عبر تطبيق أشيائي (My Things)، أو اسألنا على واتساب.
+- **توصيل الاشتراكات:** ضمن 10 كم من المطبخ، مثل مرج الحمام، السابع، البنيات، الصويفية، دير غبار، عبدون. خارجها ننسّق معك مسبقاً.
+
+لا توجد صالة طعام.
+
+## تابعنا
+
+[إنستغرام](https://www.instagram.com/moespurebite/) [فيسبوك](https://www.facebook.com/profile.php?id=61593905459420)
+
+
+---
+
+# الخصوصية وسياسة الطلب
+
+لا نطلب منك حساباً ولا بيانات بطاقة. الموقع يحفظ لغتك وسلة مشترياتك على جهازك فقط، والطلب لا يصلنا إلا عندما ترسله بنفسك على واتساب.
+
+## ما الذي يُحفظ على جهازك؟
+
+اللغة التي اخترتها، ومحتويات السلة، ونسخة من بيانات المنيو لتسريع الفتح. كلها في ذاكرة المتصفح، ويمكنك حذفها من إعداداته. نستخدم أيضاً إحصاءات زيارات من Vercel لا تعتمد على ملفات تعريف الارتباط.
+
+## كيف يُؤكَّد الطلب؟
+
+عند إنهاء الطلب يُفتح واتساب برسالة جاهزة فيها أصنافك. ترسلها إلى [079-251-2221](tel:+962792512221)، ونردّ لتأكيد الوقت والاستلام أو التوصيل. لا يوجد دفع إلكتروني في الموقع.
+
+## الحساسية وسلامة الغذاء
+
+مطبخنا مخصص للأكل الخالي من الجلوتين بتصريح من المؤسسة العامة للغذاء والدواء. بعض الأطباق فيها حليب أو بيض أو مكسرات أو سمسم أو سمك وروبيان. إذا كانت عندك حساسية من أي منها، اكتبها في ملاحظات الطلب قبل التحضير.
+
+## أسئلة عن الخصوصية
+
+اتصل أو راسلنا على [079-251-2221](tel:+962792512221).
+
+
+---
+
+# الأسئلة الشائعة
+
+هنا إجابات أكثر الأسئلة التي تصلنا عن الأمان لمرضى السيلياك، والطلب والتوصيل، والاشتراكات. إذا لم تجد سؤالك، راسلنا على [079-251-2221](tel:+962792512221).
+
+[تصفح المنيو](https://www.moespurebite.com/menu) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84.)
+
+## أسئلة وأجوبة
+
+### أين يوجد مطعم خالي من الجلوتين في عمّان؟
+
+Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من الجلوتين في مرج الحمام، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط.
+
+### هل الأكل آمن لمرضى السيلياك؟
+
+نعم. لا يُحضّر في المطبخ أي أكل فيه جلوتين، ونستخدم معدات مخصصة وخطوات تمنع التلوث المتبادل، ومعنا [تصريح من المؤسسة العامة للغذاء والدواء](https://www.moespurebite.com/about).
+
+### ما الفرق بينكم وبين مطعم عادي عنده «خيار خالي من الجلوتين»؟
+
+في المطعم العادي قد يلمس طعامك سطحاً أو زيتاً أو سكيناً فيه بقايا قمح. عندنا المطبخ كله خالٍ من الجلوتين، فلا يوجد مصدر للتلوث من الأساس.
+
+### ما الأطباق الموجودة؟
+
+[برجر](https://www.moespurebite.com/menu/burgers)، [شاورما وساندويشات](https://www.moespurebite.com/menu/sandwiches)، [بروستد وزنجر](https://www.moespurebite.com/menu/broasted)، [وجبات يومية](https://www.moespurebite.com/menu/daily-meals)، سلطات، و [تواصي](https://www.moespurebite.com/menu/tawasi) مثل المندي والكبسة.
+
+### كيف أطلب؟
+
+اختر الطبق من [المنيو](https://www.moespurebite.com/menu) واضغط «اطلب»، ثم أرسل السلة على واتساب. يمكنك أيضاً الاتصال على [079-251-2221](tel:+962792512221). ساعات العمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً.
+
+### هل يوجد توصيل؟
+
+نعم. توصيل الطلبات عبر تطبيق أشيائي (My Things)، وتوصيل الاشتراكات ضمن 10 كم من مرج الحمام. ويمكنك الاستلام من المطبخ.
+
+### هل توصلون إلى إربد أو الزرقاء؟
+
+منطقة التوصيل المعتادة هي عمّان القريبة من مرج الحمام. للأماكن الأبعد راسلنا مسبقاً لنرى إن كان التنسيق ممكناً.
+
+### ما ساعات العمل؟
+
+من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً. الجمعة للتواصي المحجوزة مسبقاً.
+
+### هل يمكن الجلوس في المطعم؟
+
+لا، لا توجد صالة طعام. الخدمة توصيل واستلام فقط.
+
+### قبل كم أطلب التواصي؟
+
+قبل 24 ساعة على الأقل.
+
+### كم سعر الاشتراك؟
+
+يبدأ من 50 دينار لـ 14 يوماً. كل الخطط والجدول في [صفحة الاشتراكات](https://www.moespurebite.com/subscriptions).
+
+### هل يوجد خصم لمرضى السيلياك؟
+
+نعم، خصم دائم 10% لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية.
+
+### هل الأكل مناسب لحساسية القمح؟
+
+الأكل لا يحتوي على قمح. إذا كانت حساسيتك شديدة أو عندك حساسية ثانية، أخبرنا بها قبل الطلب واسأل طبيبك.
+
+### هل الأكل الخالي من الجلوتين ينحّف؟
+
+ليس بالضرورة. السعرات تعتمد على الطبق نفسه، ولا يوجد دليل على أن ترك الجلوتين يفيد من لا يعاني من مشكلة معه.
+
+### عندي حساسية ثانية غير الجلوتين، ماذا أفعل؟
+
+أخبرنا بها قبل الطلب. مطبخنا خالٍ من الجلوتين، لكن بعض الأطباق فيها حليب أو بيض أو مكسرات أو سمسم أو سمك وروبيان.
+
+
+---
+
+# مرض السيلياك: الأعراض والفحص والأكل
+
+السيلياك مرض مناعي مزمن: عندما يأكل المصاب به الجلوتين، يهاجم جهاز المناعة بطانة الأمعاء الدقيقة ويؤذيها. يصيب نحو 1% من الناس، وعلاجه حمية خالية من الجلوتين مدى الحياة تحت إشراف الطبيب.
+
+[ماذا آكل؟](https://www.moespurebite.com/celiac#food) [أين يوجد الجلوتين؟](https://www.moespurebite.com/gluten-free)
+
+## ما أعراض السيلياك؟
+
+تختلف من شخص لآخر، وبعض المصابين لا يشعرون بشيء مع أن الضرر مستمر.
+
+- **في الجهاز الهضمي:** إسهال مزمن أو إمساك، انتفاخ وغازات، ألم في البطن، غثيان أو قيء.
+- **خارج الجهاز الهضمي:** تعب، ألم في العظام والمفاصل، صداع، اكتئاب أو قلق، تقرحات في الفم، تأخر الحمل، وطفح جلدي فيه حكة وفقاعات.
+- **عند الأطفال:** بطء في النمو وقصر القامة، نقص الوزن، تأخر البلوغ، ضرر في مينا الأسنان، وتغيّر في المزاج.
+
+## كيف يُشخّص؟
+
+يبدأ الطبيب عادة بفحص دم يبحث عن أجسام مضادة، ثم يؤكد التشخيص غالباً بخزعة من الأمعاء الدقيقة عن طريق المنظار.
+
+**لا تترك الجلوتين قبل الفحص.** إذا بدأت الحمية مبكراً فقد تظهر النتيجة سلبية وأنت مصاب.
+
+يزيد الاحتمال إذا كان أحد الوالدين أو الإخوة أو الأبناء مصاباً، أو إذا كان الشخص مصاباً بالسكري من النوع الأول.
+
+## ما العلاج؟
+
+حمية خالية من الجلوتين مدى الحياة. يتحسن كثيرون خلال أيام إلى أسابيع، ويحتاج التئام الأمعاء وقتاً أطول. قد يفحص الطبيب نقص الحديد والفيتامينات، ومن المفيد زيارة أخصائي تغذية في البداية.
+
+## ماذا يأكل مريض السيلياك؟
+
+**قائمة أكل مرضى السيلياك**
+
+| النوع | مسموح | ممنوع |
+| --- | --- | --- |
+| الحبوب | أرز، ذرة، كينوا، حنطة سوداء | قمح، شعير، جاودار، برغل، فريكة، سميد |
+| الخبز والمعجنات | المكتوب عليها «خالي من الجلوتين» | الخبز العادي، الشراك، الكيك، البسكويت |
+| اللحوم والبيض | لحم ودجاج وسمك طازج، بيض | المغطاة بالطحين أو البقسماط |
+| البقول والخضار | عدس، حمص، فول، بطاطا، كل الخضار والفواكه | المقلية في زيت مشترك مع عجين أو طحين |
+| الألبان | حليب ولبن وجبنة سادة | المنتجات المضاف إليها بسكويت أو ملت |
+
+التفاصيل، ومنها الشوفان والصويا صوص والمنسف، في [دليل الجلوتين](https://www.moespurebite.com/gluten-free).
+
+## السيلياك أم حساسية القمح أم حساسية الجلوتين؟
+
+**الفرق بين السيلياك وحساسية القمح وحساسية الجلوتين**
+
+|   | السيلياك | حساسية القمح | حساسية الجلوتين غير السيلياكية |
+| --- | --- | --- | --- |
+| ما هو؟ | مرض مناعي ذاتي | رد فعل تحسسي لبروتينات القمح | أعراض بعد الجلوتين دون سيلياك أو حساسية |
+| ضرر دائم للأمعاء؟ | نعم، إن لم يُعالج | لا | لا |
+| الأعراض | هضمية وغير هضمية، وقد لا تظهر | قد تشمل حكة أو طفحاً أو ضيق تنفس | انتفاخ، ألم، تعب أو صداع |
+| ما الممنوع؟ | القمح والشعير والجاودار | القمح | حسب نصيحة الطبيب |
+
+ضيق التنفس أو تورم الوجه بعد الأكل حالة طارئة. اطلب الإسعاف فوراً.
+
+## نصائح للبيت والمطعم
+
+- خصّص محمصة خبز ولوح تقطيع ومصفاة للأكل الخالي من الجلوتين.
+- اطبخ وجبة المريض أولاً، أو في أدوات نظيفة منفصلة.
+- في المطعم اسأل عن الزيت المشترك، والصوصات، وسطح التحضير، وليس عن الخبز فقط.
+- أخبر مدرسة طفلك، وجهّز له بديلاً لأيام الحفلات.
+- اسأل الصيدلي عن الأدوية والمكملات.
+
+إذا أردت أن تأكل دون هذه الأسئلة، [كل المنيو عندنا خالي من الجلوتين](https://www.moespurebite.com/menu).
+
+هذه الصفحة للمعلومات العامة وليست نصيحة طبية. التشخيص والعلاج عند الطبيب.
+
+## أسئلة شائعة
+
+### هل يشفى مريض السيلياك؟
+
+لا يوجد دواء يشفي منه، لكن الحمية الخالية من الجلوتين تجعل الأمعاء تتعافى عند معظم المصابين وتمنع ضرراً جديداً.
+
+### هل كمية قليلة من الجلوتين تضر؟
+
+نعم، قد تضر الكميات الصغيرة حتى لو لم تظهر أعراض. لهذا يهم منع التلوث المتبادل.
+
+### هل السيلياك وراثي؟
+
+له علاقة بالجينات. لكن حمل الجين لا يعني الإصابة، فمعظم من يحملونه لا يمرضون.
+
+### هل حساسية القمح هي نفسها السيلياك؟
+
+لا. حساسية القمح رد فعل تحسسي، والسيلياك مرض مناعي ذاتي يضر الأمعاء. الطبيب يفرّق بينهما بالفحوصات.
+
+## المصادر
+
+- [NIDDK: Definition & Facts for Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/definition-facts)
+- [NIDDK: Symptoms & Causes of Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/symptoms-causes)
+- [NIDDK: Diagnosis of Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis)
+- [NIDDK: Treatment for Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/treatment)
+- [NIDDK: Eating, Diet & Nutrition for Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition)
+
+
+---
+
+# ما هو الجلوتين وأين يوجد؟
+
+الجلوتين بروتين موجود طبيعياً في القمح والشعير والجاودار، وهو الذي يعطي العجين مرونته. تجده في الخبز والمعكرونة والبرغل والفريكة والسميد، ويختبئ أحياناً في الصوصات والمقليات. الأرز والذرة والبطاطا والبقول خالية منه بطبيعتها.
+
+[شاهد الجدول](https://www.moespurebite.com/gluten-free#table) [دليل السيلياك](https://www.moespurebite.com/celiac)
+
+## هل هذا الأكل فيه جلوتين؟
+
+**أطعمة شائعة في الأردن**
+
+| الطعام | فيه جلوتين؟ | السبب |
+| --- | --- | --- |
+| الأرز | لا | خالٍ منه بطبيعته |
+| الذرة والبوشار | لا | خالية منه بطبيعتها، وانتبه للنكهات المضافة |
+| البطاطا | لا | المقلية تحتاج زيتاً غير مشترك |
+| العدس والحمص والفول | لا | بقول خالية منه بطبيعتها |
+| اللحم والدجاج والسمك | لا | ما دامت بلا تتبيلة أو تغطية فيها طحين |
+| الكينوا والحنطة السوداء | لا | الحنطة السوداء ليست قمحاً رغم اسمها |
+| الخبز والشراك والكعك | نعم | من طحين القمح |
+| البرغل والتبولة والكبة | نعم | البرغل قمح مجروش |
+| الفريكة | نعم | قمح أخضر محمص |
+| المعكرونة والشعيرية والسميد | نعم | من القمح |
+| الكنافة والبسبوسة | نعم | عجينة قمح أو سميد |
+| الشعير ومشروبات الملت | نعم | الشعير فيه جلوتين |
+| المنسف | انتبه | اللحم والأرز لا، لكن الشراك نعم، وقد يُكثّف اللبن بالطحين |
+| الشاورما | انتبه | الخبز قمح، والتتبيلة قد تحتوي على طحين |
+| الفلافل | انتبه | قد يُضاف إليها طحين، أو تُقلى في زيت مشترك |
+| المندي والكبسة | انتبه | اسأل عن خلطة البهارات ومكعبات المرق |
+| الصويا صوص | انتبه | العادية من القمح، ويوجد نوع خالٍ من الجلوتين |
+| الشوفان | انتبه | يتلوث بالقمح عادة. اختر المكتوب عليه «خالي من الجلوتين» واسأل طبيبك |
+
+## أين يختبئ الجلوتين؟
+
+- الصوصات والشوربات المكثّفة بالطحين.
+- النقانق واللحوم المصنّعة، والبرجر المضاف إليه البقسماط.
+- خلطات البهارات الجاهزة ومكعبات المرق.
+- رقائق البطاطا بالنكهات والمكسرات المتبّلة.
+- الحلويات والآيس كريم المضاف إليه بسكويت.
+- الزيت الذي قُلي فيه أكل مغطى بالطحين.
+
+## كيف تقرأ الملصق؟
+
+1. ابحث عن عبارة «خالي من الجلوتين». في أمريكا تعني أقل من 20 جزءاً في المليون.
+2. إذا لم توجد، اقرأ المكونات وابحث عن: قمح، شعير، جاودار، ملت، سميد، نشا قمح.
+3. «خالٍ من القمح» لا تعني دائماً خالياً من الجلوتين، فقد يكون فيه شعير.
+4. أعد قراءة الملصق كل مرة، فالمكونات تتغير.
+
+## من يحتاج إلى أكل خالٍ من الجلوتين؟
+
+المصابون بالسيلياك أولاً، ثم من عندهم حساسية قمح أو حساسية من الجلوتين شخّصها الطبيب. أما لغيرهم فلا يوجد دليل على أن ترك الجلوتين يحسّن الصحة أو ينقص الوزن. [شاهد لمن يناسب طعامنا](https://www.moespurebite.com/for-you).
+
+هذه الصفحة للمعلومات العامة وليست نصيحة طبية. التشخيص والعلاج عند الطبيب.
+
+## أسئلة شائعة
+
+### هل الرز فيه جلوتين؟
+
+لا. الأرز بكل أنواعه خالٍ من الجلوتين، بشرط ألا يُطبخ مع الشعيرية أو بمرق فيه قمح.
+
+### هل الشوفان فيه جلوتين؟
+
+الشوفان نفسه لا يحتوي على جلوتين القمح، لكنه يتلوث به عادة. اختر النوع المكتوب عليه «خالي من الجلوتين» واسأل طبيبك أولاً.
+
+### هل البرغل والفريكة فيهما جلوتين؟
+
+نعم، كلاهما قمح.
+
+### هل المنسف خالي من الجلوتين؟
+
+اللحم والأرز خاليان منه، لكن خبز الشراك من القمح، وقد يُضاف الطحين لتكثيف اللبن. اسأل عن الاثنين قبل أن تأكل.
+
+### هل النشا فيه جلوتين؟
+
+نشا الذرة والبطاطا لا. أما نشا القمح فتجنبه إلا إذا كان المنتج مكتوباً عليه «خالي من الجلوتين».
+
+## المصادر
+
+- [Celiac Disease Foundation: Sources of Gluten](https://celiac.org/gluten-free-living/what-is-gluten/sources-of-gluten/)
+- [Celiac Disease Foundation: Gluten-Free Foods](https://celiac.org/gluten-free-living/gluten-free-foods/)
+- [NIDDK: Eating, Diet & Nutrition for Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition)
+- [FDA: Gluten and Food Labeling](https://www.fda.gov/food/nutrition-education-resources-materials/gluten-and-food-labeling)
+
+
+---
+
+# لمن يناسب طعامنا؟
+
+طعامنا أولاً لمرضى السيلياك ومن عندهم حساسية من القمح أو الجلوتين. ويناسب أيضاً عائلاتهم وضيوفهم، والموظف الذي يريد غداء جاهزاً، والزائر الذي يبحث عن أكل خالٍ من الجلوتين في عمّان.
+
+[تصفح المنيو](https://www.moespurebite.com/menu) [شاهد الاشتراك](https://www.moespurebite.com/subscriptions)
+
+## مرضى السيلياك
+
+تحتاج أكلاً بلا جلوتين وبلا تلوث متبادل. كل المطبخ خالٍ من الجلوتين، فاختر أي طبق من المنيو دون أن تسأل عن كل مكوّن. ولأعضاء جمعية رعاية مرضى السيلياك خصم 10%.
+
+[دليل السيلياك](https://www.moespurebite.com/celiac)
+
+## من عنده حساسية قمح أو حساسية جلوتين
+
+الأكل لا يدخله القمح. إذا كانت حساسيتك شديدة أو معها حساسية ثانية، اكتبها لنا قبل الطلب.
+
+[أين يوجد الجلوتين؟](https://www.moespurebite.com/gluten-free)
+
+## أهل الأطفال
+
+طفلك يستطيع أن يأكل برجراً وزنجراً وبروستداً مثل أصدقائه. اطلب للبيت، أو لعيد ميلاد، أو وجبة يأخذها معه.
+
+[بروستد وزنجر](https://www.moespurebite.com/menu/broasted)
+
+## من عنده سكري من النوع الأول مع السيلياك
+
+المرضان يجتمعان عند بعض الناس. أكلنا يحل مسألة الجلوتين، لكنه ليس قليل النشويات، فاتفق مع طبيبك على الكمية المناسبة لك.
+
+[السيلياك والفحوصات](https://www.moespurebite.com/celiac)
+
+## الموظف ومن لا يملك وقتاً للطبخ
+
+اشتراك بخمس أو ست وجبات في الأسبوع يريحك من التفكير في الغداء. يبدأ من 50 دينار.
+
+[خطط الاشتراك](https://www.moespurebite.com/subscriptions)
+
+## صاحب العزيمة
+
+اطلب مندياً أو كبسة أو أوزي خالياً من الجلوتين، فيأكل الجميع من الطبق نفسه. الطلب قبل 24 ساعة.
+
+[التواصي والأسعار](https://www.moespurebite.com/menu/tawasi)
+
+## زوار عمّان والمغتربون
+
+إذا كنت مسافراً ومعك سيلياك، راسلنا قبل وصولك لنرتب طلبك. نردّ بالعربية والإنجليزية.
+
+[الصفحة الإنجليزية](https://www.moespurebite.com/en)
+
+## من يختار أكلاً بلا جلوتين
+
+لا تحتاج سبباً طبياً لتطلب. لكن للأمانة: إذا لم تكن عندك مشكلة مع الجلوتين، فلا دليل على أن تركه وحده يحسّن الصحة أو ينقص الوزن.
+
+[المنيو الكامل](https://www.moespurebite.com/menu)
+
+
+---
+
+# Gluten-free restaurant in Amman, Jordan
+
+Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Everything we cook is gluten-free, from burgers and shawarma to mandi trays, and it suits people with celiac disease. Order on WhatsApp for delivery or pickup, Saturday to Thursday, 12 pm to 9 pm.
+
+[See the menu](https://www.moespurebite.com/en/menu) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20gluten-free%20food.)
+
+## What can you eat here?
+
+- **Burgers:** fresh beef in gluten-free buns, from 4.75 JOD.
+- **Shawarma and wraps:** chicken shawarma, zinger, fajita and BBQ chicken, from 2.95 JOD.
+- **Broasted chicken:** 4 pieces for 6 JOD, 8 pieces for 11 JOD.
+- **Daily meals with rice:** biryani, cashew chicken, sweet and sour, shrimp tempura.
+- **Tawasi trays:** mandi, kabsa, ouzi, zarb and more, ordered 24 hours ahead.
+
+## Is it safe for celiac disease?
+
+No food with gluten is prepared in our kitchen. We use dedicated equipment and follow steps that prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration to prepare and sell gluten-free food. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.
+
+## Meal subscriptions
+
+Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four weeks. Delivery covers 10 km around the kitchen, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun.
+
+**Subscription plans**
+
+| Length | Each week | Total meals | Price | Per meal |
+| --- | --- | --- | --- | --- |
+| 14 days | 5 meals (Sunday to Thursday) | 10 | 50 JOD | 5 JOD |
+| 14 days | 6 meals (Saturday to Thursday) | 12 | 60 JOD | 5 JOD |
+| One month | 5 meals (Sunday to Thursday) | 20 | 95 JOD | 4.75 JOD |
+| One month | 6 meals (Saturday to Thursday) | 24 | 110 JOD | 4.58 JOD |
+
+[See the full schedule](https://www.moespurebite.com/subscriptions)
+
+## Find us
+
+Marj Al-Hamam, Amman, opposite Grape Village Hotel. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp [079-251-2221](tel:+962792512221).
+
+[Open in Google Maps](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
+
+## Common questions
+
+### Is shawarma gluten-free in Jordan?
+
+Usually not. The bread is wheat, and some marinades contain flour or regular soy sauce. Our chicken shawarma is made with gluten-free bread and spices.
+
+### Is mansaf gluten-free?
+
+The lamb and rice are, but it is served on shrak, a wheat bread, and some cooks thicken the yogurt with flour. Ask about both. We do not have mansaf on our menu at the moment.
+
+### Are mandi, kabsa and biryani gluten-free?
+
+The rice and meat are, but spice mixes and stock cubes may contain wheat. Ours are made only with gluten-free ingredients.
+
+### Is falafel gluten-free?
+
+Often, but not always. Some recipes add flour, and shared frying oil is a common problem.
+
+### I am visiting Amman. How do I order?
+
+Message us on WhatsApp in English with your location and the day you need the food. We will confirm delivery or pickup.
+
+
+---
+
+# Gluten-free menu with prices
+
+Our menu has 36 dishes and all of them are gluten-free, including the bread and sauces. Prices start at 2.95 JOD. Order on WhatsApp for delivery or pickup from Marj Al-Hamam, Amman.
+
+[Start an order](https://www.moespurebite.com/#menu) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20the%20menu.)
+
+[Burgers](https://www.moespurebite.com/en/menu#cat-burgers) [Sandwiches & Quesadilla](https://www.moespurebite.com/en/menu#cat-sandwiches-quesadilla) [Chicken & Broasted](https://www.moespurebite.com/en/menu#cat-chicken-boxes) [Daily Meals](https://www.moespurebite.com/en/menu#cat-daily-meals) [Salads](https://www.moespurebite.com/en/menu#cat-salads) [Tawasi](https://www.moespurebite.com/en/menu#cat-main-dishes) [Drinks & Extras](https://www.moespurebite.com/en/menu#cat-drinks-extras)
+
+## Burgers
+
+### Classic Burger
+
+100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & Mooz Sauce.
+
+- Single (100g) - Sandwich Only 4.75 JOD
+- Single (100g) - Meal ( Fries & Matrix) 6.25 JOD
+- Double (200g) - Sandwich Only 6.25 JOD
+- Double (200g) - Meal ( Fries & Matrix) 7.75 JOD
+
+**4.75 JOD** [Order](https://www.moespurebite.com/#order/classic-burger)
+
+### Fire Burger
+
+100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce, Mooz Sauce & Jalapeño.
+
+- Single (100g) - Sandwich Only 4.99 JOD
+- Single (100g) - Meal (Fries & Matrix) 6.49 JOD
+- Double (200g) - Sandwich Only 6.49 JOD
+- Double (200g) - Meal (Fries & Matrix) 7.99 JOD
+
+**4.99 JOD** [Order](https://www.moespurebite.com/#order/fire-burger)
+
+### BBQ Burger
+
+100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & BBQ Sauce.
+
+- Single (100g) - Sandwich Only 4.75 JOD
+- Single (100g) - Meal (Fries & Matrix) 6.25 JOD
+- Double (200g) - Sandwich Only 6.25 JOD
+- Double (200g) - Meal (Fries & Matrix) 7.75 JOD
+
+**4.75 JOD** [Order](https://www.moespurebite.com/#order/bbq-burger)
+
+## Sandwiches & Quesadilla
+
+### Shawarma Sandwich
+
+Gluten-free spiced saj chicken shawarma with garlic mayo and pickles.
+
+- Sandwich Only 2.95 JOD
+- Make it a Meal (Fries & Matrix) 4.45 JOD
+- Add one more sandwich 5.9 JOD
+
+**2.95 JOD** [Order](https://www.moespurebite.com/#order/prod-mv77bhgh-kpaja)
+
+### Fajita Sandwich
+
+Seasoned chicken with bell peppers, onions, lettuce, melted cheese, and special fajita sauce in gluten-free bread.
+
+- Sandwich Only 3.25 JOD
+- Make it a Meal (Fries & Matrix) 4.75 JOD
+
+**3.25 JOD** [Order](https://www.moespurebite.com/#order/fajita-sandwich)
+
+### BBQ Chicken Sandwich
+
+Chicken grilled with onions, melted cheese, lettuce, and smoky BBQ sauce in gluten-free bread.
+
+- Sandwich Only 3.25 JOD
+- Make it a Meal (Fries & Matrix) 4.75 JOD
+
+**3.25 JOD** [Order](https://www.moespurebite.com/#order/bbq-chicken-sandwich)
+
+### Zinger Wrap Sandwich
+
+Crispy gluten-free fried chicken wrapped with cheddar cheese, lettuce, and special cocktail sauce.
+
+- Sandwich Only 3.25 JOD
+- Make it a Meal (Fries & Matrix) 4.75 JOD
+
+**3.25 JOD** [Order](https://www.moespurebite.com/#order/zinger-wrap)
+
+### Zinger Burger
+
+Consists of 2 pieces of crispy chicken with lettuce, tomatoes, cheese, and special sauce.
+
+- Meal 5.75 JOD
+- Sandwich 4.25 JOD
+
+**4.25 JOD** [Order](https://www.moespurebite.com/#order/zinger-burger)
+
+### Grilled Chicken Sandwich
+
+Grilled chicken breast (120g Chicken Breast) + lettuce + grilled tomato + cheese + burger bun.
+
+- Standard 4.99 JOD
+- Make it Meal (Fries + Soda) 6.49 JOD
+
+**4.99 JOD** [Order](https://www.moespurebite.com/#order/grilled-chicken-sandwich)
+
+## Chicken & Broasted
+
+### Broasted 4 Pieces
+
+4 pieces of crispy gluten-free broasted chicken, served with fries and garlic dip,
+
+**6 JOD** [Order](https://www.moespurebite.com/#order/broasted-4)
+
+### Broasted 8 Pieces
+
+8 pieces of crispy gluten-free broasted chicken, served with fries and garlic sauce for two persons.
+
+**11 JOD** [Order](https://www.moespurebite.com/#order/broasted-8)
+
+### Zinger Box
+
+3 Pieces of Crispy Chicken Tender with Garlic Sauce.
+
+- Garlic Sauce 3.99 JOD
+- Honey Mustard 3.99 JOD
+- BBQ Sauce 3.99 JOD
+- Mooz Sauce 3.99 JOD
+- 3 Pieces (Base) 3.99 JOD
+- One more Piece 4.99 JOD
+- Two more pieces 5.99 JOD
+- Three more pieces 6.99 JOD
+- Make it meal (Matrix & Fries) 5.24 JOD
+
+**3.99 JOD** [Order](https://www.moespurebite.com/#order/zinger-box)
+
+## Daily Meals
+
+### Chicken Cashew with Rice
+
+Chicken sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.
+
+**7 JOD** [Order](https://www.moespurebite.com/#order/daily-chicken-cashew)
+
+### Shrimp Cashew with Rice
+
+Shrimp sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.
+
+**9 JOD** [Order](https://www.moespurebite.com/#order/daily-shrimp-cashew)
+
+### Chicken Biryani
+
+Chicken cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.
+
+**6 JOD** [Order](https://www.moespurebite.com/#order/daily-chicken-biryani)
+
+### Shrimp Biryani
+
+Shrimp cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.
+
+**9 JOD** [Order](https://www.moespurebite.com/#order/daily-shrimp-biryani)
+
+### Chicken Sweet & Sour
+
+Chicken with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.
+
+**7 JOD** [Order](https://www.moespurebite.com/#order/daily-chicken-sweet-sour)
+
+### Shrimp Sweet & Sour
+
+Shrimp with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.
+
+**9 JOD** [Order](https://www.moespurebite.com/#order/daily-shrimp-sweet-sour)
+
+### Shrimp Tempura (5 Pieces)
+
+Crispy shrimp fried in special gluten-free tempura batter, served with white rice.
+
+- 5 Pieces (Base) 9.5 JOD
+- 6 Pieces (+1 Extra Piece) 11.25 JOD
+- 7 Pieces (+2 Extra Pieces) 13 JOD
+- 8 Pieces (+3 Extra Pieces) 14.75 JOD
+
+**9.5 JOD** [Order](https://www.moespurebite.com/#order/daily-shrimp-tempura)
+
+### Chicken Pizzaiola with Potatoes
+
+Chicken in oregano tomato sauce topped with bell peppers, sliced olives, and mozzarella cheese, served with potatoes.
+
+**7 JOD** [Order](https://www.moespurebite.com/#order/daily-chicken-pizzaiola)
+
+## Salads
+
+### Greek Salad
+
+Fresh cucumber, tomato, feta cheese, kalamata olives, red onion, and house herb vinaigrette.
+
+**2.99 JOD** [Order](https://www.moespurebite.com/#order/greek-salad)
+
+### Classic Caesar Salad
+
+Crisp romaine, parmesan, croutons, and Caesar dressing.
+
+**2.99 JOD** [Order](https://www.moespurebite.com/#order/caesar-salad)
+
+## Tawasi
+
+Tawasi are large trays cooked to order. Please book 24 hours ahead.
+
+**Tawasi tray prices in JOD**
+
+| Dish | 1 chicken | 1.5 chickens | 2 chickens | 3 chickens | Lamb 2 kg | Lamb 3 kg |
+| --- | --- | --- | --- | --- | --- | --- |
+| Uzbekian | 10 | 16 | 19 | 27 | 50 | 72 |
+| Kabsa | 10 | 16 | 19 | 27 | 50 | 72 |
+| Mandi | 9 | 15 | 17 | 25 | 50 | 72 |
+| Biryani | 10 | 16 | 19 | 27 | 50 | 72 |
+| Zarb | 11 | 18 | 21 | 30 | 50 | 72 |
+| Ouzi | 10 | 16 | 19 | 27 | 50 | 72 |
+| Zurbian | 10 | 16 | 19 | 27 | 50 | 72 |
+| Qidreh Khaliliyeh | 10 | 16 | 19 | 27 | 50 | 72 |
+| Madghout | 9 | 15 | 17 | 25 | 50 | 72 |
+
+**Dishes sold by the kilo, prices in JOD**
+
+| Dish | 1 kg | 2 kg |
+| --- | --- | --- |
+| Dawood Basha | 20 | 38 |
+| Armenian Kofta with Potatoes | 22 | 40 |
+| Tahini Kofta | 22 | 40 |
+| Indian Kebab | 22 | 40 |
+| Fish Sayadieh | 15 | 28 |
+
+### Uzbekian (Meat / Chicken)
+
+Order 24 h ahead
+
+Authentic Uzbekian pilaf rice cooked with lamb meat or chicken, sweet carrots, raisins, and chickpeas.
+
+**10 JOD** [Order](https://www.moespurebite.com/#order/uzbekian)
+
+### Kabsa (Meat / Chicken)
+
+Order 24 h ahead
+
+Classic Kabsa with savory spiced basmati rice and roasted chicken, served with Daqoos.
+
+**10 JOD** [Order](https://www.moespurebite.com/#order/kabsa)
+
+### Mandi (Meat / Chicken)
+
+Order 24 h ahead
+
+Traditional Mandi rice with chicken and Daqoos sauce.
+
+**9 JOD** [Order](https://www.moespurebite.com/#order/mandi)
+
+### Biryani (Meat / Chicken)
+
+Order 24 h ahead
+
+Traditional fragrant Biryani rice cooked with saffron, rich spices, and fresh herbs.
+
+**10 JOD** [Order](https://www.moespurebite.com/#order/biryani)
+
+### Zarb (Meat / Chicken)
+
+Order 24 h ahead
+
+Authentic slow-cooked underground Zarb with smoked spiced basmati rice.
+
+**11 JOD** [Order](https://www.moespurebite.com/#order/zarb)
+
+### Ouzi (Meat / Chicken)
+
+Order 24 h ahead
+
+Rich oriental spiced rice with sweet peas, carrots, warm spices, and roasted nuts.
+
+**10 JOD** [Order](https://www.moespurebite.com/#order/ouzi)
+
+### Zurbian (Meat / Chicken)
+
+Order 24 h ahead
+
+Aromatic Zurbian rice slow-cooked with spiced golden potatoes and caramelized onions.
+
+**10 JOD** [Order](https://www.moespurebite.com/#order/zurbian)
+
+### Qidreh Khaliliyeh (Meat / Chicken)
+
+Order 24 h ahead
+
+Authentic Hebron Qidreh cooked with ghee, chickpeas, whole garlic cloves, and traditional spices.
+
+**10 JOD** [Order](https://www.moespurebite.com/#order/qidreh-khaliliyeh)
+
+### Madghout (Meat / Chicken)
+
+Order 24 h ahead
+
+Savory pressure-cooked chicken and rice in rich spiced tomato sauce.
+
+**9 JOD** [Order](https://www.moespurebite.com/#order/chicken-madghout)
+
+### Dawood Basha
+
+Order 24 h ahead
+
+Handcrafted meatballs with special seasoning, aromatic herbs, and extra virgin olive oil simmered in black pepper tomato sauce, served with rice. Available with fresh chicken or meat.
+
+- 1 KG 20 JOD
+- 2 KG 38 JOD
+
+**20 JOD** [Order](https://www.moespurebite.com/#order/dawood-basha)
+
+### Armenian Kofta with Potatoes
+
+Order 24 h ahead
+
+Grilled kofta with tomato slices and gluten-free seasonings, served with rice or mashed potatoes. Available with fresh chicken or meat.
+
+- 1 KG 22 JOD
+- 2 KG 40 JOD
+
+**22 JOD** [Order](https://www.moespurebite.com/#order/armenian-kofta)
+
+### Tahini Kofta
+
+Order 24 h ahead
+
+Oven-baked kofta fingers with potato and onion slices in creamy lemon tahini sauce with garlic and pepper, served with basmati rice. Available with fresh chicken or meat.
+
+- 1 KG 22 JOD
+- 2 KG 40 JOD
+
+**22 JOD** [Order](https://www.moespurebite.com/#order/tahini-kofta)
+
+### Indian Kebab
+
+Order 24 h ahead
+
+Oven-baked kebab fingers with olive oil served over roasted tomato sauce with toasted nuts, served with basmati rice. Available with fresh chicken or meat.
+
+- 1 KG 22 JOD
+- 2 KG 40 JOD
+
+**22 JOD** [Order](https://www.moespurebite.com/#order/kebab-hindi)
+
+### Fish Sayadieh
+
+Order 24 h ahead
+
+Crispy fried fish fillet, caramelized onions, tomatoes, dried lime, cooked with rice in rich gluten-free seafood spices. Available in 1 KG or 2 KG fish portion.
+
+- 1 KG 15 JOD
+- 2 KG 28 JOD
+
+**15 JOD** [Order](https://www.moespurebite.com/#order/sayadieh-fish)
+
+## Drinks & Extras
+
+### Matrix Cola 330 ml
+
+Refreshing Matrix Cola.
+
+**0.5 JOD** [Order](https://www.moespurebite.com/#order/soft-drinks)
+
+### Matrix Cola Zero 330 ml
+
+Refreshing Matrix Cola Zero Calories.
+
+**0.5 JOD** [Order](https://www.moespurebite.com/#order/prod-mtqa8mw5-0mf2w)
+
+### Matrix Orange 330 ml
+
+Refreshing Matrix Orange.
+
+**0.5 JOD** [Order](https://www.moespurebite.com/#order/matrix-orange)
+
+### Matrix Up 330 ml
+
+Refreshing Matrix Up.
+
+**0.5 JOD** [Order](https://www.moespurebite.com/#order/matrix-up)
+
+### Matrix Up Zero 330 ml
+
+Refreshing Matrix Up Zero Calories.
+
+**0.5 JOD** [Order](https://www.moespurebite.com/#order/matrix-up-zero)
+
+### Mineral Water
+
+Pure bottled mineral water (500ml).
+
+**0.5 JOD** [Order](https://www.moespurebite.com/#order/mineral-water)

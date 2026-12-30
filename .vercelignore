@@ -13,3 +13,9 @@ generate_dish_cards.js
 generate_migration.js
 .github/
 SESSION_SUMMARY.md
+/src/
+/subscriptions/
+/scripts/
+/assets/css/pages.css
+/assets/js/pages.js
+كلمات-مفتاحية.md

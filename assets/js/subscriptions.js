@@ -720,6 +720,7 @@ const SubscriptionApp = {
       loading_subscriptions: 'Loading latest subscription schedules...',
       sub_page_title: 'Subscriptions',
       hero_badge: 'Monthly & Weekly Meal Subscriptions',
+      sub_answer: 'A gluten-free meal subscription in Amman, for 14 days or a month, with 5 or 6 meals a week. Every meal comes from a dedicated gluten-free kitchen and suits people with celiac disease. Choose your plan and confirm it on WhatsApp.',
       hero_title: 'Pure Food, Planned for You',
       hero_subtitle: '100% gluten-free, chef-crafted weekly meal schedules prepared fresh in our dedicated celiac-safe kitchen.',
       hero_trust_celiac: '100% Celiac Safe',
@@ -843,6 +844,7 @@ const SubscriptionApp = {
       loading_subscriptions: 'جاري تحميل أحدث جداول وباقات الاشتراكات...',
       sub_page_title: 'الاشتراكات',
       hero_badge: 'اشتراك الوجبات الشهرية والأسبوعية',
+      sub_answer: 'اشتراك وجبات خالية من الجلوتين في عمّان، لمدة 14 يوماً أو شهر، بخمس أو ست وجبات في الأسبوع. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين ومناسبة لمرضى السيلياك. اختر خطتك وأكّدها على واتساب.',
       hero_title: 'طعام نقي، محضّر خصيصاً لك',
       hero_subtitle: 'جداول وجبات خالية من الجلوتين ١٠٠٪ ومحضّرة أسبوعياً في مطبخنا المخصص والآمن لمرضى السيلياك.',
       hero_trust_celiac: 'آمن للسيلياك ١٠٠٪',
@@ -1152,6 +1154,7 @@ const SubscriptionApp = {
     const img = document.querySelector('.sub-hero-food-img');
     if (!img || img.dataset.src === src) return;
     img.dataset.src = src;
+    img.removeAttribute('srcset');
     img.src = this.lightImage(src);
   },
 
@@ -1172,8 +1175,17 @@ const SubscriptionApp = {
     if (!track) return;
     if (track.dataset.slides) {
       this.flyerSlides = Array.from(track.querySelectorAll('img')).map((img, i) => ({
-        titleEn: `Slide ${i + 1}`, titleAr: `صورة ${i + 1}`, descEn: '', descAr: '', src: img.getAttribute('src')
+        titleEn: `Slide ${i + 1}`, titleAr: `صورة ${i + 1}`, descEn: '', descAr: '', src: img.getAttribute('src') || img.dataset.src
       }));
+      // The other brochures are out of sight at first: fetch them as soon as the page has opened
+      const loadRest = () => track.querySelectorAll('img[data-src]').forEach(img => {
+        if (img.dataset.srcset) img.srcset = img.dataset.srcset;
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+        img.removeAttribute('data-srcset');
+      });
+      if (document.readyState === 'complete') loadRest();
+      else window.addEventListener('load', () => setTimeout(loadRest, 300), { once: true });
     }
     const events = ['scroll', 'pointerdown', 'keydown'];
     const check = async () => {

@@ -112,6 +112,7 @@ const App = {
     // Close any open sidebar or product modal on route change
     CustomerApp.closeSidebar();
     CustomerApp.closeProductModal();
+    CustomerApp.closeWorkingHoursModal();
 
     if (hash.startsWith("#admin")) {
       // Admin Authentication Check

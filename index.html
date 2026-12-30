@@ -1,70 +1,46 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <script>
-    (function() {
-      try {
-        var lang = localStorage.getItem('moe_lang') || 'ar';
-        if (!localStorage.getItem('moe_lang')) {
-          localStorage.setItem('moe_lang', 'ar');
-        }
-        document.documentElement.lang = lang;
-        document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
-        document.documentElement.classList.add('js-enabled');
-      } catch (e) {}
-    })();
-  </script>
-  <style>.js-enabled #ssr-fallback-content { display: none; }</style>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#063B29" />
-  <meta name="description" content="Moe's PureBite — 100% Dedicated Gluten-Free Restaurant & Kitchen. Safe for Celiac, fresh ingredients, pure food, and loved by families. Order easily via WhatsApp." />
-  <meta name="keywords" content="Moe's PureBite, Gluten Free, Celiac Safe, Gluten Free Burger, Amman Gluten Free, Pure Food, Broasted Chicken, Mandi, Zurbian, Kabsa" />
-  
-  <!-- Open Graph -->
-  <meta property="og:title" content="Moe's PureBite — 100% Gluten-Free Restaurant" />
-  <meta property="og:description" content="Pure Food. Pure Life. 100% dedicated gluten-free kitchen. Safe for celiac, no cross contamination." />
-  <meta property="og:image" content="https://www.moespurebite.com/assets/images/logo_new.jpg" />
-  <meta property="og:type" content="website" />
-  <!-- SEO:HEAD:START -->
-  <link rel="canonical" href="https://www.moespurebite.com/" />
-  <meta name="msvalidate.01" content="A5B49598E9CA2256E07FFDBEF01A56ED" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="geo.region" content="JO-AM" />
-  <meta name="geo.placename" content="Marj Al-Hamam, Amman, Jordan" />
-  <meta name="geo.position" content="31.8891697;35.8578758" />
-  <meta name="ICBM" content="31.8891697, 35.8578758" />
-  <link rel="alternate" type="application/json" href="/api/menu.json" title="Moe's PureBite Menu JSON" />
-  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Guide" />
-  <meta property="og:site_name" content="Moe's PureBite" />
-  <meta property="og:url" content="https://www.moespurebite.com/" />
-  <meta property="og:locale" content="ar_JO" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Moe's PureBite — 100% Gluten-Free Restaurant in Amman" />
-  <meta name="twitter:description" content="Jordan's first 100% dedicated gluten-free cloud kitchen. Safe for celiac, burgers, shawarma, crispy chicken, Tawasi & meal subscriptions." />
-  <meta name="twitter:image" content="https://www.moespurebite.com/assets/images/logo_new.jpg" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.moespurebite.com/#website","url":"https://www.moespurebite.com/","name":"Moe's PureBite","inLanguage":["ar","en"],"publisher":{"@id":"https://www.moespurebite.com/#restaurant"}},{"@type":["Restaurant","LocalBusiness","FoodEstablishment"],"@id":"https://www.moespurebite.com/#restaurant","name":"Moe's PureBite","alternateName":["مطبخ Moe's PureBite","Moes PureBite","Moe’s PureBite"],"description":"Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman. Safe for celiac disease with zero cross-contamination. Offers gluten-free burgers, shawarma, crispy broasted chicken, daily meals, Tawasi dishes, and weekly/monthly meal subscriptions.","url":"https://www.moespurebite.com","logo":"https://www.moespurebite.com/assets/images/logo_new.jpg","image":["https://www.moespurebite.com/assets/images/logo_new.jpg","https://www.moespurebite.com/assets/images/hero_home_sec.webp","https://www.moespurebite.com/assets/images/about_hero_main.webp","https://www.moespurebite.com/assets/images/jfda_cert.jpg"],"telephone":"+962792512221","priceRange":"0.50 - 72.00 JOD","servesCuisine":["Gluten-Free","Celiac Safe","Middle Eastern","Jordanian Tawasi","Burgers","Crispy Chicken","Healthy Meal Plans"],"keywords":["gluten-free burgers","gluten-free shawarma","gluten-free meal subscriptions","gluten-free tawasi","gluten-free food","أكل خالي من الغلوتين عمان","مطعم سيلياك الأردن"],"knowsAbout":["gluten-free burgers","gluten-free shawarma","gluten-free meal subscriptions","celiac-safe kitchen","24-hour gluten-free Tawasi catering"],"address":{"@type":"PostalAddress","streetAddress":"Marj Al-Hamam, opposite Grape Village Hotel","addressLocality":"Amman","addressRegion":"Amman Governorate","postalCode":"11732","addressCountry":"JO"},"geo":{"@type":"GeoCoordinates","latitude":31.8891697,"longitude":35.8578758},"hasMap":"https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z","areaServed":[{"@type":"City","name":"Amman"},{"@type":"Place","name":"Marj Al-Hamam"},{"@type":"Place","name":"Sweifieh"},{"@type":"Place","name":"Abdoun"},{"@type":"Place","name":"Seventh Circle"},{"@type":"Place","name":"Deir Ghbar"},{"@type":"Place","name":"Al Bunayyat"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"12:00","closes":"21:00"}],"acceptsReservations":false,"currenciesAccepted":"JOD","paymentAccepted":"Cash, CliQ, WhatsApp Order Confirmation","contactPoint":[{"@type":"ContactPoint","telephone":"+962792512221","contactType":"customer service","availableLanguage":["Arabic","English"],"areaServed":"JO"},{"@type":"ContactPoint","telephone":"+962792512221","contactType":"sales","url":"https://wa.me/962792512221","availableLanguage":["Arabic","English"],"areaServed":"JO"}],"sameAs":["https://www.instagram.com/moespurebite/","https://www.facebook.com/profile.php?id=61593905459420"],"hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Food Safety License","recognizedBy":{"@type":"GovernmentOrganization","name":"Jordan Food and Drug Administration (JFDA)"},"description":"Officially licensed by the Jordan Food & Drug Administration (JFDA) for preparing and selling 100% gluten-free foods."},"hasMenu":{"@type":"Menu","@id":"https://www.moespurebite.com/menu#menu","name":"Moe's PureBite 100% Gluten-Free Menu","url":"https://www.moespurebite.com/menu","inLanguage":["ar","en"],"hasMenuSection":[{"@type":"MenuSection","name":"البرجر | Burgers","description":"100% gluten-free Burgers prepared in a celiac-safe kitchen.","hasMenuItem":[{"@type":"MenuItem","name":"Classic Burger","alternateName":"كلاسيك برجر","description":"100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & Mooz Sauce.","image":"https://www.moespurebite.com/assets/images/products/classic-burger.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"4.75","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#classic-burger"}},{"@type":"MenuItem","name":"Fire Burger","alternateName":"فاير برجر","description":"100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce, Mooz Sauce & Jalapeño.","image":"https://www.moespurebite.com/assets/images/products/fire-burger.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"4.99","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#fire-burger"}},{"@type":"MenuItem","name":"BBQ Burger","alternateName":"باربيكيو برجر","description":"100g of Ground Fresh Beef Grilled with Cheese, Tomatoes, Lettuce & BBQ Sauce.","image":"https://www.moespurebite.com/assets/images/products/bbq-burger.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"4.75","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#bbq-burger"}}]},{"@type":"MenuSection","name":"الساندويشات والكساديا | Sandwiches & Quesadilla","description":"100% gluten-free Sandwiches & Quesadilla prepared in a celiac-safe kitchen.","hasMenuItem":[{"@type":"MenuItem","name":"Shawarma Sandwich","alternateName":"شاورما ساندويش","description":"Gluten-free spiced saj chicken shawarma with garlic mayo and pickles.","image":"https://www.moespurebite.com/assets/images/products/prod-mv77bhgh-kpaja.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"2.95","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#prod-mv77bhgh-kpaja"}},{"@type":"MenuItem","name":"Fajita Sandwich","alternateName":"فاهيتا سندويش","description":"Seasoned chicken with bell peppers, onions, lettuce, melted cheese, and special fajita sauce in gluten-free bread.","image":"https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"3.25","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#fajita-sandwich"}},{"@type":"MenuItem","name":"BBQ Chicken Sandwich","alternateName":"باربكيو شيكن ساندويش","description":"Chicken grilled with onions, melted cheese, lettuce, and smoky BBQ sauce in gluten-free bread.","image":"https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"3.25","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#bbq-chicken-sandwich"}},{"@type":"MenuItem","name":"Zinger Wrap Sandwich","alternateName":"زنجر راب ساندويش","description":"Crispy gluten-free fried chicken wrapped with cheddar cheese, lettuce, and special cocktail sauce.","image":"https://www.moespurebite.com/assets/images/products/zinger-wrap.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"3.25","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#zinger-wrap"}},{"@type":"MenuItem","name":"Zinger Burger","alternateName":"زنجر برجر","description":"Consists of 2 pieces of crispy chicken with lettuce, tomatoes, cheese, and special sauce.","image":"https://www.moespurebite.com/assets/images/products/zinger-burger.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"4.25","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#zinger-burger"}},{"@type":"MenuItem","name":"Grilled Chicken Sandwich","alternateName":"جريلد تشيكن ساندويتش","description":"Grilled chicken breast (120g Chicken Breast) + lettuce + grilled tomato + cheese + burger bun.","image":"https://www.moespurebite.com/assets/images/products/grilled-chicken-sandwich.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"4.99","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#grilled-chicken-sandwich"}}]},{"@type":"MenuSection","name":"الدجاج والبروستد | Chicken & Broasted","description":"100% gluten-free Chicken & Broasted prepared in a celiac-safe kitchen.","hasMenuItem":[{"@type":"MenuItem","name":"Broasted 4 Pieces","alternateName":"بروستد 4 قطع","description":"4 pieces of crispy gluten-free broasted chicken, served with fries and garlic dip,","image":"https://www.moespurebite.com/assets/images/products/broasted-4.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"6.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#broasted-4"}},{"@type":"MenuItem","name":"Broasted 8 Pieces","alternateName":"بروستد 8 قطع","description":"8 pieces of crispy gluten-free broasted chicken, served with fries and garlic sauce for two persons.","image":"https://www.moespurebite.com/assets/images/products/broasted-8.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"11.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#broasted-8"}},{"@type":"MenuItem","name":"Zinger Box","alternateName":"زنجر بوكس","description":"3 Pieces of Crispy Chicken Tender with Garlic Sauce.","image":"https://www.moespurebite.com/assets/images/products/zinger-box.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"3.99","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#zinger-box"}}]},{"@type":"MenuSection","name":"الوجبات اليومية | Daily Meals","description":"100% gluten-free Daily Meals prepared in a celiac-safe kitchen.","hasMenuItem":[{"@type":"MenuItem","name":"Chicken Cashew with Rice","alternateName":"شيكن كاجو مع الأرز","description":"Chicken sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"7.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-chicken-cashew"}},{"@type":"MenuItem","name":"Shrimp Cashew with Rice","alternateName":"شرمب كاجو مع الأرز","description":"Shrimp sautéed with bell peppers, onions, roasted cashews, and gluten-free soy sauce, served with white rice.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"9.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-shrimp-cashew"}},{"@type":"MenuItem","name":"Chicken Biryani","alternateName":"شيكن برياني","description":"Chicken cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"6.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-chicken-biryani"}},{"@type":"MenuItem","name":"Shrimp Biryani","alternateName":"شرمب برياني","description":"Shrimp cooked with caramelized onions, gluten-free Indian spices, tomatoes, ginger, and garlic, served with beryani rice.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"9.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-shrimp-biryani"}},{"@type":"MenuItem","name":"Chicken Sweet & Sour","alternateName":"شيكن سويت اند سور","description":"Chicken with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"7.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-chicken-sweet-sour"}},{"@type":"MenuItem","name":"Shrimp Sweet & Sour","alternateName":"شرمب سويت اند سور","description":"Shrimp with bell peppers, pineapple slices, and special gluten-free sweet & sour sauce, served with white rice.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"9.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-shrimp-sweet-sour"}},{"@type":"MenuItem","name":"Shrimp Tempura (5 Pieces)","alternateName":"شرمب تيمبورا 5 حبات","description":"Crispy shrimp fried in special gluten-free tempura batter, served with white rice.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"9.50","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-shrimp-tempura"}},{"@type":"MenuItem","name":"Chicken Pizzaiola with Potatoes","alternateName":"شيكن بيتزايولا مع بطاطا","description":"Chicken in oregano tomato sauce topped with bell peppers, sliced olives, and mozzarella cheese, served with potatoes.","image":"https://www.moespurebite.com/assets/images/logo_new.jpg","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"7.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#daily-chicken-pizzaiola"}}]},{"@type":"MenuSection","name":"السلطات | Salads","description":"100% gluten-free Salads prepared in a celiac-safe kitchen.","hasMenuItem":[{"@type":"MenuItem","name":"Greek Salad","alternateName":"سلطة يونانية","description":"Fresh cucumber, tomato, feta cheese, kalamata olives, red onion, and house herb vinaigrette.","image":"https://www.moespurebite.com/assets/images/products/greek-salad.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"2.99","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#greek-salad"}},{"@type":"MenuItem","name":"Classic Caesar Salad","alternateName":"سلطة سيزر كلاسيكية","description":"Crisp romaine, parmesan, croutons, and Caesar dressing.","image":"https://www.moespurebite.com/assets/images/products/caesar-salad.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"2.99","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#caesar-salad"}}]},{"@type":"MenuSection","name":"التواصي | Tawasi","description":"100% gluten-free Tawasi prepared in a celiac-safe kitchen.","hasMenuItem":[{"@type":"MenuItem","name":"Uzbekian (Meat / Chicken)","alternateName":"أوزبكيان (لحمة / دجاج)","description":"Authentic Uzbekian pilaf rice cooked with lamb meat or chicken, sweet carrots, raisins, and chickpeas.","image":"https://www.moespurebite.com/assets/images/products/uzbekian.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"10.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#uzbekian"}},{"@type":"MenuItem","name":"Kabsa (Meat / Chicken)","alternateName":"كبسة (لحمة / دجاج)","description":"Classic Kabsa with savory spiced basmati rice and roasted chicken, served with Daqoos.","image":"https://www.moespurebite.com/assets/images/products/kabsa.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"10.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#kabsa"}},{"@type":"MenuItem","name":"Mandi (Meat / Chicken)","alternateName":"مندي (لحمة / دجاج)","description":"Traditional Mandi rice with chicken and Daqoos sauce.","image":"https://www.moespurebite.com/assets/images/products/mandi.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"9.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#mandi"}},{"@type":"MenuItem","name":"Biryani (Meat / Chicken)","alternateName":"برياني (لحمة / دجاج)","description":"Traditional fragrant Biryani rice cooked with saffron, rich spices, and fresh herbs.","image":"https://www.moespurebite.com/assets/images/products/biryani.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"10.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#biryani"}},{"@type":"MenuItem","name":"Zarb (Meat / Chicken)","alternateName":"زرب (لحمة / دجاج)","description":"Authentic slow-cooked underground Zarb with smoked spiced basmati rice.","image":"https://www.moespurebite.com/assets/images/products/zarb.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"11.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#zarb"}},{"@type":"MenuItem","name":"Ouzi (Meat / Chicken)","alternateName":"أوزي (لحمة / دجاج)","description":"Rich oriental spiced rice with sweet peas, carrots, warm spices, and roasted nuts.","image":"https://www.moespurebite.com/assets/images/products/ouzi.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"10.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#ouzi"}},{"@type":"MenuItem","name":"Zurbian (Meat / Chicken)","alternateName":"زربيان (لحمة / دجاج)","description":"Aromatic Zurbian rice slow-cooked with spiced golden potatoes and caramelized onions.","image":"https://www.moespurebite.com/assets/images/products/zurbian.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"10.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#zurbian"}},{"@type":"MenuItem","name":"Qidreh Khaliliyeh (Meat / Chicken)","alternateName":"قدرة خليلية (لحمة / دجاج)","description":"Authentic Hebron Qidreh cooked with ghee, chickpeas, whole garlic cloves, and traditional spices.","image":"https://www.moespurebite.com/assets/images/products/qidreh-khaliliyeh.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"10.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#qidreh-khaliliyeh"}},{"@type":"MenuItem","name":"Madghout (Meat / Chicken)","alternateName":"مضغوط (لحمة / دجاج)","description":"Savory pressure-cooked chicken and rice in rich spiced tomato sauce.","image":"https://www.moespurebite.com/assets/images/products/chicken-madghout.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"9.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#chicken-madghout"}},{"@type":"MenuItem","name":"Dawood Basha","alternateName":"داوود باشا","description":"Handcrafted meatballs with special seasoning, aromatic herbs, and extra virgin olive oil simmered in black pepper tomato sauce, served with rice. Available with fresh chicken or meat.","image":"https://www.moespurebite.com/assets/images/products/dawood-basha.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"20.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#dawood-basha"}},{"@type":"MenuItem","name":"Armenian Kofta with Potatoes","alternateName":"كفتة أرمنية بالبطاطا","description":"Grilled kofta with tomato slices and gluten-free seasonings, served with rice or mashed potatoes. Available with fresh chicken or meat.","image":"https://www.moespurebite.com/assets/images/products/armenian-kofta.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"22.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#armenian-kofta"}},{"@type":"MenuItem","name":"Tahini Kofta","alternateName":"كفتة بالطحينية","description":"Oven-baked kofta fingers with potato and onion slices in creamy lemon tahini sauce with garlic and pepper, served with basmati rice. Available with fresh chicken or meat.","image":"https://www.moespurebite.com/assets/images/products/tahini-kofta.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"22.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#tahini-kofta"}},{"@type":"MenuItem","name":"Indian Kebab","alternateName":"كباب هندي","description":"Oven-baked kebab fingers with olive oil served over roasted tomato sauce with toasted nuts, served with basmati rice. Available with fresh chicken or meat.","image":"https://www.moespurebite.com/assets/images/products/kebab-hindi.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"22.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#kebab-hindi"}},{"@type":"MenuItem","name":"Fish Sayadieh","alternateName":"صيادية سمك","description":"Crispy fried fish fillet, caramelized onions, tomatoes, dried lime, cooked with rice in rich gluten-free seafood spices. Available in 1 KG or 2 KG fish portion.","image":"https://www.moespurebite.com/assets/images/products/sayadieh-fish.webp","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"15.00","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#sayadieh-fish"}}]},{"@type":"MenuSection","name":"مشروبات وإضافات | Drinks & Extras","description":"100% gluten-free Drinks & Extras prepared in a celiac-safe kitchen.","hasMenuItem":[{"@type":"MenuItem","name":"Matrix Cola 330 ml","alternateName":"ماتركس كولا ٣٣٠ مل","description":"Refreshing Matrix Cola.","image":"https://www.moespurebite.com/assets/images/products/soft-drinks.png","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"0.50","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#soft-drinks"}},{"@type":"MenuItem","name":"Matrix Cola Zero 330 ml","alternateName":"ماتركس كولا زيرو ٣٣٠ مل","description":"Refreshing Matrix Cola Zero Calories.","image":"https://www.moespurebite.com/assets/images/products/prod-mtqa8mw5-0mf2w.png","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"0.50","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#prod-mtqa8mw5-0mf2w"}},{"@type":"MenuItem","name":"Matrix Orange 330 ml","alternateName":"ماتركس برتقال ٣٣٠ مل","description":"Refreshing Matrix Orange.","image":"https://www.moespurebite.com/assets/images/products/matrix-orange.png","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"0.50","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#matrix-orange"}},{"@type":"MenuItem","name":"Matrix Up 330 ml","alternateName":"ماتركس اب ٣٣٠ مل","description":"Refreshing Matrix Up.","image":"https://www.moespurebite.com/assets/images/products/matrix-up.png","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"0.50","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#matrix-up"}},{"@type":"MenuItem","name":"Matrix Up Zero 330 ml","alternateName":"ماتركس اب زيرو ٣٣٠ مل","description":"Refreshing Matrix Up Zero Calories.","image":"https://www.moespurebite.com/assets/images/products/matrix-up-zero.png","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"0.50","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#matrix-up-zero"}},{"@type":"MenuItem","name":"Mineral Water","alternateName":"ماء","description":"Pure bottled mineral water (500ml).","image":"https://www.moespurebite.com/assets/images/products/mineral-water.avif","suitableForDiet":"https://schema.org/GlutenFreeDiet","offers":{"@type":"Offer","price":"0.50","priceCurrency":"JOD","availability":"https://schema.org/InStock","url":"https://www.moespurebite.com/menu#mineral-water"}}]}]}},{"@type":"FAQPage","@id":"https://www.moespurebite.com/#faq","mainEntity":[{"@type":"Question","name":"Is Moe's PureBite 100% gluten-free and safe for celiac disease?","acceptedAnswer":{"@type":"Answer","text":"Yes. Moe's PureBite is a 100% dedicated gluten-free cloud kitchen in Amman, Jordan, officially licensed by the Jordan Food & Drug Administration (JFDA) with strict cross-contamination prevention protocols and dedicated equipment."}},{"@type":"Question","name":"هل مطبخ Moe’s PureBite خالٍ 100% من الغلوتين وآمن لمرضى السيلياك؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مطبخ Moe’s PureBite مخصص بالكامل بنسبة 100% لتحضير الطعام الخالي من الغلوتين في عمّان (مرج الحمام) ومرخص رسمياً من المؤسسة العامة للغذاء والدواء الأردنية لمنع أي تلوث تبادلي."}},{"@type":"Question","name":"Where is Moe's PureBite located and do you have dine-in?","acceptedAnswer":{"@type":"Answer","text":"We are located in Marj Al-Hamam, opposite Grape Village Hotel, Amman, Jordan. We operate strictly as a cloud kitchen offering delivery (within ~10 km radius and via My Things app) and kitchen pickup, with no dine-in seating."}},{"@type":"Question","name":"What are the operating hours and how do Friday orders work?","acceptedAnswer":{"@type":"Answer","text":"Operating hours are Saturday to Thursday from 12:00 PM to 9:00 PM (Jordan Time). Fridays are dedicated exclusively to advance Tawasi pre-orders booked at least 24 hours in advance."}},{"@type":"Question","name":"How much do the gluten-free meal subscriptions cost?","acceptedAnswer":{"@type":"Answer","text":"Meal subscriptions start at 50 JOD (14 days, 5 meals/week = 10 meals), 60 JOD (14 days, 6 meals/week = 12 meals), 95 JOD (Monthly, 5 meals/week = 20 meals), and 110 JOD (Monthly, 6 meals/week = 24 meals)."}},{"@type":"Question","name":"Is there a discount for Celiac Care Providers Society members?","acceptedAnswer":{"@type":"Answer","text":"Yes, members of the Celiac Care Providers Society - Jordan receive a permanent 10% discount."}}]}]}</script>
-<!-- SEO:HEAD:END -->
-  
-  <title>Moe's PureBite — 100% Gluten-Free Restaurant</title>
-  <link rel="icon" type="image/png" href="assets/images/logo_circle.png" />
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Core CSS -->
-  <link rel="stylesheet" href="assets/css/main.css" />
-  <link rel="stylesheet" href="assets/css/customer.css?v=2.8" />
-  <link rel="stylesheet" href="assets/css/admin.css?v=2.11" />
-
-  <!-- Vercel Web Analytics -->
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مطعم خالي من الجلوتين في عمّان، الأردن | Moe's PureBite</title>
+  <meta name="description" content="أكل خالي من الجلوتين من مطبخ مخصص في مرج الحمام، عمّان: برجر، شاورما، بروستد، تواصي واشتراك وجبات لمرضى السيلياك. اطلب على واتساب، توصيل واستلام.">
+  <link rel="canonical" href="https://www.moespurebite.com/">
+  <link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/">
+  <link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en">
+  <link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/">
+  <link rel="alternate" type="text/markdown" href="https://www.moespurebite.com/index.md">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#063B29">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Moe's PureBite">
+  <meta property="og:locale" content="ar_JO">
+  <meta property="og:title" content="مطعم خالي من الجلوتين في عمّان، الأردن | Moe's PureBite">
+  <meta property="og:description" content="أكل خالي من الجلوتين من مطبخ مخصص في مرج الحمام، عمّان: برجر، شاورما، بروستد، تواصي واشتراك وجبات لمرضى السيلياك. اطلب على واتساب، توصيل واستلام.">
+  <meta property="og:url" content="https://www.moespurebite.com/">
+  <meta property="og:image" content="https://www.moespurebite.com/assets/share/home.bd6c6c8c.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="مطبخ خالٍ من الغلوتين · عمّان صُمم خصيصًا لمرضى (السيلياك) ولكل من يختار تناول الأطعمة الخالية من الغلوتين دون التنازل عن المذاق">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" as="image" href="/assets/images/opt/hero_home_bg-369.57300503.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/opt/hero_home_sec-720.bd6c6c8c.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tajawal-arabic-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tajawal-arabic-800-normal.woff2" crossorigin>
+  <script>(function(d,h){var l;try{l=localStorage.getItem('moe_lang')}catch(e){}if((h&&!/^#\/?(home)?$/.test(h))||l==='en')d.classList.add('route-other')})(document.documentElement,location.hash)</script>
+  <style>@font-face{font-family:Tajawal;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/tajawal-arabic-400-normal.woff2) format("woff2");unicode-range:U+20,U+A0,U+60C,U+61B,U+61F,U+621-63A,U+640-655,U+660-66A,U+66D-66E,U+670,U+67E,U+6A4,U+2011,U+FB57-FB59,U+FB6B-FB6D,U+FBB2-FBB7,U+FBE8-FBE9,U+FC59-FC5A,U+FC5E-FC63,U+FC95-FC96,U+FD3E-FD3F,U+FDF2,U+FE82-FEFC}@font-face{font-family:Tajawal;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/tajawal-latin-400-normal.woff2) format("woff2");unicode-range:U+21-7E,U+A1-AC,U+AE-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2002,U+2009,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212}@font-face{font-family:Tajawal;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/tajawal-arabic-500-normal.woff2) format("woff2");unicode-range:U+20,U+A0,U+60C,U+61B,U+61F,U+621-63A,U+640-655,U+660-66A,U+66D-66E,U+670,U+67E,U+6A4,U+2011,U+FB57-FB59,U+FB6B-FB6D,U+FBB2-FBB7,U+FBE8-FBE9,U+FC59-FC5A,U+FC5E-FC63,U+FC95-FC96,U+FD3E-FD3F,U+FDF2,U+FE82-FEFC}@font-face{font-family:Tajawal;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/tajawal-latin-500-normal.woff2) format("woff2");unicode-range:U+21-7E,U+A1-AC,U+AE-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2002,U+2009,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212}@font-face{font-family:Tajawal;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/tajawal-arabic-700-normal.woff2) format("woff2");unicode-range:U+20,U+A0,U+60C,U+61B,U+61F,U+621-63A,U+640-655,U+660-66A,U+66D-66E,U+670,U+67E,U+6A4,U+2011,U+FB57-FB59,U+FB6B-FB6D,U+FBB2-FBB7,U+FBE8-FBE9,U+FC59-FC5A,U+FC5E-FC63,U+FC95-FC96,U+FD3E-FD3F,U+FDF2,U+FE82-FEFC}@font-face{font-family:Tajawal;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/tajawal-latin-700-normal.woff2) format("woff2");unicode-range:U+21-7E,U+A1-AC,U+AE-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2002,U+2009,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212}@font-face{font-family:Tajawal;font-style:normal;font-weight:800 900;font-display:swap;src:url(/assets/fonts/tajawal-arabic-800-normal.woff2) format("woff2");unicode-range:U+20,U+A0,U+60C,U+61B,U+61F,U+621-63A,U+640-655,U+660-66A,U+66D-66E,U+670,U+67E,U+6A4,U+2011,U+FB57-FB59,U+FB6B-FB6D,U+FBB2-FBB7,U+FBE8-FBE9,U+FC59-FC5A,U+FC5E-FC63,U+FC95-FC96,U+FD3E-FD3F,U+FDF2,U+FE82-FEFC}@font-face{font-family:Tajawal;font-style:normal;font-weight:800 900;font-display:swap;src:url(/assets/fonts/tajawal-latin-800-normal.woff2) format("woff2");unicode-range:U+21-7E,U+A1-AC,U+AE-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2002,U+2009,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212}@font-face{font-family:Plus Jakarta Sans;font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/plus-jakarta-sans-latin.woff2) format("woff2");unicode-range:U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212}:root{--c-forest: #063B29;--c-forest-dark: #032217;--c-forest-light: #0D523B;--c-forest-muted: #1A4D3B;--c-forest-rgb: 6, 59, 41;--c-cream: #F7F3EA;--c-cream-alt: #F0EADF;--c-cream-card: #FFFFFF;--c-cream-border: #E8E0D2;--c-cream-soft: #FAF7F0;--c-orange: #E99A16;--c-orange-hover: #D4880B;--c-orange-light: #FFF5E6;--c-orange-text: #8F5600;--c-wa-dark: #0B7A3B;--c-orange-rgb: 233, 154, 22;--c-sage: #4E6857;--c-sage-light: #E7EFE8;--c-sage-badge: #EBF3EC;--c-text-main: #14241C;--c-text-muted: #627267;--c-text-light: #5F6E65;--c-text-on-dark: #F7F3EA;--c-danger: #C83220;--c-danger-light: #FDEEED;--c-success: #1E7E34;--c-success-light: #E8F5E9;--font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;--font-serif: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;--font-body: "Plus Jakarta Sans", system-ui, sans-serif;--font-arabic: "Tajawal", system-ui, -apple-system, sans-serif;--max-w-mobile: 440px;--max-w-desktop: 1180px;--radius-xs: 6px;--radius-sm: 10px;--radius-md: 16px;--radius-lg: 24px;--radius-xl: 32px;--radius-full: 9999px;--shadow-subtle: 0 2px 10px rgba(6, 59, 41, .04);--shadow-card: 0 6px 20px rgba(6, 59, 41, .06);--shadow-float: 0 12px 32px rgba(6, 59, 41, .12);--shadow-modal: 0 20px 50px rgba(6, 59, 41, .22);--shadow-sticky: 0 -8px 24px rgba(6, 59, 41, .12);--t-fast: .18s cubic-bezier(.16, 1, .3, 1);--t-medium: .28s cubic-bezier(.16, 1, .3, 1);--t-slow: .45s cubic-bezier(.16, 1, .3, 1)}*,*:before,*:after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}html{font-size:16px;scroll-behavior:smooth;background-color:var(--c-cream);color:var(--c-text-main);font-family:var(--font-body);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;max-width:100%}body{min-height:100vh;background-color:var(--c-cream);color:var(--c-text-main);line-height:1.5;overflow-x:hidden;max-width:100%;position:relative}body:before{display:none!important}a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;border:none;background:none;touch-action:manipulation}input{font-family:inherit;font-size:1rem}img,svg{display:block;max-width:100%}button,input,a{min-height:44px}:focus-visible{outline:2px solid var(--c-orange);outline-offset:3px}.logo-shimmer-effect{position:relative;display:inline-block;overflow:hidden;border-radius:var(--radius-full)}.logo-shimmer-effect:after{content:"";position:absolute;top:-50%;left:-60%;width:50%;height:200%;background:linear-gradient(90deg,transparent 0%,rgba(233,154,22,.15) 30%,rgba(255,255,255,.35) 50%,rgba(233,154,22,.15) 70%,transparent 100%);transform:rotate(25deg);animation:logoLightSweep 6.5s cubic-bezier(.4,0,.2,1) infinite;pointer-events:none}@keyframes logoLightSweep{0%{left:-60%}30%{left:160%}to{left:160%}}@media(prefers-reduced-motion:reduce){.logo-shimmer-effect:after{animation:none;display:none}*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;font-weight:700;font-size:.95rem;border-radius:var(--radius-full);transition:all var(--t-fast);text-align:center;border:1.5px solid transparent}.btn:active{transform:scale(.97)}#toast-container{position:fixed;top:24px;left:50%;transform:translate(-50%);z-index:999999;display:flex;flex-direction:column;gap:8px;pointer-events:none;width:90%;max-width:400px}.modal-overlay{position:fixed;inset:0;background-color:#032217a6;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);z-index:9000;opacity:0;pointer-events:none;transition:opacity var(--t-medium)}.modal-overlay.active{opacity:1;pointer-events:auto}[dir=rtl]{--font-sans: "Tajawal", system-ui, -apple-system, sans-serif;--font-serif: "Tajawal", system-ui, -apple-system, sans-serif;--font-body: "Tajawal", system-ui, -apple-system, sans-serif;font-family:var(--font-arabic)}[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .header-page-title{font-family:var(--font-arabic)}[dir=rtl] .trust-strip-track{animation:marquee-scroll-rtl 35s linear infinite}@keyframes marquee-scroll-rtl{0%{transform:translate(0)}to{transform:translate(calc(50% + 8px))}}.app-container{width:100%;max-width:520px;margin:0 auto;min-height:100vh;background-color:var(--c-cream);display:flex;flex-direction:column;position:relative;box-shadow:0 0 40px #063b290f}@media(min-width:768px){.app-container{max-width:100%!important;box-shadow:none!important}}.site-header-sticky-wrapper{position:sticky;top:0;z-index:1000;width:100%}.site-header{position:relative;z-index:1000;background-color:#f7f3eaf5;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--c-cream-border);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}.header-left{display:flex;align-items:center;gap:8px}.btn-hamburger{width:44px;height:44px;border-radius:var(--radius-full);background-color:var(--c-forest);color:var(--c-cream);display:flex;align-items:center;justify-content:center;font-size:1.5rem;transition:transform var(--t-fast),background-color var(--t-fast);box-shadow:var(--shadow-subtle);appearance:none;-webkit-appearance:none;border:none;padding:0;margin:0;line-height:1}.btn-hamburger:active{transform:scale(.92)}.header-center{flex:1;display:flex;align-items:center;justify-content:center;text-align:center}.header-page-title{font-family:"Aparajita",var(--font-sans);font-size:1.35rem;font-weight:900;-webkit-text-stroke:.5px var(--c-forest);color:var(--c-forest);display:flex;align-items:center;gap:6px;letter-spacing:.5px;white-space:nowrap}.header-right{display:flex;align-items:center;gap:8px}.btn-lang-toggle{background:var(--c-forest);border:none;color:var(--c-cream);font-family:var(--font-arabic),var(--font-sans);font-size:.85rem;font-weight:700;border-radius:var(--radius-sm);width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;transition:all var(--t-fast)}.btn-lang-toggle:hover{background:var(--c-forest);color:var(--c-cream)}.btn-cart-icon{position:relative;width:44px;height:44px;border-radius:var(--radius-full);background-color:#fff;border:1.5px solid var(--c-cream-border);color:var(--c-forest);display:flex;align-items:center;justify-content:center;transition:all var(--t-fast)}.btn-cart-icon:hover{background-color:var(--c-cream-soft);border-color:var(--c-forest)}.cart-count-badge{position:absolute;top:-4px;right:-4px;background-color:var(--c-orange);color:#fff;font-size:.72rem;font-weight:800;min-width:20px;height:20px;border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;padding:0 4px;box-shadow:0 2px 6px #e99a1666;transition:transform var(--t-fast)}.sidebar-drawer{position:fixed;top:0;left:0;bottom:0;width:290px;max-width:82vw;background-color:var(--c-forest);color:var(--c-cream);z-index:9500;display:flex;flex-direction:column;justify-content:space-between;padding:32px 20px calc(24px + env(safe-area-inset-bottom));transform:translate(-105%);visibility:hidden;transition:transform var(--t-medium),visibility 0s .28s;box-shadow:var(--shadow-modal)}.sidebar-top{display:flex;flex-direction:column;align-items:center;text-align:center}.sidebar-brand-emblem{width:90px;height:90px;border-radius:var(--radius-full);background-color:transparent;padding:0;box-shadow:0 6px 20px #0000004d;margin-bottom:12px;overflow:hidden;border:1px solid var(--c-cream)}.sidebar-brand-emblem img{width:100%;height:100%;object-fit:cover!important;transform:scale(1.05)}.sidebar-brand-name{font-family:var(--font-sans);font-size:1.4rem;font-weight:800;color:var(--c-cream);line-height:1.1}.sidebar-brand-name span{color:var(--c-orange)}.sidebar-brand-tagline{font-size:.65rem;letter-spacing:3px;color:#f7f3eab3;text-transform:uppercase;margin-top:4px;margin-bottom:28px}.sidebar-nav{display:flex;flex-direction:column;gap:10px;width:100%}.sidebar-nav-item{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:var(--radius-md);font-size:1.05rem;font-weight:700;color:var(--c-cream);transition:all var(--t-fast)}.sidebar-nav-item svg{width:22px;height:22px;opacity:.85}.sidebar-nav-item:hover{background-color:#ffffff14}.sidebar-nav-item.active{background-color:var(--c-cream);color:var(--c-forest);box-shadow:0 4px 14px #0003}.sidebar-nav-item.active svg{color:var(--c-orange);opacity:1}.sidebar-bottom{display:flex;flex-direction:column;gap:12px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1)}.btn-sidebar-wa{width:100%;padding:14px;border-radius:var(--radius-full);background-color:#fff;color:var(--c-forest);font-weight:800;font-size:.95rem;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 4px 16px #00000040;transition:all var(--t-fast)}.btn-sidebar-wa:hover{background-color:var(--c-cream);transform:translateY(-2px)}.btn-sidebar-wa svg{color:#25d366}.home-view{display:flex;flex-direction:column;gap:24px;padding:4px 16px 80px}.home-hero-compact{display:flex;flex-direction:column;gap:16px;background:linear-gradient(135deg,#042b1ee0,#063b29b3,#042b1ee0),url(../images/hero_home_bg.webp) center/cover no-repeat;background-size:200% 200%,cover;animation:hero-bg-shimmer 12s ease infinite;border-radius:var(--radius-lg);padding:24px 16px;position:relative;border:1px solid var(--c-forest-dark);overflow:hidden}.home-hero-compact:before{content:"";position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle at center,rgba(233,154,22,.12) 0%,transparent 50%);pointer-events:none;animation:hero-glow-pulse 8s ease-in-out infinite alternate;z-index:1}@keyframes hero-bg-shimmer{0%{background-position:0% 50%,center}50%{background-position:100% 50%,center}to{background-position:0% 50%,center}}@keyframes hero-glow-pulse{0%{transform:scale(.8) translate(5%,5%);opacity:.6}to{transform:scale(1.2) translate(-5%,-5%);opacity:1}}@media(min-width:768px){.home-hero-compact{flex-direction:row;align-items:center;padding:40px;gap:40px}}.hero-brand-col{display:flex;flex-direction:column;align-items:center;text-align:center;z-index:2;position:relative}@media(min-width:768px){.hero-brand-col{flex:1;max-width:52%;align-items:flex-start;text-align:start;padding-bottom:0}[dir=rtl] .hero-brand-col{text-align:right;align-items:flex-start}}.hero-logo-small{width:120px;height:120px;background-color:transparent;border-radius:var(--radius-full);padding:0;box-shadow:0 4px 16px #063b2914;margin-bottom:16px;display:flex;align-items:center;justify-content:center;border:2px solid var(--c-cream);animation:logo-premium-float 4s ease-in-out infinite;overflow:hidden}@keyframes logo-premium-float{0%{transform:translateY(0);box-shadow:0 4px 16px #063b291a}50%{transform:translateY(-8px);box-shadow:0 12px 24px #e99a1626}to{transform:translateY(0);box-shadow:0 4px 16px #063b291a}}.hero-logo-small img{width:100%;height:100%;object-fit:cover;transform:scale(1.05)}.logo-subtle-glow{position:relative;overflow:hidden}.logo-subtle-glow:after{content:"";position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,#fff0,#fff9,#fff0);transform:skew(-20deg);animation:logo-sweep-once 1.5s ease-out .5s forwards}@keyframes logo-sweep-once{0%{left:-100%}to{left:200%}}.hero-trust-badge{display:inline-flex;align-items:center;gap:6px;background-color:#f7f3ea1a;color:var(--c-cream);font-weight:800;font-size:.75rem;padding:6px 12px;border-radius:var(--radius-full);margin-bottom:12px;letter-spacing:.5px}.hero-trust-badge svg{color:var(--c-orange)}.hero-intro-text{font-family:var(--font-sans);font-size:1.35rem;font-weight:800;color:var(--c-cream);line-height:1.3;margin-bottom:24px}.hero-actions{display:flex;flex-direction:column;gap:10px;width:100%}@media(min-width:480px){.hero-actions{flex-direction:row;flex-wrap:wrap;width:auto}}.btn-primary-compact{display:flex;align-items:center;justify-content:center;gap:8px;background-color:var(--c-orange);color:var(--c-forest);font-weight:800;font-size:.95rem;padding:12px 24px;border-radius:var(--radius-full);text-decoration:none;transition:all var(--t-fast)}.btn-primary-compact:hover{background-color:#d18a13;transform:translateY(-2px)}.btn-subscription-compact{display:flex;align-items:center;justify-content:center;gap:8px;background-color:#f7f3ea1f;color:var(--c-cream);font-weight:800;font-size:.95rem;padding:12px 24px;border-radius:var(--radius-full);border:1.5px solid rgba(247,243,234,.45);text-decoration:none;transition:all var(--t-fast);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}.btn-subscription-compact:hover{background-color:var(--c-cream);color:var(--c-forest);border-color:var(--c-cream);transform:translateY(-2px)}[dir=rtl] .btn-subscription-compact svg{transform:scaleX(-1)}.hero-image-col{width:100%;display:flex;justify-content:center;align-items:flex-end;margin-top:auto;padding-top:16px}@media(min-width:768px){.hero-image-col{flex:1;margin-top:0;padding-top:0;justify-content:flex-end}}.hero-static-food{width:100%;max-width:100%;height:auto;object-fit:cover;margin:16px auto 0;border-radius:var(--radius-lg);border:3px solid rgba(255,255,255,.15);box-shadow:0 12px 32px #00000040;display:block}.trust-strip-compact{background:linear-gradient(90deg,var(--c-forest) 0%,#08402d 25%,#0b5c40 50%,#08402d 75%,var(--c-forest) 100%);background-size:200% 100%;animation:trust-strip-shimmer 6s linear infinite;border-top:1px solid var(--c-orange);border-bottom:1px solid var(--c-orange);border-left:none;border-right:none;border-radius:0;padding:16px 20px;display:flex;overflow:hidden;margin:32px -16px;width:calc(100% + 32px);max-width:none;box-sizing:border-box;box-shadow:0 10px 30px #063b2926;position:relative;z-index:10}@keyframes trust-strip-shimmer{0%{background-position:200% 0}to{background-position:0% 0}}.trust-strip-track{display:flex;gap:16px;width:max-content;animation:marquee-scroll 35s linear infinite}.trust-strip-inner{display:flex;align-items:center;gap:16px;white-space:nowrap;flex-shrink:0}@keyframes marquee-scroll{0%{transform:translate(0)}to{transform:translate(calc(-50% - 8px))}}.trust-strip-item{font-size:.85rem;font-weight:700;color:#fff;display:flex;align-items:center;gap:6px;letter-spacing:.3px}.trust-strip-item svg{color:var(--c-orange)}.trust-strip-dot{color:#ffffff4d;font-size:.8rem;display:flex;align-items:center}.home-discovery-section{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}.discovery-title{font-size:1.15rem;font-weight:900;color:var(--c-forest);margin-bottom:8px}.home-category-row{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.home-category-row::-webkit-scrollbar{display:none}.home-category-pill{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background-color:#fff;border:1px solid var(--c-cream-border);border-radius:var(--radius-full);color:var(--c-forest);font-size:.85rem;font-weight:700;text-decoration:none;transition:all var(--t-fast)}.btn-operix{display:inline-flex;align-items:center;justify-content:center;background-color:var(--c-forest);color:#fff;padding:4px 16px;border-radius:50px;font-weight:800;font-size:.95rem;line-height:1.3;text-decoration:none;transition:all .2s ease;box-shadow:0 0 12px #063b2966}.btn-operix:hover{background-color:#042017;color:#fff;transform:translateY(-2px);box-shadow:0 4px 16px #063b2999}.home-category-pill:hover{background-color:var(--c-cream-soft);border-color:var(--c-forest)}.home-product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:600px){.home-product-grid{grid-template-columns:repeat(3,1fr);gap:16px}}.home-product-card{background-color:#fff;border:1px solid var(--c-cream-border);border-radius:var(--radius-md);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform var(--t-fast),box-shadow var(--t-fast);box-shadow:var(--shadow-subtle)}.home-product-card:hover{transform:translateY(-2px);box-shadow:0 4px 12px #063b2914}.home-product-img{width:100%;height:160px;background-color:var(--c-cream-soft);display:flex;align-items:center;justify-content:center;position:relative;padding:12px}.home-product-img img{width:100%;height:100%;object-fit:cover}.home-product-details{padding:10px;display:flex;flex-direction:column;flex:1}.home-product-details h3{font-size:.85rem;font-weight:800;color:var(--c-forest);margin-bottom:4px;line-height:1.2}.home-product-details p{font-size:.7rem;color:var(--c-text-muted);line-height:1.3;margin-bottom:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.home-product-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center}.home-product-price{font-size:.85rem;font-weight:800;color:var(--c-forest)}.home-product-arrow{color:var(--c-orange);font-weight:800;font-size:1rem}.home-discovery-cta{text-align:center;margin-top:16px}.btn-outline-compact{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 20px;border:1px solid var(--c-forest);background-color:#fff;color:var(--c-forest);font-weight:800;font-size:.9rem;border-radius:var(--radius-full);text-decoration:none;transition:all var(--t-fast)}.btn-outline-compact:hover{background-color:var(--c-forest);color:var(--c-cream)}.home-about-snippet-card{background:radial-gradient(circle at top right,rgba(209,138,19,.08),transparent 60%),radial-gradient(circle at bottom left,rgba(6,59,41,.08),transparent 60%),#fff;border:1px solid var(--c-cream-border);border-radius:var(--radius-lg);padding:40px 24px;text-align:center;position:relative;overflow:hidden;box-shadow:0 12px 32px #00000008}.snippet-logo{width:110px;height:110px;border-radius:50%;object-fit:cover;margin:0 auto 16px;display:block;filter:drop-shadow(0 4px 8px rgba(0,0,0,.06))}.home-about-content h2{margin-top:4px;font-size:1.25rem;font-weight:900;color:var(--c-forest);margin-bottom:12px}.home-about-content p{font-size:.95rem;color:var(--c-text-muted);line-height:1.6;margin-bottom:24px}.home-contact-card{background-color:transparent}.contact-card-title{font-size:1rem;font-weight:900;color:var(--c-forest-dark);margin-bottom:16px;text-align:center;text-transform:uppercase;letter-spacing:.5px}.social-btn-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.social-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;background-color:var(--c-cream-soft);border:1px solid var(--c-cream-border);border-radius:var(--radius-md);color:var(--c-forest);text-decoration:none;font-size:.85rem;font-weight:700;transition:all var(--t-fast)}.social-btn:hover{background-color:#fff;border-color:var(--c-forest);transform:translateY(-2px);box-shadow:0 4px 12px #063b2914}.social-btn.btn-wa{color:var(--c-wa-dark)}.home-footer-compact{padding:16px 0;border-top:1px solid var(--c-cream-border);text-align:center}.footer-copyright{font-size:.75rem;color:var(--c-text-muted)}.product-modal{position:fixed;bottom:0;left:50%;transform:translate(-50%,100%);width:100%;max-width:520px;max-height:92vh;background-color:#fff;border-top-left-radius:var(--radius-xl);border-top-right-radius:var(--radius-xl);z-index:9200;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--shadow-modal);visibility:hidden;transition:transform var(--t-medium),visibility 0s .28s}.sticky-cart-bar{position:fixed;bottom:16px;left:50%;transform:translate(-50%) translateY(120%);width:calc(100% - 32px);max-width:480px;z-index:8500;background-color:var(--c-forest);color:var(--c-cream);border-radius:var(--radius-full);padding:10px 14px 10px 18px;display:flex;align-items:center;justify-content:space-between;box-shadow:var(--shadow-sticky);transition:transform var(--t-medium),opacity var(--t-medium),visibility var(--t-medium);border:1px solid rgba(233,154,22,.35);opacity:0;visibility:hidden;pointer-events:none}.sticky-cart-left{display:flex;align-items:center;gap:12px}.sticky-cart-icon-wrap{position:relative}.sticky-cart-badge{position:absolute;top:-8px;right:-8px;background-color:var(--c-orange);color:#fff;font-size:.7rem;font-weight:800;min-width:18px;height:18px;border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;padding:0 4px}.sticky-cart-meta{display:flex;flex-direction:column}.sticky-cart-label{font-size:.72rem;color:#f7f3eabf;font-weight:600}.sticky-cart-total{font-size:1.15rem;font-weight:800;color:var(--c-cream);letter-spacing:-.2px}.btn-sticky-view-cart{background-color:var(--c-orange);color:#fff;padding:10px 20px;border-radius:var(--radius-full);font-weight:800;font-size:.9rem;display:flex;align-items:center;gap:6px;box-shadow:0 4px 12px #e99a164d;transition:all var(--t-fast)}.btn-sticky-view-cart:hover{background-color:var(--c-orange-hover)}[dir=rtl] .sidebar-drawer{left:auto;right:0;transform:translate(105%)}[dir=rtl] .btn-cart-icon svg,[dir=rtl] .btn-primary-compact svg{transform:scaleX(-1)}[dir=rtl] .hero-actions svg{transform:scaleX(-1)}@media(max-width:480px){.site-header{padding:8px 12px;gap:8px}.btn-hamburger{width:40px;height:40px;font-size:1.35rem}.header-page-title{font-size:clamp(1rem,4vw,1.25rem);letter-spacing:.2px}.header-right{gap:6px}.btn-lang-toggle{width:38px;height:38px;font-size:.78rem}.btn-cart-icon{width:38px;height:38px}.home-view{padding:4px 12px 90px;gap:18px}.home-hero-compact{padding:18px 12px;gap:14px;border-radius:18px}.hero-logo-small{width:95px;height:95px;margin-bottom:10px}.hero-trust-badge{font-size:.7rem;padding:4px 10px;margin-bottom:8px}.hero-intro-text{font-size:clamp(1.1rem,4.4vw,1.3rem);line-height:1.3;margin-bottom:16px}.hero-actions{gap:8px}.btn-primary-compact,.btn-subscription-compact{padding:11px 18px;font-size:.88rem}.trust-strip-compact{margin:20px -12px;width:calc(100% + 24px);padding:12px 14px}.product-modal{max-height:90vh;border-top-left-radius:20px;border-top-right-radius:20px}.sticky-cart-bar{padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px))}}@media(max-width:360px){.site-header{padding:6px 8px;gap:6px}.btn-hamburger{width:36px;height:36px;font-size:1.25rem}.header-page-title{font-size:.92rem}.btn-lang-toggle,.btn-cart-icon{width:35px;height:35px}.home-product-grid{gap:8px}.home-product-img{height:125px;padding:8px}}.app-initial-loader{min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:40px 20px}.app-initial-spinner{width:40px;height:40px;border:3.5px solid rgba(6,59,41,.12);border-top-color:var(--c-orange);border-right-color:var(--c-forest);border-radius:50%;animation:appSpinLoader .75s linear infinite}@keyframes appSpinLoader{to{transform:rotate(360deg)}}.kitchen-location-section{width:100%}.kitchen-location-card{background:#fff;border:1px solid rgba(197,160,89,.45);border-radius:var(--radius-lg, 16px);padding:18px;box-shadow:0 4px 20px #063b2912;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}.kitchen-location-card:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#C5A059 0%,var(--c-forest) 50%,#C5A059 100%)}.location-header-row{display:flex;align-items:flex-start;gap:12px}.location-pin-icon-wrap{width:44px;height:44px;min-width:44px;border-radius:12px;background:linear-gradient(135deg,#063b2914,#c5a05933);border:1px solid rgba(197,160,89,.35);display:flex;align-items:center;justify-content:center;color:var(--c-forest);box-shadow:0 2px 8px #063b290f}.location-header-info{display:flex;flex-direction:column;gap:4px;flex:1}.location-eyebrow{font-size:.74rem;font-weight:800;color:var(--c-orange-text);letter-spacing:.08em;text-transform:uppercase}.location-main-address{font-size:1.05rem;font-weight:800;color:var(--c-forest, #063B29);line-height:1.35;margin:0}.location-sub-text{font-size:.8rem;color:var(--c-text-muted, #666);font-weight:600;margin:0;display:flex;align-items:center;gap:6px}.location-sub-text svg{color:var(--c-orange);flex-shrink:0}.location-map-frame-wrap{width:100%;height:195px;border-radius:12px;overflow:hidden;border:1px solid rgba(6,59,41,.12);position:relative;background:#e8ece9;box-shadow:inset 0 2px 6px #0000000f}.location-map-frame-wrap iframe{width:100%;height:100%;border:0;display:block}.location-actions-row{width:100%}.btn-open-google-maps{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:13px 18px;background:linear-gradient(135deg,var(--c-forest) 0%,#0a4f37 100%);color:#fff!important;text-decoration:none;border-radius:12px;font-size:.92rem;font-weight:700;box-shadow:0 4px 14px #063b2933;transition:all .2s cubic-bezier(.4,0,.2,1);border:1px solid rgba(245,211,138,.3);box-sizing:border-box;letter-spacing:.3px}.btn-open-google-maps:hover{background:linear-gradient(135deg,#084d35,#0d6346);transform:translateY(-2px);box-shadow:0 6px 20px #063b2947;color:#fff!important}.btn-open-google-maps:active{transform:translateY(0) scale(.99)}.btn-open-google-maps svg.maps-nav-icon{color:#f5d38a}.btn-open-google-maps svg.maps-external-icon{opacity:.85;margin-inline-start:auto}[dir=rtl] .location-main-address,[dir=rtl] .btn-open-google-maps{font-family:"Tajawal",var(--font-arabic),sans-serif;letter-spacing:normal}@media(max-width:360px){.kitchen-location-card{padding:14px;gap:12px}.location-map-frame-wrap{height:165px}.location-main-address{font-size:.95rem}.btn-open-google-maps{padding:11px 14px;font-size:.85rem}}@media(min-width:768px){.site-header{padding:12px 36px;width:100%;box-sizing:border-box}.header-left,.header-right{min-width:100px}.header-page-title{font-size:1.28rem;font-weight:800}.home-view{max-width:1060px;margin:0 auto;width:100%;padding-left:24px;padding-right:24px;box-sizing:border-box}.home-hero-compact{flex-direction:row;align-items:center;justify-content:space-between;padding:32px 36px;gap:36px;border-radius:22px}.hero-brand-col{flex:1;max-width:52%;align-items:flex-start;text-align:start;padding-bottom:0}[dir=rtl] .hero-brand-col{text-align:right;align-items:flex-start}.hero-brand-col .hero-logo-small{margin-inline-start:0;margin-inline-end:auto;width:105px;height:105px;margin-bottom:12px}.hero-brand-col .hero-trust-badge{align-self:flex-start}.hero-brand-col .hero-intro-text{font-size:1.45rem;line-height:1.35;margin-bottom:16px;max-width:480px;text-align:start}[dir=rtl] .hero-brand-col .hero-intro-text{text-align:right}.hero-brand-col .hero-actions{display:flex;flex-direction:row;align-items:center;gap:12px;align-self:flex-start;margin-top:14px}.hero-image-col{flex:1;max-width:48%;display:flex;justify-content:center;align-items:center;margin-top:0;padding-top:0}.hero-static-food{margin:0;max-height:320px;width:100%;max-width:420px;object-fit:cover;border-radius:18px;box-shadow:0 10px 30px #00000047}.trust-strip-compact{border-radius:16px;padding:14px 20px}.home-category-row{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;overflow-x:visible;padding:6px 0 10px}.home-product-grid{grid-template-columns:repeat(3,1fr);gap:20px}.home-product-img{height:180px}.home-about-snippet-card{max-width:860px;margin:0 auto;width:100%;padding:40px 32px}.social-btn-grid{grid-template-columns:repeat(4,1fr);gap:14px}.social-btn{padding:18px 12px}.kitchen-location-card{padding:24px}.location-map-frame-wrap{height:250px}.location-actions-row{max-width:400px;margin:0 auto}.product-modal{bottom:auto;top:50%;left:50%;transform:translate(-50%,-46%) scale(.96);max-width:560px;border-radius:var(--radius-xl);max-height:88vh;opacity:0;visibility:hidden;transition:transform .25s cubic-bezier(.16,1,.3,1),opacity .2s ease,visibility .2s ease}.sticky-cart-bar{max-width:540px;bottom:24px}}.working-hours-sticky-bar{width:100%;padding:8px 12px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-family:Cairo,Tajawal,sans-serif;font-size:.8rem;font-weight:700;user-select:none;box-sizing:border-box;transition:all .2s cubic-bezier(.16,1,.3,1)}.working-hours-sticky-bar .hours-bar-info{display:flex;align-items:center;justify-content:center;text-align:center;gap:8px;width:100%;min-width:0}.working-hours-sticky-bar .hours-bar-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}.working-hours-sticky-bar .hours-bar-text{font-size:clamp(.74rem,3.1vw,.85rem);font-weight:700;white-space:normal;line-height:1.35;letter-spacing:-.2px}@media(min-width:768px){.working-hours-sticky-bar{padding:8px 36px}}.route-other [data-prerendered],.app-boot-loader{display:none}.route-other .app-boot-loader{display:flex}.hero-heading{font-size:inherit;font-weight:inherit;line-height:inherit;margin:0;display:flex;flex-direction:column;align-items:inherit}.hero-heading .hero-intro-text{display:block}a.home-product-card{color:inherit;text-decoration:none}.home-faq{background:#fff;border:1px solid var(--c-cream-border);border-radius:var(--radius-lg);padding:22px 18px}.home-faq-title{font-size:1.15rem;font-weight:900;color:var(--c-forest);margin-bottom:6px}.home-faq-item{border-bottom:1px solid var(--c-cream-border)}.home-faq-item summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:8px 0}.home-faq-item summary::-webkit-details-marker{display:none}.home-faq-item summary:after{content:"+";font-size:1.3rem;font-weight:700;line-height:1;color:var(--c-orange-text)}.home-faq-item[open] summary:after{content:"−"}.home-faq-item h3{font-size:.95rem;font-weight:700;color:var(--c-forest-dark)}.home-faq-item p{font-size:.92rem;line-height:1.75;color:var(--c-text-main);padding-bottom:14px}.home-faq-more{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px}.home-faq-more a{display:inline-flex;align-items:center;font-size:.88rem;font-weight:700;color:var(--c-forest);text-decoration:underline;text-underline-offset:4px}.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 16px;margin-bottom:10px;font-size:.82rem;font-weight:700;color:var(--c-forest)}.footer-links a{display:inline-flex;align-items:center}.working-hours-sticky-bar:not(.open):not(.closed):not(.tawasi){background:#f4fbf7;color:#0f5132;border-bottom:1px solid rgba(16,185,129,.18)}.working-hours-sticky-bar:not(.open):not(.closed):not(.tawasi) .hours-bar-dot{background:#6b8f7b}
+</style>
+  <!-- everything on this page is styled above; the full file covers menus, pop-ups and other views -->
+  <link rel="stylesheet" href="/assets/build/home.7bd451ee.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/assets/build/home.7bd451ee.css"></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.moespurebite.com/#website","url":"https://www.moespurebite.com/","name":"Moe's PureBite","inLanguage":["ar","en"],"publisher":{"@id":"https://www.moespurebite.com/#restaurant"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.moespurebite.com/#webpage","url":"https://www.moespurebite.com/","name":"مطعم خالي من الجلوتين في عمّان، الأردن | Moe's PureBite","description":"أكل خالي من الجلوتين من مطبخ مخصص في مرج الحمام، عمّان: برجر، شاورما، بروستد، تواصي واشتراك وجبات لمرضى السيلياك. اطلب على واتساب، توصيل واستلام.","inLanguage":"ar","isPartOf":{"@id":"https://www.moespurebite.com/#website"},"about":{"@id":"https://www.moespurebite.com/#restaurant"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.moespurebite.com/assets/share/home.bd6c6c8c.jpg","width":1200,"height":630},"datePublished":"2026-12-30","dateModified":"2026-12-30"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Restaurant","LocalBusiness"],"@id":"https://www.moespurebite.com/#restaurant","name":"Moe's PureBite","alternateName":["مويز بيور بايت","مطبخ Moe’s PureBite","Moe's PureBite Gluten-Free Kitchen"],"description":"مطبخ خالٍ من الجلوتين في مرج الحمام، عمّان: برجر، شاورما، بروستد، وجبات يومية، تواصي واشتراكات وجبات. توصيل واستلام فقط.","url":"https://www.moespurebite.com/","logo":{"@type":"ImageObject","url":"https://www.moespurebite.com/assets/icons/icon-512.png","width":512,"height":512},"image":["https://www.moespurebite.com/assets/share/menu.7bc8696b.jpg","https://www.moespurebite.com/assets/share/burgers.ff52edce.jpg","https://www.moespurebite.com/assets/share/tawasi.d7e365e5.jpg"],"telephone":"+962792512221","priceRange":"2.95–22 JOD","currenciesAccepted":"JOD","servesCuisine":["Gluten-Free","Jordanian","Middle Eastern","Burgers","Fried Chicken"],"acceptsReservations":false,"hasMenu":"https://www.moespurebite.com/menu","hasMap":"https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z","address":{"@type":"PostalAddress","streetAddress":"مرج الحمام، مقابل فندق قرية العنب","addressLocality":"عمّان","addressRegion":"محافظة العاصمة","addressCountry":"JO"},"geo":{"@type":"GeoCoordinates","latitude":31.8891697,"longitude":35.8578758},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"12:00","closes":"21:00"}],"areaServed":[{"@type":"Place","name":"مرج الحمام، عمّان"},{"@type":"Place","name":"السابع، عمّان"},{"@type":"Place","name":"البنيات، عمّان"},{"@type":"Place","name":"الصويفية، عمّان"},{"@type":"Place","name":"دير غبار، عمّان"},{"@type":"Place","name":"عبدون، عمّان"}],"contactPoint":{"@type":"ContactPoint","telephone":"+962792512221","contactType":"customer service","availableLanguage":["ar","en"],"areaServed":"JO"},"hasCertification":{"@type":"Certification","name":"تصريح إعداد وبيع أطعمة خالية من الجلوتين","issuedBy":{"@type":"Organization","name":"المؤسسة العامة للغذاء والدواء، الأردن"}},"sameAs":["https://www.instagram.com/moespurebite/","https://www.facebook.com/profile.php?id=61593905459420"],"potentialAction":{"@type":"OrderAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.moespurebite.com/#menu","inLanguage":"ar"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.moespurebite.com/#faq","inLanguage":"ar","mainEntity":[{"@type":"Question","name":"أين يقع Moe's PureBite؟","acceptedAnswer":{"@type":"Answer","text":"مطبخنا في مرج الحمام في عمّان، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط، بدون صالة طعام."}},{"@type":"Question","name":"هل الأكل مناسب لمرضى السيلياك؟","acceptedAnswer":{"@type":"Answer","text":"نعم. المطبخ كله مخصص للأكل الخالي من الجلوتين، بمعدات خاصة وخطوات تمنع التلوث المتبادل. ومعنا تصريح من المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين. إذا كانت عندك حساسية ثانية، أخبرنا قبل الطلب."}},{"@type":"Question","name":"ماذا يمكنني أن أطلب؟","acceptedAnswer":{"@type":"Answer","text":"برجر، وساندويشات شاورما وزنجر، وبروستد، ووجبات يومية مع الأرز، وسلطات، وتواصي مثل المندي والكبسة والأوزي والزرب. كلها خالية من الجلوتين، والخبز كذلك."}},{"@type":"Question","name":"كيف أطلب؟","acceptedAnswer":{"@type":"Answer","text":"اختر أطباقك من المنيو وأرسل الطلب على واتساب. التواصي تحتاج طلباً مسبقاً قبل 24 ساعة."}},{"@type":"Question","name":"هل عندكم اشتراك وجبات؟","acceptedAnswer":{"@type":"Answer","text":"نعم. اختر 14 يوماً أو شهراً كاملاً، بخمس أو ست وجبات في الأسبوع. الجدول والأسعار في صفحة الاشتراكات."}}]}</script>
 </head>
 <body>
 
@@ -78,7 +54,7 @@
     <div class="site-header-sticky-wrapper">
       <header class="site-header">
         <div class="header-left">
-          <button class="btn-hamburger" onclick="CustomerApp.toggleSidebar()" aria-label="Open navigation menu">
+          <button class="btn-hamburger" onclick="CustomerApp.toggleSidebar()" aria-label="القائمة">
             ☰
           </button>
         </div>
@@ -88,8 +64,8 @@
         </div>
 
         <div class="header-right">
-          <button id="btn-lang-switcher" class="btn-lang-toggle" aria-label="Switch Language" onclick="CustomerApp.toggleLanguage()">EN</button>
-          <a href="#cart" class="btn-cart-icon" aria-label="View Cart">
+          <button id="btn-lang-switcher" class="btn-lang-toggle" aria-label="EN – Switch to English" onclick="CustomerApp.toggleLanguage()">EN</button>
+          <a href="#cart" class="btn-cart-icon" aria-label="السلة">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
             <span class="cart-count-badge" style="display: none;">0</span>
           </a>
@@ -97,21 +73,23 @@
       </header>
 
       <!-- Sticky Top Working Hours Status Bar -->
-      <div id="working-hours-sticky-bar" class="working-hours-sticky-bar" onclick="CustomerApp.openWorkingHoursModal()" role="button" tabindex="0" style="display: none;"></div>
+      <div id="working-hours-sticky-bar" class="working-hours-sticky-bar" onclick="CustomerApp.openWorkingHoursModal()" role="button" tabindex="0" style="display: flex;">
+        <div class="hours-bar-info"><span class="hours-bar-dot"></span><span class="hours-bar-text">السبت إلى الخميس (12 ظهراً – 9 مساءً)</span></div>
+      </div>
     </div>
 
     <!-- Sliding Sidebar Drawer (Deep Forest Green) -->
-    <nav class="sidebar-drawer" id="sidebar-drawer" aria-label="Main sidebar navigation">
+    <nav class="sidebar-drawer" id="sidebar-drawer" aria-label="التنقل الرئيسي">
       <div class="sidebar-top">
         <div class="sidebar-brand-emblem logo-shimmer-effect">
-          <img src="assets/images/logo_new.jpg" alt="Moe's PureBite Emblem" style="width: 100%; height: 100%; object-fit: contain;" />
+          <img src="/assets/images/opt/logo_new-240.7ea5a883.webp" alt="Moe's PureBite" width="240" height="245" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain;" />
         </div>
         <div class="sidebar-brand-name">Moe's <span>PureBite</span></div>
         <div class="sidebar-brand-tagline" data-i18n="tagline">PURE FOOD. PURE LIFE.</div>
 
         <!-- Sidebar Navigation Items ONLY (No Bottom Bar, No Extra Pages) -->
         <div class="sidebar-nav">
-          <a href="#home" class="sidebar-nav-item active" onclick="CustomerApp.closeSidebar()">
+          <a href="/" data-route="#home" class="sidebar-nav-item active" onclick="CustomerApp.closeSidebar(); location.hash='#home'; return false;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
             <span data-i18n="nav_home">Home</span>
           </a>
@@ -147,133 +125,299 @@
 
     <!-- Main View Dynamic Container -->
     <main id="main-view-container">
-      <div class="app-initial-loader" id="app-initial-loader">
+      <div class="app-initial-loader app-boot-loader">
         <div class="app-initial-spinner"></div>
       </div>
-      <!-- SEO:SSR:START -->
-<article id="ssr-fallback-content" class="seo-ssr-snapshot" style="max-width:960px;margin:24px auto;padding:24px;background:#fff;border-radius:16px;border:1px solid #E8E0D2;color:#14241C;line-height:1.7;">
-  <header>
-    <p style="font-weight:800;color:#E99A16;font-size:0.85rem;">100% DEDICATED GLUTEN-FREE CLOUD KITCHEN • مطبخ خالٍ ١٠٠٪ من الجلوتين</p>
-    <h1>Moe's PureBite — gluten-free food, burgers, shawarma &amp; meal subscriptions in Amman, Jordan</h1>
-    <p>مطبخ <strong>Moe's PureBite</strong> في مرج الحمام، عمّان (مقابل فندق قرية العنب) هو أول مطبخ سحابي متخصص بنسبة 100% بتحضير الطعام الخالي من الغلوتين (gluten-free food) وآمن لمرضى السيلياك بدون أي تلوث تبادلي، ومرخص رسمياً من المؤسسة العامة للغذاء والدواء الأردنية (JFDA). نقدم gluten-free burgers و gluten-free shawarma و gluten-free meal subscriptions و gluten-free tawasi بنظام التوصيل والاستلام فقط مع خصم دائم 10% لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية.</p>
-    <nav aria-label="Quick navigation" style="display:flex;flex-wrap:wrap;gap:12px;margin:14px 0;">
-      <a href="/menu" style="font-weight:700;color:#063B29;text-decoration:underline;">المنيو الكامل (42 صنف) | Full Menu</a>
-      <a href="/subscriptions" style="font-weight:700;color:#063B29;text-decoration:underline;">منيو الاشتراكات الشهري | Meal Subscriptions</a>
-      <a href="/about" style="font-weight:700;color:#063B29;text-decoration:underline;">من نحن واعتماد الغذاء والدواء | About Us</a>
-      <a href="/contact" style="font-weight:700;color:#063B29;text-decoration:underline;">الموقع والتواصل | Contact &amp; Location</a>
-      <a href="/privacy" style="font-weight:700;color:#063B29;text-decoration:underline;">الخصوصية وسلامة الغذاء | Privacy &amp; Safety</a>
-      <a href="/docs" style="font-weight:700;color:#063B29;text-decoration:underline;">API Docs</a>
-      <a href="/mcp" style="font-weight:700;color:#063B29;text-decoration:underline;">MCP Server</a>
-    </nav>
-  </header>
-  <section aria-label="Ordering Payments and Policies">
-    <h2>الدفع، التواصي وسياسة الاشتراكات | Payments, Tawasi &amp; Subscription Policies</h2>
-    <ul>
-      <li><strong>Payment Methods (طرق الدفع):</strong> Cash on Delivery or Pickup (الدفع نقداً عند الاستلام) and CliQ instant transfer in Jordan. No credit card is required online; orders confirm directly via WhatsApp (<a href="https://wa.me/962792512221">079-251-2221</a>) or the My Things app.</li>
-      <li><strong>What is Tawasi (ما هي وجبات التواصي؟):</strong> Traditional Jordanian and Arabic family-size celebratory platters (Kabsa, Mandi, Biryani, Zarb, Ouzi, Zurbian, Qidreh, Kofta) prepared fresh to order with <strong>24-hour advance pre-order</strong>, available Saturday through Friday.</li>
-      <li><strong>Subscription Policies (سياسة الاشتراكات):</strong> Orders before 11:00 AM (Amman time) deliver the same day; orders after 11:00 AM schedule the next operating day (Friday off). Subscribers can <strong>pause, freeze, or reschedule</strong> meals anytime with 24-hour notice via WhatsApp, or cancel before the first prepared meal.</li>
-    </ul>
-  </section>
-  <section aria-label="Menu overview">
-    <h2>قائمة الطعام الخالية من الغلوتين (42 طبق) | Gluten-Free Menu</h2>
-    <section aria-label="Burgers">
-        <h3>البرجر — Burgers</h3>
-        <ul><li><strong>كلاسيك برجر (Classic Burger)</strong> — 4.75 JOD: 100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز.</li>
-<li><strong>فاير برجر (Fire Burger)</strong> — 4.99 JOD: 100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص مووز والهلابينو (Jalapeño).</li>
-<li><strong>باربيكيو برجر (BBQ Burger)</strong> — 4.75 JOD: 100 غرام لحم بقري طازج مشوي مع الجبنة، الطماطم، الخس وصوص الباربيكيو (BBQ Sauce).</li></ul>
+      <div data-prerendered><div class="home-view">
+        
+        <!-- Compact Restaurant Hero -->
+        <section class="home-hero-compact" style="background: linear-gradient(135deg, rgba(4, 43, 30, 0.88) 0%, rgba(6, 59, 41, 0.70) 50%, rgba(4, 43, 30, 0.88) 100%), url('/assets/images/opt/hero_home_bg-369.57300503.webp') center/cover no-repeat; background-size: 200% 200%, cover;">
+          <div class="hero-brand-col">
+            <div class="hero-logo-small logo-subtle-glow">
+              <img src="/assets/images/opt/logo_new-240.7ea5a883.webp" alt="Moe's PureBite Logo" width="240" height="245" loading="eager" fetchpriority="high" decoding="async">
+            </div>
+            
+            <h1 class="hero-heading">
+            <span class="hero-trust-badge">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"></path></svg>
+              مطبخ خالٍ من الغلوتين · عمّان
+            </span>
+            <span class="hero-intro-text">صُمم خصيصًا لمرضى  (السيلياك) ولكل من يختار تناول الأطعمة الخالية من الغلوتين دون التنازل عن المذاق</span>
+            </h1>
+            
+            <div class="hero-actions" style="margin-top: 12px;">
+              <a href="#menu" class="btn btn-primary-compact">
+                تصفح المنيو
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+              <a href="/subscriptions" class="btn btn-subscription-compact">
+                استكشف الاشتراكات
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+          
+          <div class="hero-image-col">
+            <img src="/assets/images/opt/hero_home_sec-720.bd6c6c8c.webp" alt="وجبة خالية من الجلوتين من مطبخ Moe's PureBite في عمّان" width="720" height="499" class="hero-static-food" loading="eager" fetchpriority="high" decoding="async">
+          </div>
+        </section>
+
+        <!-- Compact Trust Strip -->
+        <div class="trust-strip-compact">
+          <div class="trust-strip-track">
+            <div class="trust-strip-inner">
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 22 10-10"></path><path d="m16 8-1.17 1.17"></path><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97"></path><path d="M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62"></path><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"></path><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98"></path><path d="M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28"></path><line x1="2" x2="22" y1="2" y2="22"></line></svg> خالٍ من الجلوتين</span>
+              <span class="trust-strip-dot">•</span>
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg> آمن للسيلياك</span>
+              <span class="trust-strip-dot">•</span>
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v5c0 1.5 1.3 2.5 2.5 2.5s2.5-1 2.5-2.5V3"></path><path d="M6.5 3v5"></path><path d="M6.5 10.5V21"></path><path d="M19 2.5v10.5h-4c0-4.5 1.4-8 4-10.5z"></path><path d="M19 13v8"></path><line x1="2" y1="2" x2="22" y2="22"></line></svg> لا للتلوث التبادلي</span>
+              <span class="trust-strip-dot">•</span>
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg> مكونات طازجة</span>
+            </div>
+            <div class="trust-strip-inner" aria-hidden="true">
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 22 10-10"></path><path d="m16 8-1.17 1.17"></path><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"></path><path d="m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97"></path><path d="M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62"></path><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"></path><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"></path><path d="m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98"></path><path d="M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28"></path><line x1="2" x2="22" y1="2" y2="22"></line></svg> خالٍ من الجلوتين</span>
+              <span class="trust-strip-dot">•</span>
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg> آمن للسيلياك</span>
+              <span class="trust-strip-dot">•</span>
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v5c0 1.5 1.3 2.5 2.5 2.5s2.5-1 2.5-2.5V3"></path><path d="M6.5 3v5"></path><path d="M6.5 10.5V21"></path><path d="M19 2.5v10.5h-4c0-4.5 1.4-8 4-10.5z"></path><path d="M19 13v8"></path><line x1="2" y1="2" x2="22" y2="22"></line></svg> لا للتلوث التبادلي</span>
+              <span class="trust-strip-dot">•</span>
+              <span class="trust-strip-item"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg> مكونات طازجة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Food Discovery Section -->
+        <section class="home-discovery-section">
+          <h2 class="discovery-title">ماذا تشتهي اليوم؟</h2>
+          
+          <div class="home-category-row">
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='all'">
+                الكل
+              </a>
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='burgers'">
+                البرجر
+              </a>
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='sandwiches-quesadilla'">
+                الساندويشات والكساديا
+              </a>
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='chicken-boxes'">
+                الدجاج والبروستد
+              </a>
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='daily-meals'">
+                الوجبات اليومية
+              </a>
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='salads'">
+                السلطات
+              </a>
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='main-dishes'">
+                التواصي
+              </a>
+            
+              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='drinks-extras'">
+                مشروبات وإضافات
+              </a>
+            
+          </div>
+
+          <!-- Product Grid -->
+          <div class="home-product-grid">
+            
+              <a class="home-product-card" href="/#order/caesar-salad" onclick="event.preventDefault(); CustomerApp.openProductModal('caesar-salad')">
+                <div class="home-product-img">
+                  <img src="/assets/images/opt/caesar-salad-480.e69ea5ef.webp" alt="سلطة سيزر كلاسيكية" width="480" height="402" loading="lazy" decoding="async">
+                  
+                </div>
+                <div class="home-product-details">
+                  <h3>سلطة سيزر كلاسيكية</h3>
+                  <p>خس رومين طازج، بارميزان، كروتون وصوص السيزر.</p>
+                  <div class="home-product-bottom">
+                    <span class="home-product-price">2.99 JOD</span>
+                    <span class="home-product-arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            
+              <a class="home-product-card" href="/#order/zinger-burger" onclick="event.preventDefault(); CustomerApp.openProductModal('zinger-burger')">
+                <div class="home-product-img">
+                  <img src="/assets/images/opt/zinger-burger-480.defec5c4.webp" alt="زنجر برجر" width="480" height="403" loading="lazy" decoding="async">
+                  
+                </div>
+                <div class="home-product-details">
+                  <h3>زنجر برجر</h3>
+                  <p>يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.</p>
+                  <div class="home-product-bottom">
+                    <span class="home-product-price">4.25 JOD</span>
+                    <span class="home-product-arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            
+              <a class="home-product-card" href="/#order/zinger-box" onclick="event.preventDefault(); CustomerApp.openProductModal('zinger-box')">
+                <div class="home-product-img">
+                  <img src="/assets/images/opt/zinger-box-480.7bc8696b.webp" alt="زنجر بوكس" width="480" height="401" loading="lazy" decoding="async">
+                  
+                </div>
+                <div class="home-product-details">
+                  <h3>زنجر بوكس</h3>
+                  <p>3 قطع من الدجاج المقرمش (تندر) مع مثومة.</p>
+                  <div class="home-product-bottom">
+                    <span class="home-product-price">3.99 JOD</span>
+                    <span class="home-product-arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            
+          </div>
+          
+          <div class="home-discovery-cta">
+            <a href="#menu" class="btn btn-outline-compact">
+              تصفح المنيو الكامل
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </section>
+
+        <!-- About Snippet Card -->
+        <section class="home-about-snippet-card">
+          <div class="snippet-logo-wrapper">
+            <img src="/assets/images/opt/logo_transparent-240.2616425b.webp" alt="Moe's PureBite Logo" width="240" height="240" class="snippet-logo" loading="lazy" decoding="async">
+          </div>
+          <div class="home-about-content">
+            <span style="font-size: 0.8rem; font-weight: 800; color: var(--c-orange-text); letter-spacing: 0.1em; text-transform: uppercase;">من نحن</span>
+            <h2 class="home-about-title">Moe's Pure Bite</h2>
+            <p>تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الغلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الغلوتين لتستمتع بها أينما كنت.</p>
+            <a href="#about" class="btn-outline-compact">اقرأ قصتنا</a>
+          </div>
+        </section>
+
+        <!-- Quick questions -->
+        
+      <section class="home-faq" aria-labelledby="home-faq-title">
+        <h2 id="home-faq-title" class="home-faq-title">أسئلة سريعة</h2>
+        
+          <details class="home-faq-item">
+            <summary><h3>أين يقع Moe's PureBite؟</h3></summary>
+            <p>مطبخنا في مرج الحمام في عمّان، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط، بدون صالة طعام.</p>
+          </details>
+        
+          <details class="home-faq-item">
+            <summary><h3>هل الأكل مناسب لمرضى السيلياك؟</h3></summary>
+            <p>نعم. المطبخ كله مخصص للأكل الخالي من الجلوتين، بمعدات خاصة وخطوات تمنع التلوث المتبادل. ومعنا تصريح من المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين. إذا كانت عندك حساسية ثانية، أخبرنا قبل الطلب.</p>
+          </details>
+        
+          <details class="home-faq-item">
+            <summary><h3>ماذا يمكنني أن أطلب؟</h3></summary>
+            <p>برجر، وساندويشات شاورما وزنجر، وبروستد، ووجبات يومية مع الأرز، وسلطات، وتواصي مثل المندي والكبسة والأوزي والزرب. كلها خالية من الجلوتين، والخبز كذلك.</p>
+          </details>
+        
+          <details class="home-faq-item">
+            <summary><h3>كيف أطلب؟</h3></summary>
+            <p>اختر أطباقك من المنيو وأرسل الطلب على واتساب. التواصي تحتاج طلباً مسبقاً قبل 24 ساعة.</p>
+          </details>
+        
+          <details class="home-faq-item">
+            <summary><h3>هل عندكم اشتراك وجبات؟</h3></summary>
+            <p>نعم. اختر 14 يوماً أو شهراً كاملاً، بخمس أو ست وجبات في الأسبوع. الجدول والأسعار في صفحة الاشتراكات.</p>
+          </details>
+        
+        
+          <p class="home-faq-more">
+            <a href="/faq">كل الأسئلة</a>
+            <a href="/celiac">دليل السيلياك</a>
+            <a href="/gluten-free">ما هو الجلوتين؟</a>
+          </p>
+        
       </section>
-<section aria-label="Sandwiches &amp; Quesadilla">
-        <h3>الساندويشات والكساديا — Sandwiches &amp; Quesadilla</h3>
-        <ul><li><strong>شاورما ساندويش (Shawarma Sandwich)</strong> — 2.95 JOD: دجاج على الصاج بالتوابل الخالية من الغلوتين مع مثومة مايونيز ومخلل.</li>
-<li><strong>فاهيتا سندويش (Fajita Sandwich)</strong> — 3.25 JOD: دجاج، فلفل حلو، بصل، خس، جبنة وصوص الفاهيتا الخاص في خبز خالي من الغلوتين.</li>
-<li><strong>باربكيو شيكن ساندويش (BBQ Chicken Sandwich)</strong> — 3.25 JOD: دجاج مع بصل، جبنة، خس وصوص الباربيكيو في خبز خالي من الغلوتين.</li>
-<li><strong>زنجر راب ساندويش (Zinger Wrap Sandwich)</strong> — 3.25 JOD: دجاج مقلي مقرمش خالي من الغلوتين مع جبنة شيدر، خس وكوكتيل صوص خاص.</li>
-<li><strong>زنجر برجر (Zinger Burger)</strong> — 4.25 JOD: يتكون من قطعتين (2) من الدجاج المقرمش مع الخس والطماطم والجبنة والصوص الخاص.</li>
-<li><strong>جريلد تشيكن ساندويتش (Grilled Chicken Sandwich)</strong> — 4.99 JOD: صدر دجاج مشوي بوزن (120g Chicken Breast) + خس + بندورة مشوية + جبنة + خبز برجر بن (Burger Bun).</li></ul>
+    
+
+        <!-- Kitchen Location Card -->
+        
+      <section class="kitchen-location-section" aria-label="موقعنا">
+        <div class="kitchen-location-card">
+          <div class="location-header-row">
+            <div class="location-pin-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="location-header-info">
+              <span class="location-eyebrow">موقعنا</span>
+              <h2 class="location-main-address">مرج الحمام، مقابل فندق قرية العنب</h2>
+              <p class="location-sub-text">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <span>عَمّان، الأردن • استلام من المطعم وتوصيل</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="location-map-frame-wrap">
+            <iframe title="موقعنا" data-map="https://maps.google.com/maps?q=31.8891697,35.8578758&amp;hl=ar&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen="">
+            </iframe>
+          </div>
+
+          <div class="location-actions-row">
+            <a href="https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z/data=!3m1!4b1!4m4!3m3!8m2!3d31.8891697!4d35.8578758?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MTAxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn-open-google-maps">
+              <svg class="maps-nav-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              <span>فتح الموقع في خرائط Google</span>
+              <svg class="maps-external-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
       </section>
-<section aria-label="Chicken &amp; Broasted">
-        <h3>الدجاج والبروستد — Chicken &amp; Broasted</h3>
-        <ul><li><strong>بروستد 4 قطع (Broasted 4 Pieces)</strong> — 6.00 JOD: 4 قطع بروستد دجاج مقرمش خالي من الغلوتين، يقدم مع البطاطا ,المثومة.</li>
-<li><strong>بروستد 8 قطع (Broasted 8 Pieces)</strong> — 11.00 JOD: 8 قطع بروستد دجاج مقرمش خالي من الغلوتين، يقدم مع بطاطا ومثومة لشخصين.</li>
-<li><strong>زنجر بوكس (Zinger Box)</strong> — 3.99 JOD: 3 قطع من الدجاج المقرمش (تندر) مع مثومة.</li></ul>
-      </section>
-<section aria-label="Daily Meals">
-        <h3>الوجبات اليومية — Daily Meals</h3>
-        <ul><li><strong>شيكن كاجو مع الأرز (Chicken Cashew with Rice)</strong> — 7.00 JOD: دجاج مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الغلوتين، يقدم مع أرز أبيض.</li>
-<li><strong>شرمب كاجو مع الأرز (Shrimp Cashew with Rice)</strong> — 9.00 JOD: روبيان مع فلفل حلو، بصل، كاجو محمص وصويا صوص خالية من الغلوتين، يقدم مع أرز أبيض.</li>
-<li><strong>شيكن برياني (Chicken Biryani)</strong> — 6.00 JOD: دجاج مع بصل مكرمل، بهارات هندية خالية من الغلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز البرياني.</li>
-<li><strong>شرمب برياني (Shrimp Biryani)</strong> — 9.00 JOD: روبيان مع بصل مكرمل، بهارات هندية خالية من الغلوتين، طماطم، زنجبيل وثوم، يقدم مع أرز برياني.</li>
-<li><strong>شيكن سويت اند سور (Chicken Sweet &amp; Sour)</strong> — 7.00 JOD: دجاج مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.</li>
-<li><strong>شرمب سويت اند سور (Shrimp Sweet &amp; Sour)</strong> — 9.00 JOD: روبيان مع فلفل حلو، شرائح أناناس وصوص الحامض الحلو الخاص، يقدم مع أرز أبيض.</li>
-<li><strong>شرمب تيمبورا 5 حبات (Shrimp Tempura (5 Pieces))</strong> — 9.50 JOD: روبيان مقلي بعجينة التيمبورا الخاصة الخالية من الغلوتين، يقدم مع أرز أبيض.</li>
-<li><strong>شيكن بيتزايولا مع بطاطا (Chicken Pizzaiola with Potatoes)</strong> — 7.00 JOD: دجاج بصوص الطماطم الخاص بالأوريجانو مع فلفل حلو، شرائح الزيتون وجبنة الموزاريلا، يقدم مع بطاطا.</li></ul>
-      </section>
-<section aria-label="Salads">
-        <h3>السلطات — Salads</h3>
-        <ul><li><strong>سلطة يونانية (Greek Salad)</strong> — 2.99 JOD: خس، خيار، بندورة، زيتون أسود، وجبنة فيتا مع صوص الليمون والزيت.</li>
-<li><strong>سلطة سيزر كلاسيكية (Classic Caesar Salad)</strong> — 2.99 JOD: خس رومين طازج، بارميزان، كروتون وصوص السيزر.</li></ul>
-      </section>
-<section aria-label="Tawasi">
-        <h3>التواصي — Tawasi</h3>
-        <ul><li><strong>أوزبكيان (لحمة / دجاج) (Uzbekian (Meat / Chicken))</strong> — 10.00 JOD: أرز أوزبكي مطبوخ مع لحم الخاروف او الدجاج ، الجزر ، الزبيب، والحمص الحب.</li>
-<li><strong>كبسة (لحمة / دجاج) (Kabsa (Meat / Chicken))</strong> — 10.00 JOD: كبسة مع أرز بسمتي مبهر ودجاج محمر ، تقدم مع صلصة الدقوس.</li>
-<li><strong>مندي (لحمة / دجاج) (Mandi (Meat / Chicken))</strong> — 9.00 JOD: أرز مندي تقليدي مع الدجاج وصلصة الدقوس.</li>
-<li><strong>برياني (لحمة / دجاج) (Biryani (Meat / Chicken))</strong> — 10.00 JOD: أرز برياني مبهر غني بنكهات الزعفران والتوابل العطرية الأصيلة والمكسرات.</li>
-<li><strong>زرب (لحمة / دجاج) (Zarb (Meat / Chicken))</strong> — 11.00 JOD: زرب بلدي مدخن على الأصول مع الأرز المبهر بالنكهة الغنية والشهية.</li>
-<li><strong>أوزي (لحمة / دجاج) (Ouzi (Meat / Chicken))</strong> — 10.00 JOD: أرز أوزي شرقي فاخر بالبازيلاء والجزر والتوابل الخاصة والمكسرات المحمصة.</li>
-<li><strong>زربيان (لحمة / دجاج) (Zurbian (Meat / Chicken))</strong> — 10.00 JOD: أرز زربيان عدني مطبوخ مع قطع البطاطا الذهبية والبصل المكرمل والتوابل الغنية.</li>
-<li><strong>قدرة خليلية (لحمة / دجاج) (Qidreh Khaliliyeh (Meat / Chicken))</strong> — 10.00 JOD: قدرة خليلية على الأصول بالسمن البلدي وحب الحمص وفصوص الثوم والبهارات التراثية.</li>
-<li><strong>مضغوط (لحمة / دجاج) (Madghout (Meat / Chicken))</strong> — 9.00 JOD: مضغوط دجاج شهي محضر بالضغط مع الأرز وصلصة الطماطم الغنية والبهارات الخاصة.</li>
-<li><strong>داوود باشا (Dawood Basha)</strong> — 20.00 JOD: كرات اللحم بالتتبيلة الخاصة، أعشاب عطرية، زيت زيتون، وصلصة الطماطم الخاصة بالفلفل الأسود، يقدم مع الأرز. متوفر بالدجاج أو اللحم.</li>
-<li><strong>كفتة أرمنية بالبطاطا (Armenian Kofta with Potatoes)</strong> — 22.00 JOD: كفتة مشوية، شرحات الطماطم، بهارات خالية من الغلوتين، تقدم مع الرز أو بطاطا مهروسة. متوفرة بالدجاج أو اللحم.</li>
-<li><strong>كفتة بالطحينية (Tahini Kofta)</strong> — 22.00 JOD: أصابع الكفتة مشوية بالفرن مع شرحات البطاطا والبصل بصوص الطحينية والليمون، ثوم، فلفل، يقدم مع رز بسمتي. متوفرة بالدجاج أو اللحم.</li>
-<li><strong>كباب هندي (Indian Kebab)</strong> — 22.00 JOD: كباب مشوي بالفرن، زيت زيتون، يقدم على أرضية من صوص الطماطم المشوية، مكسرات، يقدم مع الرز البسمتي. متوفر بالدجاج أو اللحم.</li>
-<li><strong>صيادية سمك (Fish Sayadieh)</strong> — 15.00 JOD: فيلية سمك مقلي، بصل مكرمل، طماطم، لومي، مطبوخ مع الرز بالبهارات البحرية الغنية والخالية من الجلوتين. متوفر بخيار 1 ك أو 2 ك سمك.</li></ul>
-      </section>
-<section aria-label="Drinks &amp; Extras">
-        <h3>مشروبات وإضافات — Drinks &amp; Extras</h3>
-        <ul><li><strong>ماتركس كولا ٣٣٠ مل (Matrix Cola 330 ml)</strong> — 0.50 JOD: ماتركس كولا المنعشة.</li>
-<li><strong>ماتركس كولا زيرو ٣٣٠ مل (Matrix Cola Zero 330 ml)</strong> — 0.50 JOD: ماتركس كولا زيرو سعرات حرارية.</li>
-<li><strong>ماتركس برتقال ٣٣٠ مل (Matrix Orange 330 ml)</strong> — 0.50 JOD: ماتركس برتقال المنعش.</li>
-<li><strong>ماتركس اب ٣٣٠ مل (Matrix Up 330 ml)</strong> — 0.50 JOD: ماتركس اب المنعش.</li>
-<li><strong>ماتركس اب زيرو ٣٣٠ مل (Matrix Up Zero 330 ml)</strong> — 0.50 JOD: ماتركس اب زيرو سعرات حرارية.</li>
-<li><strong>ماء (Mineral Water)</strong> — 0.50 JOD: مياه معدنية طبيعية (500 مل).</li></ul>
-      </section>
-  </section>
-  <section aria-label="Subscriptions overview">
-    <h2>باقات الاشتراكات الخالية من الغلوتين | Gluten-Free Meal Plans</h2>
-    <ul>
-      <li>اشتراك 14 يوم (5 وجبات أسبوعياً - 10 وجبات): 50 دينار أردني (50 JOD)</li>
-      <li>اشتراك 14 يوم (6 وجبات أسبوعياً - 12 وجبة): 60 دينار أردني (60 JOD)</li>
-      <li>اشتراك شهري (5 وجبات أسبوعياً - 20 وجبة): 95 دينار أردني (95 JOD)</li>
-      <li>اشتراك شهري (6 وجبات أسبوعياً - 24 وجبة): 110 دينار أردني (110 JOD)</li>
-    </ul>
-  </section>
-  <section aria-label="Frequently Asked Questions">
-    <h2>الأسئلة الشائعة | Frequently Asked Questions</h2>
-    <dl>
-      <dt>Is Moe's PureBite 100% gluten-free and safe for celiac disease?</dt>
-      <dd>Yes. Moe's PureBite is a 100% dedicated gluten-free cloud kitchen in Amman, Jordan, officially licensed by the Jordan Food &amp; Drug Administration (JFDA) with strict cross-contamination prevention protocols and dedicated equipment.</dd>
-      <dt>Where is Moe's PureBite located and do you have dine-in?</dt>
-      <dd>We are located in Marj Al-Hamam, opposite Grape Village Hotel, Amman, Jordan. We operate strictly as a cloud kitchen offering delivery (within ~10 km radius and via My Things app) and kitchen pickup, with no dine-in seating.</dd>
-      <dt>What are the operating hours and how do Friday orders work?</dt>
-      <dd>Operating hours are Saturday to Thursday from 12:00 PM to 9:00 PM (Jordan Time). Fridays are dedicated exclusively to advance Tawasi pre-orders booked at least 24 hours in advance.</dd>
-      <dt>How much do the gluten-free meal subscriptions cost?</dt>
-      <dd>Meal subscriptions start at 50 JOD (14 days, 5 meals/week = 10 meals), 60 JOD (14 days, 6 meals/week = 12 meals), 95 JOD (Monthly, 5 meals/week = 20 meals), and 110 JOD (Monthly, 6 meals/week = 24 meals).</dd>
-      <dt>Is there a discount for Celiac Care Providers Society members?</dt>
-      <dd>Yes, members of the Celiac Care Providers Society - Jordan receive a permanent 10% discount.</dd>
-    </dl>
-  </section>
-  <section aria-label="Location and Hours">
-    <h2>الموقع وساعات العمل | Location &amp; Operating Hours</h2>
-    <address style="font-style:normal;">
-      <p>مرج الحمام، مقابل فندق قرية العنب — Marj Al-Hamam, opposite Grape Village Hotel, Amman, Jordan</p>
-      <p>الهاتف وواتساب: <a href="tel:+962792512221" dir="ltr">079-251-2221</a> | <a href="https://wa.me/962792512221">WhatsApp</a></p>
-      <p>ساعات العمل: السبت إلى الخميس 12:00 – 21:00 | الجمعة: تواصي مسبقة فقط قبل بيوم.</p>
-    </address>
-  </section>
-</article>
-<!-- SEO:SSR:END -->
+    
+
+        <!-- Contact & Social Card -->
+        <section class="home-contact-card">
+          <h2 class="contact-card-title">تواصل معنا</h2>
+          <div class="social-btn-grid">
+            <a href="tel:+962792512221" class="social-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>اتصل بنا</span>
+            </a>
+            <a href="https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite!%20%D8%A3%D8%AA%D8%B5%D9%81%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1." target="_blank" rel="noopener" class="social-btn btn-wa">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c4.55 0 8.25 3.7 8.25 8.24 0 2.2-.86 4.28-2.42 5.84-1.56 1.56-3.64 2.42-5.84 2.42-1.42 0-2.82-.37-4.06-1.08l-.29-.17-3.12.82.83-3.04-.19-.3a8.163 8.163 0 0 1-1.26-4.48c0-4.54 3.7-8.24 8.25-8.24zm4.52 11.66c-.25-.13-1.48-.73-1.71-.81-.23-.09-.4-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.4-1.76-.15-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45s-.56-1.35-.77-1.85c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.48-.61 1.69-1.2.21-.58.21-1.08.15-1.2-.06-.11-.23-.18-.48-.3z"></path></svg>
+              <span>واتساب</span>
+            </a>
+            <a href="https://www.instagram.com/moespurebite/" target="_blank" rel="noopener" class="social-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>إنستغرام</span>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61593905459420" target="_blank" rel="noopener" class="social-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              <span>فيسبوك</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="home-footer-compact">
+          
+      <nav class="footer-links" aria-label="روابط الموقع">
+        <a href="/menu">المنيو</a><a href="/subscriptions">الاشتراكات</a><a href="/celiac">دليل السيلياك</a><a href="/gluten-free">ما هو الجلوتين</a><a href="/for-you">لمن طعامنا</a><a href="/faq">الأسئلة الشائعة</a><a href="/about">من نحن</a><a href="/contact">التواصل والموقع</a><a href="/privacy">الخصوصية</a><a href="/en" lang="en" hreflang="en">English</a>
+      </nav>
+    
+          <div class="footer-copyright">
+            © 2026 Moe's PureBite. جميع الحقوق محفوظة. مطبخ خالٍ من الجلوتين.
+          </div>
+          <div style="margin-top: 12px; font-size: 0.85rem; color: var(--c-text-muted); display: flex; align-items: center; justify-content: center; gap: 6px;">
+            <span>بدعم من</span>
+            <a href="https://www.operixsys.online/" target="_blank" class="btn-operix" rel="noopener noreferrer">Operix</a>
+          </div>
+        </footer>
+      </div></div>
     </main>
 
     <!-- Sticky Bottom Cart Bar (Appears when cart has items) -->
@@ -296,26 +440,26 @@
 
     <!-- Customer Modal Overlay & Product Details Bottom Sheet -->
     <div class="modal-overlay" id="customer-modal-overlay"></div>
-    <div class="product-modal" id="product-modal-container" role="dialog" aria-modal="true"></div>
+    <div class="product-modal" id="product-modal-container" role="dialog" aria-modal="true" aria-label="تفاصيل الصنف"></div>
 
   </div>
 
   <!-- ADMIN LOGIN CONTAINER -->
   <div id="admin-login-container" style="display: none; height: 100vh; align-items: center; justify-content: center; background-color: var(--c-cream); padding: 20px;">
     <div style="background: #fff; padding: 40px; border-radius: 20px; box-shadow: 0 10px 40px rgba(6, 59, 41, 0.1); width: 100%; max-width: 400px; text-align: center;">
-      <div style="width: 80px; height: 80px; margin: 0 auto 20px; background: var(--c-forest); border-radius: 50%; display: flex; align-items: center; justify-content: center; padding: 10px;">
-        <img src="assets/images/logo_new.jpg" alt="Moe's PureBite" style="width: 100%; object-fit: contain; filter: brightness(0) invert(1);" />
+      <div style="width: 80px; height: 80px; margin: 0 auto 20px; background: #fff; border: 1px solid #E8E0D2; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding: 6px;">
+        <img src="/assets/images/opt/logo_new-240.7ea5a883.webp" alt="Moe's PureBite" width="240" height="245" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;" />
       </div>
       <h2 style="color: var(--c-forest); margin-bottom: 8px; font-family: var(--font-serif); font-size: 1.8rem;">Admin Login</h2>
       <p style="color: #666; margin-bottom: 24px; font-size: 0.9rem;">Please sign in to access the dashboard.</p>
       
       <div style="margin-bottom: 16px; text-align: left;">
-        <label style="display: block; font-size: 0.85rem; font-weight: 700; color: var(--c-forest); margin-bottom: 6px;">Admin Email</label>
+        <label for="admin-username-input" style="display: block; font-size: 0.85rem; font-weight: 700; color: var(--c-forest); margin-bottom: 6px;">Admin Email</label>
         <input type="email" id="admin-username-input" placeholder="Enter your email" style="width: 100%; padding: 12px 16px; border: 1px solid #ddd; border-radius: 12px; font-size: 1rem; outline: none; transition: border-color 0.2s;" onfocus="this.style.borderColor='var(--c-forest)'" onblur="this.style.borderColor='#ddd'" />
       </div>
       
       <div style="margin-bottom: 24px; text-align: left;">
-        <label style="display: block; font-size: 0.85rem; font-weight: 700; color: var(--c-forest); margin-bottom: 6px;">Password</label>
+        <label for="admin-password-input" style="display: block; font-size: 0.85rem; font-weight: 700; color: var(--c-forest); margin-bottom: 6px;">Password</label>
         <input type="password" id="admin-password-input" placeholder="Enter password" style="width: 100%; padding: 12px 16px; border: 1px solid #ddd; border-radius: 12px; font-size: 1rem; outline: none; transition: border-color 0.2s;" onfocus="this.style.borderColor='var(--c-forest)'" onblur="this.style.borderColor='#ddd'" onkeypress="if(event.key === 'Enter') App.handleAdminLogin()" />
       </div>
       
@@ -329,16 +473,7 @@
   <!-- ADMIN DASHBOARD CONTAINER (Mounted when route is #admin) -->
   <div id="admin-view-container" style="display: none;"></div>
 
-  <!-- Application Logic Scripts -->
-  <!-- Supabase JS SDK (UMD Build) -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-  <script src="assets/js/supabaseClient.js"></script>
-
-  <script src="assets/js/i18n.js?v=2.5"></script>
-  <script src="assets/js/subscriptions.js?v=2.5"></script>
-  <script src="assets/js/store.js?v=2.12"></script>
-  <script src="assets/js/customer.js?v=2.10"></script>
-  <script src="assets/js/admin.js?v=2.12"></script>
-  <script src="assets/js/app.js?v=2.5"></script>
+  <script defer src="/assets/build/home.889d8c4b.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

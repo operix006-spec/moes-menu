@@ -1,188 +1,228 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.moespurebite.com/</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/logo_new.jpg</image:loc>
-      <image:title>Moe's PureBite 100% Gluten-Free Kitchen Logo</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/hero_home_sec.webp</image:loc>
-      <image:title>Moe's PureBite Gluten-Free Dishes</image:title>
-    </image:image>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/"/>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/home.bd6c6c8c.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/menu</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/classic-burger.webp</image:loc>
-      <image:title>Classic Burger - كلاسيك برجر</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/fire-burger.webp</image:loc>
-      <image:title>Fire Burger - فاير برجر</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/bbq-burger.webp</image:loc>
-      <image:title>BBQ Burger - باربيكيو برجر</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/prod-mv77bhgh-kpaja.webp</image:loc>
-      <image:title>Shawarma Sandwich - شاورما ساندويش</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg</image:loc>
-      <image:title>Fajita Sandwich - فاهيتا سندويش</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/grilled_chicken_sandwich.jpg</image:loc>
-      <image:title>BBQ Chicken Sandwich - باربكيو شيكن ساندويش</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/zinger-wrap.webp</image:loc>
-      <image:title>Zinger Wrap Sandwich - زنجر راب ساندويش</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/zinger-burger.webp</image:loc>
-      <image:title>Zinger Burger - زنجر برجر</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/grilled-chicken-sandwich.webp</image:loc>
-      <image:title>Grilled Chicken Sandwich - جريلد تشيكن ساندويتش</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/broasted-4.webp</image:loc>
-      <image:title>Broasted 4 Pieces - بروستد 4 قطع</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/broasted-8.webp</image:loc>
-      <image:title>Broasted 8 Pieces - بروستد 8 قطع</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/zinger-box.webp</image:loc>
-      <image:title>Zinger Box - زنجر بوكس</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/greek-salad.webp</image:loc>
-      <image:title>Greek Salad - سلطة يونانية</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/caesar-salad.webp</image:loc>
-      <image:title>Classic Caesar Salad - سلطة سيزر كلاسيكية</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/uzbekian.webp</image:loc>
-      <image:title>Uzbekian (Meat / Chicken) - أوزبكيان (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/kabsa.webp</image:loc>
-      <image:title>Kabsa (Meat / Chicken) - كبسة (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/mandi.webp</image:loc>
-      <image:title>Mandi (Meat / Chicken) - مندي (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/biryani.webp</image:loc>
-      <image:title>Biryani (Meat / Chicken) - برياني (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/zarb.webp</image:loc>
-      <image:title>Zarb (Meat / Chicken) - زرب (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/ouzi.webp</image:loc>
-      <image:title>Ouzi (Meat / Chicken) - أوزي (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/zurbian.webp</image:loc>
-      <image:title>Zurbian (Meat / Chicken) - زربيان (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/qidreh-khaliliyeh.webp</image:loc>
-      <image:title>Qidreh Khaliliyeh (Meat / Chicken) - قدرة خليلية (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/chicken-madghout.webp</image:loc>
-      <image:title>Madghout (Meat / Chicken) - مضغوط (لحمة / دجاج)</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/dawood-basha.webp</image:loc>
-      <image:title>Dawood Basha - داوود باشا</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/armenian-kofta.webp</image:loc>
-      <image:title>Armenian Kofta with Potatoes - كفتة أرمنية بالبطاطا</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/tahini-kofta.webp</image:loc>
-      <image:title>Tahini Kofta - كفتة بالطحينية</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/kebab-hindi.webp</image:loc>
-      <image:title>Indian Kebab - كباب هندي</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/sayadieh-fish.webp</image:loc>
-      <image:title>Fish Sayadieh - صيادية سمك</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/soft-drinks.png</image:loc>
-      <image:title>Matrix Cola 330 ml - ماتركس كولا ٣٣٠ مل</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/products/prod-mtqa8mw5-0mf2w.png</image:loc>
-      <image:title>Matrix Cola Zero 330 ml - ماتركس كولا زيرو ٣٣٠ مل</image:title>
-    </image:image>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/menu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/menu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/menu"/>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/menu.7bc8696b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/classic-burger-960.ff52edce.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fire-burger-960.18dcfdb9.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/bbq-burger-960.310d69c6.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/prod-mv77bhgh-kpaja-960.ae90c41d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fajita-sandwich-960.51f0cd3a.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/bbq-chicken-sandwich-960.a3920c49.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-wrap-960.6b41e78e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-burger-960.defec5c4.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/grilled-chicken-sandwich-960.1070c418.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-4-960.8102fc53.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-8-960.8fddbfc3.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-box-960.7bc8696b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-cashew-960.fa8c4df1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-cashew-960.a79bd617.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-biryani-960.9ee92e8e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-biryani-960.873f1ee2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-sweet-sour-960.c32de3bf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-sweet-sour-960.47d70ba8.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-tempura-960.44ecfddf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-pizzaiola-960.ea207b5d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/greek-salad-960.7fa3326b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/caesar-salad-960.e69ea5ef.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/uzbekian-960.744b790b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/kabsa-960.e717182d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/mandi-960.d7e365e5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/biryani-960.33374e7d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zarb-960.45498711.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/ouzi-960.293dbb7d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zurbian-960.6965db51.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/qidreh-khaliliyeh-960.c19edacf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/chicken-madghout-960.b880a69b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/dawood-basha-960.fe55a9dd.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/armenian-kofta-960.3fe50d57.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/tahini-kofta-960.63f39980.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/kebab-hindi-960.2e54b1b7.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/sayadieh-fish-960.e5cfa0a5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/soft-drinks-960.f53884a6.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/prod-mtqa8mw5-0mf2w-960.3379fad9.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-orange-960.d3ca1604.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-up-960.37ba58a5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-up-zero-960.0dbc3283.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/mineral-water-960.4f7e430e.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/subscriptions</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/subscriptions.b03bd5a6.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/menu/burgers</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/subscription_hero.jpg</image:loc>
-      <image:title>Moe's PureBite Gluten-Free Meal Subscriptions</image:title>
-    </image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/burgers.ff52edce.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/classic-burger-960.ff52edce.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fire-burger-960.18dcfdb9.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/bbq-burger-960.310d69c6.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/menu/sandwiches</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/sandwiches.ae90c41d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/prod-mv77bhgh-kpaja-960.ae90c41d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fajita-sandwich-960.51f0cd3a.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/bbq-chicken-sandwich-960.a3920c49.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-wrap-960.6b41e78e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-burger-960.defec5c4.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/grilled-chicken-sandwich-960.1070c418.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/menu/broasted</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/broasted.8fddbfc3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-4-960.8102fc53.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-8-960.8fddbfc3.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-box-960.7bc8696b.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/menu/daily-meals</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/daily-meals.e69ea5ef.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-cashew-960.fa8c4df1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-cashew-960.a79bd617.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-biryani-960.9ee92e8e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-biryani-960.873f1ee2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-sweet-sour-960.c32de3bf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-sweet-sour-960.47d70ba8.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-tempura-960.44ecfddf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-pizzaiola-960.ea207b5d.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/menu/tawasi</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/tawasi.d7e365e5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/uzbekian-960.744b790b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/kabsa-960.e717182d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/mandi-960.d7e365e5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/biryani-960.33374e7d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zarb-960.45498711.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/ouzi-960.293dbb7d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zurbian-960.6965db51.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/qidreh-khaliliyeh-960.c19edacf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/chicken-madghout-960.b880a69b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/dawood-basha-960.fe55a9dd.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/armenian-kofta-960.3fe50d57.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/tahini-kofta-960.63f39980.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/kebab-hindi-960.2e54b1b7.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/sayadieh-fish-960.e5cfa0a5.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/about</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://www.moespurebite.com/assets/images/jfda_cert.jpg</image:loc>
-      <image:title>JFDA Official Gluten-Free License Certificate</image:title>
-    </image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/about.da939e7c.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/contact</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/home.bd6c6c8c.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/privacy</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.50</priority>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/home.bd6c6c8c.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/faq</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/menu.7bc8696b.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/celiac</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/about.da939e7c.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/gluten-free</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/daily-meals.e69ea5ef.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/for-you</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/subscriptions.b03bd5a6.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/en</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/"/>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/home.bd6c6c8c.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/en/menu</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/menu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/menu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/menu"/>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/menu.7bc8696b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/classic-burger-960.ff52edce.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fire-burger-960.18dcfdb9.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/bbq-burger-960.310d69c6.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/prod-mv77bhgh-kpaja-960.ae90c41d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fajita-sandwich-960.51f0cd3a.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/bbq-chicken-sandwich-960.a3920c49.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-wrap-960.6b41e78e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-burger-960.defec5c4.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/grilled-chicken-sandwich-960.1070c418.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-4-960.8102fc53.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-8-960.8fddbfc3.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-box-960.7bc8696b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-cashew-960.fa8c4df1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-cashew-960.a79bd617.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-biryani-960.9ee92e8e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-biryani-960.873f1ee2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-sweet-sour-960.c32de3bf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-sweet-sour-960.47d70ba8.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-tempura-960.44ecfddf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-pizzaiola-960.ea207b5d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/greek-salad-960.7fa3326b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/caesar-salad-960.e69ea5ef.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/uzbekian-960.744b790b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/kabsa-960.e717182d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/mandi-960.d7e365e5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/biryani-960.33374e7d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zarb-960.45498711.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/ouzi-960.293dbb7d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zurbian-960.6965db51.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/qidreh-khaliliyeh-960.c19edacf.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/chicken-madghout-960.b880a69b.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/dawood-basha-960.fe55a9dd.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/armenian-kofta-960.3fe50d57.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/tahini-kofta-960.63f39980.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/kebab-hindi-960.2e54b1b7.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/sayadieh-fish-960.e5cfa0a5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/soft-drinks-960.f53884a6.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/prod-mtqa8mw5-0mf2w-960.3379fad9.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-orange-960.d3ca1604.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-up-960.37ba58a5.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-up-zero-960.0dbc3283.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/mineral-water-960.4f7e430e.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/docs</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/menu.7bc8696b.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/mcp</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/menu.7bc8696b.jpg</image:loc></image:image>
   </url>
 </urlset>

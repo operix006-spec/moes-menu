@@ -1,22 +1,40 @@
 {
-  "name": "Moe's PureBite",
-  "url": "https://www.moespurebite.com",
-  "docs_url": "https://www.moespurebite.com/docs",
-  "mcp_docs_url": "https://www.moespurebite.com/mcp",
-  "llms_txt": "https://www.moespurebite.com/llms.txt",
-  "llms_full_txt": "https://www.moespurebite.com/llms-full.txt",
-  "openapi": "https://www.moespurebite.com/openapi.json",
-  "mcp": "https://www.moespurebite.com/api/mcp",
-  "mcp_server_card": "https://www.moespurebite.com/.well-known/mcp/server-card.json",
-  "api_catalog": "https://www.moespurebite.com/.well-known/api-catalog",
-  "endpoints": {
-    "menu_v1": "https://www.moespurebite.com/api/v1/menu",
-    "subscriptions_v1": "https://www.moespurebite.com/api/v1/subscriptions",
-    "mcp_v1": "https://www.moespurebite.com/api/v1/mcp",
-    "menu": "https://www.moespurebite.com/api/menu",
-    "menu_static": "https://www.moespurebite.com/api/menu.json",
-    "subscriptions": "https://www.moespurebite.com/api/subscriptions",
-    "subscriptions_static": "https://www.moespurebite.com/api/subscriptions.json"
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Moe's PureBite",
+    "identifier": "https://www.moespurebite.com",
+    "documentationUrl": "https://www.moespurebite.com/docs"
   },
-  "markdown_negotiation": true
+  "entries": [
+    {
+      "identifier": "urn:air:moespurebite.com:kitchen:mcp",
+      "displayName": "Moe's PureBite MCP server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.moespurebite.com/.well-known/mcp/server-card.json",
+      "version": "1.0.0",
+      "description": "Live gluten-free menu, prices, ingredients, meal subscription plans and opening hours of a dedicated gluten-free kitchen in Amman, Jordan. Read only, no key needed.",
+      "capabilities": [
+        "search_menu",
+        "get_category_items",
+        "get_todays_subscription_meals",
+        "get_subscription_plans",
+        "get_restaurant_info"
+      ],
+      "tags": [
+        "gluten-free",
+        "celiac",
+        "restaurant",
+        "menu",
+        "meal subscription",
+        "Amman",
+        "Jordan"
+      ],
+      "representativeQueries": [
+        "مطعم خالي من الجلوتين في عمّان",
+        "اشتراك وجبات خالية من الجلوتين",
+        "gluten-free restaurant in Amman",
+        "What can a person with celiac disease order in Amman?"
+      ]
+    }
+  ]
 }

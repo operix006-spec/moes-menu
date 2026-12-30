@@ -1646,10 +1646,6 @@ body.sub-body {
   flex-shrink: 0;
 }
 
-[dir="rtl"] .sub-week-num {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-}
-
 @media (max-width: 767px) {
   .sub-week-num {
     font-size: 1.20rem;
@@ -4349,3 +4345,57 @@ body.sub-modal-open {
   text-align: center;
 }
 
+
+/* ==========================================================================
+   Opening answer, plan details and links added for search and quick reading
+   ========================================================================== */
+.sub-answer {
+  max-width: 68ch;
+  margin: 18px auto 8px;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  text-align: center;
+  color: var(--c-text-main, #14241C);
+}
+[lang="en"] .ar-only { display: none; }
+.lang-pending main, .lang-pending .sub-main-footer { visibility: hidden; }
+.sub-main-footer { padding-top: 0; }
+.sub-more section { margin-top: 36px; }
+.sub-more h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--c-forest, #063B29);
+  margin-bottom: 12px;
+}
+.sub-more .scroll {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #E8E0D2;
+  border-radius: 16px;
+}
+.sub-more table { width: 100%; border-collapse: collapse; line-height: 1.5; }
+.sub-more caption { text-align: start; font-weight: 700; padding: 12px 14px; color: var(--c-forest, #063B29); }
+.sub-more th, .sub-more td { text-align: start; padding: 10px 14px; border-top: 1px solid #E8E0D2; }
+.sub-more thead th { background: var(--c-forest, #063B29); color: #F7F3EA; white-space: nowrap; }
+.sub-more ol { list-style: decimal; padding-inline-start: 24px; line-height: 1.9; }
+.sub-more .home-faq-item {
+  background: #fff;
+  border: 1px solid #E8E0D2;
+  border-radius: 16px;
+  margin-bottom: 10px;
+  padding: 0 18px;
+}
+.sub-more summary { cursor: pointer; padding: 13px 0; }
+.sub-more summary h3 { display: inline; font-size: 1.05rem; font-weight: 700; color: var(--c-forest, #063B29); }
+.sub-more details p { padding-bottom: 16px; line-height: 1.8; }
+.sub-body .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  margin-bottom: 14px;
+}
+.sub-body .footer-links a { color: var(--c-forest, #063B29); font-weight: 700; padding: 7px 2px; text-decoration: none; }
+[dir="rtl"] .sub-week-num { font-family: 'Tajawal', sans-serif; }
+/* Parts below the first screen are laid out when the visitor gets near them */
+.sub-more section, .sub-main-footer footer { content-visibility: auto; contain-intrinsic-size: auto 420px; }

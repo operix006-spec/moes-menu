@@ -3,7 +3,7 @@
   "info": {
     "title": "Moe's PureBite Public Menu & Subscriptions API",
     "version": "1.0.0",
-    "description": "Read-only, zero-authentication v1 API for Moe's PureBite — Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman. Versioning policy: URL-path versioning (/api/v1/*) with X-API-Version: 1.0 response headers and at least 90 days notice via RFC 8594 Deprecation/Sunset headers before breaking changes.",
+    "description": "Read-only, zero-authentication v1 API for Moe's PureBite, a dedicated gluten-free kitchen in Marj Al-Hamam, Amman, Jordan. Versioning policy: URL-path versioning (/api/v1/*) with X-API-Version: 1.0 response headers and at least 90 days notice via RFC 8594 Deprecation/Sunset headers before breaking changes.",
     "contact": {
       "name": "Moe's PureBite API Support",
       "url": "https://www.moespurebite.com/docs"

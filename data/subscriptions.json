@@ -1,894 +1,893 @@
 {
-  "generatedAt": "2026-12-30T18:49:08.420Z",
-  "business": {
-    "name": "Moe's PureBite",
-    "name_ar": "مطبخ Moe's PureBite",
-    "legalName": "Moe's PureBite Gluten-Free Kitchen",
-    "tagline": "PURE FOOD. PURE LIFE.",
-    "tagline_ar": "غذاء نقي. حياة نقية.",
-    "url": "https://www.moespurebite.com",
-    "phoneDisplay": "079-251-2221",
-    "phoneE164": "+962792512221",
-    "whatsappNumber": "962792512221",
-    "whatsappUrl": "https://wa.me/962792512221",
-    "currency": "JOD",
-    "instagram": "https://www.instagram.com/moespurebite/",
-    "facebook": "https://www.facebook.com/profile.php?id=61593905459420",
-    "mapsUrl": "https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z",
-    "address": {
-      "streetAddress": "Marj Al-Hamam, opposite Grape Village Hotel",
-      "streetAddress_ar": "مرج الحمام، مقابل فندق قرية العنب",
-      "addressLocality": "Amman",
-      "addressLocality_ar": "عمّان",
-      "addressRegion": "Amman Governorate",
-      "addressCountry": "JO",
-      "postalCode": "11732"
-    },
-    "geo": {
-      "latitude": 31.8891697,
-      "longitude": 35.8578758
-    },
-    "deliveryRadiusKm": 10,
-    "deliveryAreasEn": [
-      "Marj Al-Hamam",
-      "Seventh Circle",
-      "Al Bunayyat",
-      "Sweifieh",
-      "Deir Ghbar",
-      "Abdoun"
-    ],
-    "deliveryAreasAr": [
-      "مرج الحمام",
-      "السابع",
-      "البنيات",
-      "الصويفية",
-      "دير غبار",
-      "عبدون"
-    ],
-    "celiacDiscount": {
-      "en": "10% permanent discount for members of the Celiac Care Providers Society - Jordan.",
-      "ar": "خصم دائم ١٠٪ لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية."
-    },
-    "certification": {
-      "en": "Officially licensed by the Jordan Food & Drug Administration (JFDA) for preparing and selling 100% gluten-free foods.",
-      "ar": "مرخص رسمياً من المؤسسة العامة للغذاء والدواء الأردنية (JFDA) لإعداد وبيع أطعمة خالية ١٠٠٪ من الجلوتين."
-    },
-    "restaurantName": "Moe's PureBite",
-    "workingHours": {
-      "enabled": true,
-      "openTime": "12:00",
-      "closeTime": "21:00",
-      "fridayMode": "tawasi_only",
-      "messageAr": "أهلاً وسهلاً بكم في مطبخ Moe’s PureBite الخالي من الجلوتين .\n\nنحن خارج اوقات العمل، سيتم الرد على طلباتكم واستفساراتكم في اوقات العمل. أوقات عملنا الحاليه من السبت إلى الخميس من الساعه ١٢ ظهرا ولغاية 9 مساء .. ويوم الجمعة للتواصي فقط قبل بيوم.\n\nللطلبات والاستفسارات، يرجى الاتصال أو التواصل عبر واتساب على الرقم: ٠٧٩٢٥١٢٢٢١",
-      "messageEn": "Welcome to Moe's PureBite 100% Gluten-Free Kitchen.\n\nOur current operating hours are Saturday to Thursday, 12:00 PM to 9:00 PM. Fridays are dedicated to advance pre-orders only (1 day prior).\n\nFor inquiries and orders, please call or WhatsApp us at: 079-251-2221"
-    },
-    "instagramUrl": "https://www.instagram.com/moespurebite/",
-    "facebookUrl": "https://www.facebook.com/profile.php?id=61593905459420"
+ "generatedAt": "2026-12-31",
+ "business": {
+  "name": "Moe's PureBite",
+  "name_ar": "مطبخ Moe's PureBite",
+  "legalName": "Moe's PureBite Gluten-Free Kitchen",
+  "tagline": "PURE FOOD. PURE LIFE.",
+  "tagline_ar": "غذاء نقي. حياة نقية.",
+  "url": "https://www.moespurebite.com",
+  "phoneDisplay": "079-251-2221",
+  "phoneE164": "+962792512221",
+  "whatsappNumber": "962792512221",
+  "whatsappUrl": "https://wa.me/962792512221",
+  "currency": "JOD",
+  "instagram": "https://www.instagram.com/moespurebite/",
+  "facebook": "https://www.facebook.com/profile.php?id=61593905459420",
+  "mapsUrl": "https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z",
+  "address": {
+   "streetAddress": "Marj Al-Hamam, opposite Grape Village Hotel",
+   "streetAddress_ar": "مرج الحمام، مقابل فندق قرية العنب",
+   "addressLocality": "Amman",
+   "addressLocality_ar": "عمّان",
+   "addressRegion": "Amman Governorate",
+   "addressCountry": "JO"
   },
-  "pricing": {
-    "14_days": {
-      "5_meals": "50",
-      "6_meals": "60"
-    },
-    "monthly": {
-      "5_meals": "95",
-      "6_meals": "110"
-    }
+  "geo": {
+   "latitude": 31.8891697,
+   "longitude": 35.8578758
   },
-  "dailySchedule": {
-    "week1": {
-      "mon": [
-        "biryani_chicken",
-        "biryani_meat"
-      ],
-      "sat": [
-        "kabsa_chicken",
-        "kabsa_meat"
-      ],
-      "sun": [
-        "creamy_mushroom_chicken",
-        "meatballs_creamy_mushroom"
-      ],
-      "thu": [
-        "bbq_chicken",
-        "fish_cream_lemon"
-      ],
-      "tue": [
-        "penne_pesto",
-        "fusilli_meat"
-      ],
-      "wed": [
-        "zarb_chicken",
-        "zarb_meat"
-      ]
-    },
-    "week2": {
-      "mon": [
-        "chinese_style_chicken_and_vegetables",
-        "chinese_style_meat_and_vegetables"
-      ],
-      "sat": [
-        "mandi_chicken",
-        "mandi_meat"
-      ],
-      "sun": [
-        "fajita_chicken",
-        "fajita_meat"
-      ],
-      "thu": [
-        "strips_chicken",
-        "fish_lemon_herbs"
-      ],
-      "tue": [
-        "fettuccine_chicken",
-        "dawood_basha"
-      ],
-      "wed": [
-        "ouzi_chicken",
-        "ouzi_meat"
-      ]
-    },
-    "week3": {
-      "mon": [
-        "curry_chicken",
-        "curry_fish"
-      ],
-      "sat": [
-        "zurbian_chicken",
-        "zurbian_meat"
-      ],
-      "sun": [
-        "lemon_garlic_chicken",
-        "meat_potato_tajin"
-      ],
-      "thu": [
-        "chicken_mushroom_sauce",
-        "armenian_kofta"
-      ],
-      "tue": [
-        "spaghetti_marinara",
-        "spaghetti_bolognese"
-      ],
-      "wed": [
-        "chicken_stroganoff",
-        "meatball_stroganoff"
-      ]
-    },
-    "week4": {
-      "mon": [
-        "sweet_sour_chicken",
-        "kofta_tahini"
-      ],
-      "sat": [
-        "uzbekian_chicken",
-        "uzbekian_meat"
-      ],
-      "sun": [
-        "mexican_chicken",
-        "mexican_meat"
-      ],
-      "thu": [
-        "chicken_fillet_with_lemon_and_coriander",
-        "sayadieh_fish"
-      ],
-      "tue": [
-        "shell_pasta_tomato_cream",
-        "indian_kebab"
-      ],
-      "wed": [
-        "madghoot_chicken",
-        "stuffed_zucchini"
-      ]
-    }
+  "deliveryRadiusKm": 10,
+  "deliveryAreasEn": [
+   "Marj Al-Hamam",
+   "Seventh Circle",
+   "Al Bunayyat",
+   "Sweifieh",
+   "Deir Ghbar",
+   "Abdoun"
+  ],
+  "deliveryAreasAr": [
+   "مرج الحمام",
+   "السابع",
+   "البنيات",
+   "الصويفية",
+   "دير غبار",
+   "عبدون"
+  ],
+  "celiacDiscount": {
+   "en": "10% permanent discount for members of the Celiac Care Providers Society - Jordan.",
+   "ar": "خصم دائم ١٠٪ لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية."
   },
-  "mealLibrary": {
-    "kabsa_chicken": {
-      "id": "kabsa_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Khaleeji Chicken Kabsa",
-        "ar": "كبسة خليجية بالدجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, grilled chicken, onion, tomato, tomato paste, black lime (loomi), gluten-free kabsa spices.",
-        "ar": "أرز بسمتي، دجاج مشوي، بصل، طماطم، معجون طماطم، لومي، بهارات كبسة خالية من الجلوتين."
-      },
-      "basePrice": 5
-    },
-    "kabsa_meat": {
-      "id": "kabsa_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Khaleeji Meat Kabsa",
-        "ar": "كبسة خليجية باللحم"
-      },
-      "desc": {
-        "en": "Basmati rice, kabab 150 grams (3 pieces), onion, tomato, tomato paste, black lime (loomi), gluten-free kabsa spices.",
-        "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، طماطم، معجون طماطم، لومي، بهارات كبسة خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "creamy_mushroom_chicken": {
-      "id": "creamy_mushroom_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Creamy Mushroom Chicken",
-        "ar": "دجاج بالكريمة والفطر"
-      },
-      "desc": {
-        "en": "Basmati rice, grilled chicken, fresh mushrooms, cooking cream, garlic, black pepper, parmesan cheese.",
-        "ar": "أرز بسمتي، دجاج مشوي، فطر، كريمة طبخ، ثوم، فلفل أسود، جبنة بارميزان."
-      },
-      "basePrice": 5
-    },
-    "meatballs_creamy_mushroom": {
-      "id": "meatballs_creamy_mushroom",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Creamy Mushroom Meatballs",
-        "ar": "كرات اللحم بالكريمة والفطر"
-      },
-      "desc": {
-        "en": "Meatballs, mushrooms, cooking cream, garlic, black pepper, parmesan cheese, served with rice or mashed potatoes.",
-        "ar": "كرات اللحم، فطر، كريمة طبخ، ثوم، فلفل أسود، جبنة بارميزان، يقدم مع الرز أو البطاطا المهروسة."
-      },
-      "basePrice": 6.25
-    },
-    "biryani_chicken": {
-      "id": "biryani_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Indian Chicken Biryani",
-        "ar": "برياني هندي بالدجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, chicken cuts, onion, tomato, ginger, garlic, gluten-free biryani spices.",
-        "ar": "أرز بسمتي، قطع الدجاج، بصل، طماطم، زنجبيل، ثوم، بهارات برياني خالية من الجلوتين."
-      },
-      "basePrice": 5
-    },
-    "biryani_meat": {
-      "id": "biryani_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Indian Meat Biryani",
-        "ar": "برياني هندي باللحم"
-      },
-      "desc": {
-        "en": "Basmati rice, 150 grams of meat balls (6 pieces), onion, tomato, ginger, garlic, gluten-free biryani spices.",
-        "ar": "أرز بسمتي، كرات لحم 150 غرام (6 قطع)، بصل، طماطم، زنجبيل، ثوم، بهارات برياني خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "penne_pesto": {
-      "id": "penne_pesto",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "Chicken Penne Pesto",
-        "ar": "بيني بيستو بالدجاج"
-      },
-      "desc": {
-        "en": "Gluten-free penne pasta, chicken, basil, olive oil, garlic, parmesan cheese, gluten-free pesto sauce.",
-        "ar": "مكرونة بيني، دجاج، ريحان، زيت زيتون، ثوم، جبنة بارميزان، صوص بيستو خالي من الجلوتين."
-      },
-      "basePrice": 4.5
-    },
-    "fusilli_meat": {
-      "id": "fusilli_meat",
-      "type": "meat",
-      "price": 5.75,
-      "name": {
-        "en": "Meat Fusilli",
-        "ar": "فوسيلي باللحم"
-      },
-      "desc": {
-        "en": "Gluten-free fusilli pasta, 125 grams of meat balls (5 pieces), basil, olive oil, parmesan cheese, tomato sauce, Italian herbs and spices.",
-        "ar": "مكرونة فوسيلي، كرات لحم 125 غرام (5قطع)، ريحان، زيت زيتون، جبنة بارميزان، صوص الطماطم، أعشاب وبهارات إيطالية خالية من الجلوتين."
-      },
-      "basePrice": 5.75
-    },
-    "zarb_chicken": {
-      "id": "zarb_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Chicken Zarb",
-        "ar": "زرب الدجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, chicken cuts, onion, gluten-free spices, served with grilled vegetables.",
-        "ar": "أرز بسمتي، قطع الدجاج، بصل، بهارات خالية من الجلوتين، خضار مشوية."
-      },
-      "basePrice": 5
-    },
-    "zarb_meat": {
-      "id": "zarb_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Meat Zarb",
-        "ar": "زرب اللحم"
-      },
-      "desc": {
-        "en": "Basmati rice, kabab 150 grams (3 pieces) , onion, gluten-free spices, served with grilled vegetables.",
-        "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، بهارات خالية من الجلوتين، خضار مشوية."
-      },
-      "basePrice": 6.25
-    },
-    "bbq_chicken": {
-      "id": "bbq_chicken",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "BBQ Chicken Breast",
-        "ar": "صدر دجاج باربيكيو"
-      },
-      "desc": {
-        "en": "Grilled chicken breast, gluten-free BBQ sauce, spices, served with mashed potatoes.",
-        "ar": "صدر دجاج مشوي، صوص الباربيكيو، بهارات خالية من الجلوتين، بطاطا مهروسة."
-      },
-      "basePrice": 4.5
-    },
-    "fish_cream_lemon": {
-      "id": "fish_cream_lemon",
-      "type": "fish",
-      "price": 6.5,
-      "name": {
-        "en": "Fish with Cream & Lemon",
-        "ar": "سمك بالكريمة والليمون"
-      },
-      "desc": {
-        "en": "Grilled fish fillet, lemon cooking cream, gluten-free seasonings, served with mashed potatoes or rice.",
-        "ar": "فيليه سمك مشوي، كريمة الطبخ بالليمون، بهارات خالية من الجلوتين، يقدم مع بطاطا مهروسة أو الرز."
-      },
-      "basePrice": 6.5
-    },
-    "mandi_chicken": {
-      "id": "mandi_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Chicken Mandi",
-        "ar": "مندي بالدجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, grilled chicken, onion, black lime (loomi), gluten-free mandi spices.",
-        "ar": "أرز بسمتي، دجاج مشوي، بصل، لومي، بهارات مندي خالية من الجلوتين."
-      },
-      "basePrice": 5
-    },
-    "mandi_meat": {
-      "id": "mandi_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Meat Mandi",
-        "ar": "مندي باللحم"
-      },
-      "desc": {
-        "en": "Basmati rice, kabab 150 grams (3 pieces), onion, black lime (loomi), gluten-free mandi spices.",
-        "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، لومي، بهارات مندي خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "fajita_chicken": {
-      "id": "fajita_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Chicken Fajita",
-        "ar": "فاهيتا الدجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, grilled chicken, sweet bell peppers, onion, special house sauces, gluten-free seasonings.",
-        "ar": "أرز بسمتي، دجاج مشوي، فلفل حلو، بصل، صوصات خاصة، بهارات خالية من الجلوتين."
-      },
-      "basePrice": 5
-    },
-    "fajita_meat": {
-      "id": "fajita_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Meat Fajita",
-        "ar": "فاهيتا اللحم"
-      },
-      "desc": {
-        "en": "Basmati rice, beef steak strips, sweet bell peppers, onion, special house sauces, gluten-free spices.",
-        "ar": "أرز بسمتي، شرائح لحم عجل، فلفل حلو، بصل، صوصات خاصة، بهارات خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "chinese_style_chicken_and_vegetables": {
-      "id": "chinese_style_chicken_and_vegetables",
-      "type": "chicken",
-      "price": 5.25,
-      "name": {
-        "en": "Chinese Style Chicken and Vegetables",
-        "ar": "صيني دجاج وخضار"
-      },
-      "desc": {
-        "en": "Basmati rice, chicken pieces in gluten-free teriyaki sauce, garlic, ginger and bell peppers.",
-        "ar": "أرز بسمتي، قطع الدجاج بصوص الترياكي (خالي من الجلوتين)، ثوم، زنجبيل، فلفل حلو."
-      },
-      "basePrice": 5.25
-    },
-    "chinese_style_meat_and_vegetables": {
-      "id": "chinese_style_meat_and_vegetables",
-      "type": "meat",
-      "price": 6.5,
-      "name": {
-        "en": "Chinese Style Meat and Vegetables",
-        "ar": "صيني باللحم والخضار"
-      },
-      "desc": {
-        "en": "Basmati rice, sliced beef meat in gluten-free soy and oyster sauce, garlic, ginger and bell peppers.",
-        "ar": "أرز بسمتي، شرائح لحم عجل بصوص الصويا والمحار (خالي من الجلوتين)، ثوم، زنجبيل، فلفل حلو، يقدم مع الارز."
-      },
-      "basePrice": 6.5
-    },
-    "fettuccine_chicken": {
-      "id": "fettuccine_chicken",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "Chicken Fettuccine",
-        "ar": "فيتوتشيني بالدجاج"
-      },
-      "desc": {
-        "en": "Gluten-free fettuccine pasta, grilled chicken, basil, olive oil, garlic, cooking cream, parmesan cheese.",
-        "ar": "مكرونة فيتوتشيني، دجاج مشوي، ريحان، زيت زيتون، ثوم، كريمة الطبخ، جبنة بارميزان."
-      },
-      "basePrice": 4.5
-    },
-    "dawood_basha": {
-      "id": "dawood_basha",
-      "type": "meat",
-      "price": 5.75,
-      "name": {
-        "en": "Dawood Basha (Meat)",
-        "ar": "داوود باشا - لحم"
-      },
-      "desc": {
-        "en": "150 grams (6 pieces) of seasoned meatballs, aromatic herbs, olive oil, special black pepper tomato sauce.",
-        "ar": "كرات لحم 150 جرام (6 قطع) بالتتبيلة الخاصة، أعشاب عطرية، زيت زيتون، صلصة الطماطم الخاصة بالفلفل الأسود."
-      },
-      "basePrice": 5.75
-    },
-    "ouzi_chicken": {
-      "id": "ouzi_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Chicken Ouzi",
-        "ar": "أوزي الدجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, chicken cuts, onion, green peas, carrots, mixed gluten-free spices.",
-        "ar": "أرز بسمتي، قطع الدجاج، بصل، بازيلا وجزر، بهارات مشكلة خالية من الجلوتين."
-      },
-      "basePrice": 5
-    },
-    "ouzi_meat": {
-      "id": "ouzi_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Meat Ouzi",
-        "ar": "أوزي اللحم"
-      },
-      "desc": {
-        "en": "Basmati rice, kabab 150 grams (3 pieces), onion, green peas, carrots, mixed gluten-free spices.",
-        "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، بازيلا وجزر، بهارات مشكلة خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "strips_chicken": {
-      "id": "strips_chicken",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "Chicken Strips",
-        "ar": "ستريبس الدجاج"
-      },
-      "desc": {
-        "en": "Crispy fried chicken breast in gluten-free flour coating, served with mashed potatoes or rice.",
-        "ar": "صدر دجاج كرسبي مقلي مغلف بطبقة طحين خالي من الجلوتين، بطاطا مهروسة أو رز."
-      },
-      "basePrice": 4.5
-    },
-    "fish_lemon_herbs": {
-      "id": "fish_lemon_herbs",
-      "type": "fish",
-      "price": 6.5,
-      "name": {
-        "en": "Fish with Lemon & Herbs",
-        "ar": "سمك بالليمون والأعشاب"
-      },
-      "desc": {
-        "en": "Grilled fish fillet, lemon and herb sauce, gluten-free spices, served with mashed potatoes or rice.",
-        "ar": "فيليه سمك مشوي، صوص الليمون والأعشاب، بهارات خالية من الجلوتين، يقدم مع بطاطا مهروسة أو رز."
-      },
-      "basePrice": 6.5
-    },
-    "zurbian_chicken": {
-      "id": "zurbian_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Chicken Zurbian",
-        "ar": "زربيان دجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, grilled chicken, onion, tomato, potatoes, black lime (loomi), special gluten-free spices.",
-        "ar": "أرز بسمتي، دجاج مشوي، بصل، طماطم، بطاطا، لومي، بهارات مميزة خالية من الجلوتين."
-      },
-      "basePrice": 5
-    },
-    "zurbian_meat": {
-      "id": "zurbian_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Meat Zurbian",
-        "ar": "زربيان لحم"
-      },
-      "desc": {
-        "en": "Basmati rice, kabab 150 grams (3 pieces), onion, tomato, potatoes, black lime (loomi), special gluten-free spices.",
-        "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، طماطم، بطاطا، لومي، بهارات مميزة خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "lemon_garlic_chicken": {
-      "id": "lemon_garlic_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Lemon Garlic Chicken",
-        "ar": "دجاج بالليمون والثوم"
-      },
-      "desc": {
-        "en": "Grilled chicken breast with lemon and herbs, garlic and mushroom slices, parmesan, basmati rice.",
-        "ar": "صدر دجاج مشوي بالليمون والأعشاب العطرية، شرحات ثوم وفطر، جبنة البارميزان، رز بسمتي."
-      },
-      "basePrice": 5
-    },
-    "meat_potato_tajin": {
-      "id": "meat_potato_tajin",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Meat & Potato Tajin",
-        "ar": "طاجن بطاطا باللحم"
-      },
-      "desc": {
-        "en": "150 grams of meat balls (3 pieces) with seasoned spiced potatoes, onion, herbs, black pepper, served with basmati rice.",
-        "ar": "كرات لحم 150 غرام (3 قطع) مع قطع بطاطا متبلة ومبهرة، بصل، أعشاب عطرية، فلفل أسود، يقدم مع رز بسمتي."
-      },
-      "basePrice": 6.25
-    },
-    "curry_chicken": {
-      "id": "curry_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Indian Chicken Curry",
-        "ar": "كاري دجاج هندي"
-      },
-      "desc": {
-        "en": "Basmati rice, yogurt-marinated chicken cuts, onion, tomato, ginger, garlic, gluten-free curry spices.",
-        "ar": "أرز بسمتي، قطع الدجاج متبلة باللبن، بصل، طماطم، زنجبيل، ثوم، بهارات كاري خالية من الجلوتين."
-      },
-      "basePrice": 5
-    },
-    "curry_fish": {
-      "id": "curry_fish",
-      "type": "fish",
-      "price": 6.25,
-      "name": {
-        "en": "Indian Fish Curry",
-        "ar": "كاري السمك الهندي"
-      },
-      "desc": {
-        "en": "Basmati rice, fish pieces cooked in curry sauce, onion, tomato, ginger, garlic, gluten-free curry spices.",
-        "ar": "أرز بسمتي، قطع السمك مطبوخة بصوص الكاري، بصل، طماطم، زنجبيل، ثوم، بهارات كاري خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "spaghetti_marinara": {
-      "id": "spaghetti_marinara",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "Chicken Spaghetti Marinara",
-        "ar": "سباغيتي مارينارا بالدجاج"
-      },
-      "desc": {
-        "en": "Gluten-free spaghetti, chicken pieces, oregano, olive oil, garlic, parmesan cheese, tomato sauce.",
-        "ar": "مكرونة سباغيتي، قطع الدجاج، أوريغانو، زيت زيتون، ثوم، جبنة بارميزان، صوص الطماطم."
-      },
-      "basePrice": 4.5
-    },
-    "spaghetti_bolognese": {
-      "id": "spaghetti_bolognese",
-      "type": "meat",
-      "price": 5.75,
-      "name": {
-        "en": "Meat Spaghetti Bolognese",
-        "ar": "سباغيتي بولونيز باللحم"
-      },
-      "desc": {
-        "en": "Gluten-free spaghetti, minced meat, oregano, olive oil, garlic, parmesan cheese, tomato sauce.",
-        "ar": "مكرونة سباغيتي، لحم مفروم، أوريغانو، زيت زيتون، ثوم، جبنة بارميزان، صوص الطماطم."
-      },
-      "basePrice": 5.75
-    },
-    "chicken_stroganoff": {
-      "id": "chicken_stroganoff",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Chicken Stroganoff",
-        "ar": "دجاج ستراجانوف"
-      },
-      "desc": {
-        "en": "Tender strips of chicken and mushrooms in a rich, creamy sauce on basmati rice.",
-        "ar": "شرائح دجاج طرية مع الفطر بصلصة غنية وكريمية تقدم مع ارز بسمتي."
-      },
-      "basePrice": 5
-    },
-    "meatball_stroganoff": {
-      "id": "meatball_stroganoff",
-      "type": "chicken",
-      "price": 6.25,
-      "name": {
-        "en": "Meatball Stroganoff",
-        "ar": "كرات لحم ستراجانوف"
-      },
-      "desc": {
-        "en": "125 grams (5 pieces) of meatballs and mushrooms in a rich, creamy sauce on basmati rice.",
-        "ar": "كرات لحم 125 جرام (5 قطع) مع الفطر بصلصة غنية وكريمية تقدم مع ارز بسمتي."
-      },
-      "basePrice": 6.25
-    },
-    "chicken_mushroom_sauce": {
-      "id": "chicken_mushroom_sauce",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "Chicken in Mushroom Sauce",
-        "ar": "صدر دجاج بصوص الفطر"
-      },
-      "desc": {
-        "en": "Grilled chicken breast, fresh sliced mushrooms, cooked mushroom cream and gluten-free spices. Served with rice or mashed potatoes.",
-        "ar": "صدر دجاج مشوي، شرحات الفطر الطازجة، كريمة الفطر المطبوخ، بهارات (خالية من الجلوتين)، رز أو بطاطا مهروسة."
-      },
-      "basePrice": 4.5
-    },
-    "armenian_kofta": {
-      "id": "armenian_kofta",
-      "type": "meat",
-      "price": 6.5,
-      "name": {
-        "en": "Armenian Kofta with Potatoes (Meat)",
-        "ar": "كفتة أرمنية بالبطاطا - لحم"
-      },
-      "desc": {
-        "en": "Grilled kofta patties, tomato slices, gluten-free seasonings, served with rice or mashed potatoes.",
-        "ar": "كفتة مشوية، شرحات الطماطم، بهارات خالية من الجلوتين، تقدم مع الرز أو البطاطا المهروسة."
-      },
-      "basePrice": 6.5
-    },
-    "uzbekian_chicken": {
-      "id": "uzbekian_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Uzbekian Chicken",
-        "ar": "أوزباكيان الدجاج"
-      },
-      "desc": {
-        "en": "Premium Uzbek basmati rice, chicken pieces, onion slices, carrot julienne, raisins, special Uzbek spices.",
-        "ar": "طبق أوزبكي فاخر برز البسمتي، قطع الدجاج، شرحات بصل، شرحات الجزر، زبيب، بهارات أوزبكية خاصة."
-      },
-      "basePrice": 5
-    },
-    "uzbekian_meat": {
-      "id": "uzbekian_meat",
-      "type": "meat",
-      "price": 5.75,
-      "name": {
-        "en": "Uzbekian Meat",
-        "ar": "أوزباكيان اللحم"
-      },
-      "desc": {
-        "en": "Premium Uzbek basmati rice, kabab 150 grams (3 pieces), onion slices, carrot julienne, raisins, special Uzbek spices.",
-        "ar": "طبق أوزبكي فاخر برز البسمتي، كباب 150 جرام (3 قطع)، شرحات بصل، شرحات الجزر، زبيب، بهارات أوزبكية خاصة خالية من الجلوتين."
-      },
-      "basePrice": 5.75
-    },
-    "mexican_chicken": {
-      "id": "mexican_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Mexican Chicken",
-        "ar": "دجاج مكسيكي"
-      },
-      "desc": {
-        "en": "Basmati rice with Mexican vegetables, grilled chicken, sweet peppers, onion, red beans, corn, Mexican spices.",
-        "ar": "أرز بسمتي بالخضار المكسيكية، دجاج مشوي، فلفل حلو، بصل، فاصوليا حمراء، ذرة، بهارات مكسيكية."
-      },
-      "basePrice": 5
-    },
-    "mexican_meat": {
-      "id": "mexican_meat",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Mexican Meat",
-        "ar": "لحم مكسيكي"
-      },
-      "desc": {
-        "en": "Basmati rice with Mexican vegetables,150 grams (6 pieces) of meatballs, sweet peppers, onion, red beans, corn, Mexican spices.",
-        "ar": "أرز بسمتي بالخضار المكسيكية، كرات لحم 150 غرام (6 قطع)، فلفل حلو، بصل، فاصوليا حمراء، ذرة، بهارات مكسيكية خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "sweet_sour_chicken": {
-      "id": "sweet_sour_chicken",
-      "type": "chicken",
-      "price": 5.25,
-      "name": {
-        "en": "Sweet & Sour Chicken",
-        "ar": "سويت ساور دجاج"
-      },
-      "desc": {
-        "en": "Basmati rice, chicken cuts in gluten-free sweet sauce, garlic, ginger, sweet bell peppers.",
-        "ar": "أرز بسمتي، قطع الدجاج بالصوص الحلو خالي من الجلوتين، ثوم، زنجبيل، فلفل حلو."
-      },
-      "basePrice": 5.25
-    },
-    "kofta_tahini": {
-      "id": "kofta_tahini",
-      "type": "meat",
-      "price": 6.5,
-      "name": {
-        "en": "Kofta with Tahini (Meat)",
-        "ar": "كفتة بالطحينية - لحم"
-      },
-      "desc": {
-        "en": "150 grams (3 pieces) of oven-baked kofta fingers with potato and onion slices in tahini and lemon sauce, garlic, pepper, served with basmati rice.",
-        "ar": "150 جرام (3 قطع) من أصابع الكفتة المشوية بالفرن مع شرحات البطاطا والبصل بصوص الطحينية والليمون والثوم و الفلفل، يقدم مع أرز بسمتي."
-      },
-      "basePrice": 6.5
-    },
-    "shell_pasta_tomato_cream": {
-      "id": "shell_pasta_tomato_cream",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "Shell Pasta with Tomato Cream (Chicken)",
-        "ar": "شيل باستا بكريمة الطماطم (دجاج)"
-      },
-      "desc": {
-        "en": "Gluten-free shell pasta, grilled chicken cuts, olive oil, garlic, cooking cream, tomato sauce, parmesan cheese.",
-        "ar": "مكرونة شيل (صدف) خالية من الجلوتين، دجاج قطع مشوية، زيت زيتون، ثوم، كريمة الطبخ، صوص الطماطم، بارميزان."
-      },
-      "basePrice": 4.5
-    },
-    "indian_kebab": {
-      "id": "indian_kebab",
-      "type": "meat",
-      "price": 5.75,
-      "name": {
-        "en": "Indian Kebab (Meat)",
-        "ar": "كباب هندي - لحم"
-      },
-      "desc": {
-        "en": "150 grams (3 pieces) oven-grilled kebab, olive oil, served over roasted tomato sauce with nuts, accompanied by basmati rice.",
-        "ar": "150 جرام (3 قطع) كباب مشوي بالفرن، زيت زيتون، يقدم على أرضية من صوص الطماطم المشوية، مكسرات، يقدم مع الرز البسمتي."
-      },
-      "basePrice": 5.75
-    },
-    "madghoot_chicken": {
-      "id": "madghoot_chicken",
-      "type": "chicken",
-      "price": 5,
-      "name": {
-        "en": "Madghoot Chicken",
-        "ar": "دجاج مضغوط"
-      },
-      "desc": {
-        "en": "Chicken cuts and basmati rice pressure-cooked together for concentrated flavor, onion, loomi, house spices.",
-        "ar": "قطع الدجاج والأرز البسمتي مطبوخة في قدر الضغط معاً لنكهة مركزة، بصل، لومي، بهارات خاصة."
-      },
-      "basePrice": 5
-    },
-    "stuffed_zucchini": {
-      "id": "stuffed_zucchini",
-      "type": "meat",
-      "price": 6.25,
-      "name": {
-        "en": "Minced Zucchini with Meat",
-        "ar": "كوسا مخشي باللحم (قطع كوسا)"
-      },
-      "desc": {
-        "en": "Zucchini cuts with minced beef meat cooked in yogurt sauce, dried mint, special gluten-free spices.",
-        "ar": "قطع الكوسا مع لحم عجل المفروم مطبوخ باللبن، نعنع مجفف، بهارات خاصة خالية من الجلوتين."
-      },
-      "basePrice": 6.25
-    },
-    "chicken_fillet_with_lemon_and_coriander": {
-      "id": "chicken_fillet_with_lemon_and_coriander",
-      "type": "chicken",
-      "price": 4.5,
-      "name": {
-        "en": "Chicken Fillet with Lemon and Coriander",
-        "ar": "فيليه دجاج بالليمون والكزبرة"
-      },
-      "desc": {
-        "en": "Grilled chicken breast slices with our special gluten-free spices, finished with lemon juice and coriander. Served with mashed potatoes.",
-        "ar": "شرحات من صدر الدجاج المشوية ببهاراتنا الخاصة الخالية من الجلوتين، مطفية بعصير الليمون والكزبرة، تقدم مع البطاطا المهروسة."
-      },
-      "basePrice": 4.5
-    },
-    "sayadieh_fish": {
-      "id": "sayadieh_fish",
-      "type": "fish",
-      "price": 6.5,
-      "name": {
-        "en": "Fish Sayadieh",
-        "ar": "صيادية سمك"
-      },
-      "desc": {
-        "en": "Fried fish fillet, caramelized onion, tomato, black lime (loomi), cooked with rice in gluten-free seafood spices.",
-        "ar": "فيليه سمك مقلي، بصل مكرمل، طماطم، لومي، مطبوخ مع الرز بالبهارات البحرية الغنية والخالية من الجلوتين."
-      },
-      "basePrice": 6.5
-    },
-    "mongolian_beef": {
-      "id": "mongolian_beef",
-      "desc": {
-        "ar": "أرز بسمتي، شرائح لحم عجل بصوص الصويا والمحار خالي من الجلوتين، ثوم، زنجبيل، فلفل حلو، يقدم مع الرز.",
-        "en": "Basmati rice, beef strips in gluten-free soy and oyster sauce, garlic, ginger, bell peppers, served with rice."
-      },
-      "name": {
-        "ar": "بيف مانغوليان",
-        "en": "Mongolian Beef"
-      },
-      "type": "meat",
-      "price": 6.5,
-      "basePrice": 6.5
-    },
-    "teriyaki_chicken": {
-      "id": "teriyaki_chicken",
-      "name": {
-        "ar": "دجاج ترياكي",
-        "en": "Teriyaki Chicken"
-      },
-      "type": "chicken",
-      "price": 5.5,
-      "basePrice": 5.5,
-      "desc": {}
-    },
-    "shawarma_chicken_cuts": {
-      "id": "shawarma_chicken_cuts",
-      "name": {
-        "ar": "شرحات شاورما الدجاج",
-        "en": "Chicken Shawarma Cuts"
-      },
-      "type": "chicken",
-      "price": 5.5,
-      "basePrice": 5.5,
-      "desc": {}
-    }
+  "certification": {
+   "en": "Permit from the Jordan Food and Drug Administration (JFDA) to prepare and sell gluten-free food.",
+   "ar": "تصريح من المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين."
+  },
+  "restaurantName": "Moe's PureBite",
+  "workingHours": {
+   "enabled": true,
+   "openTime": "12:00",
+   "closeTime": "21:00",
+   "fridayMode": "tawasi_only",
+   "messageAr": "أهلاً وسهلاً بكم في مطبخ Moe’s PureBite الخالي من الجلوتين .\n\nنحن خارج اوقات العمل، سيتم الرد على طلباتكم واستفساراتكم في اوقات العمل. أوقات عملنا الحاليه من السبت إلى الخميس من الساعه ١٢ ظهرا ولغاية 9 مساء .. ويوم الجمعة للتواصي فقط قبل بيوم.\n\nللطلبات والاستفسارات، يرجى الاتصال أو التواصل عبر واتساب على الرقم: ٠٧٩٢٥١٢٢٢١",
+   "messageEn": "Welcome to Moe's PureBite 100% Gluten-Free Kitchen.\n\nOur current operating hours are Saturday to Thursday, 12:00 PM to 9:00 PM. Fridays are dedicated to advance pre-orders only (1 day prior).\n\nFor inquiries and orders, please call or WhatsApp us at: 079-251-2221"
+  },
+  "instagramUrl": "https://www.instagram.com/moespurebite/",
+  "facebookUrl": "https://www.facebook.com/profile.php?id=61593905459420"
+ },
+ "pricing": {
+  "14_days": {
+   "5_meals": "50",
+   "6_meals": "60"
+  },
+  "monthly": {
+   "5_meals": "95",
+   "6_meals": "110"
   }
+ },
+ "dailySchedule": {
+  "week1": {
+   "mon": [
+    "biryani_chicken",
+    "biryani_meat"
+   ],
+   "sat": [
+    "kabsa_chicken",
+    "kabsa_meat"
+   ],
+   "sun": [
+    "creamy_mushroom_chicken",
+    "meatballs_creamy_mushroom"
+   ],
+   "thu": [
+    "bbq_chicken",
+    "fish_cream_lemon"
+   ],
+   "tue": [
+    "penne_pesto",
+    "fusilli_meat"
+   ],
+   "wed": [
+    "zarb_chicken",
+    "zarb_meat"
+   ]
+  },
+  "week2": {
+   "mon": [
+    "chinese_style_chicken_and_vegetables",
+    "chinese_style_meat_and_vegetables"
+   ],
+   "sat": [
+    "mandi_chicken",
+    "mandi_meat"
+   ],
+   "sun": [
+    "fajita_chicken",
+    "fajita_meat"
+   ],
+   "thu": [
+    "strips_chicken",
+    "fish_lemon_herbs"
+   ],
+   "tue": [
+    "fettuccine_chicken",
+    "dawood_basha"
+   ],
+   "wed": [
+    "ouzi_chicken",
+    "ouzi_meat"
+   ]
+  },
+  "week3": {
+   "mon": [
+    "curry_chicken",
+    "curry_fish"
+   ],
+   "sat": [
+    "zurbian_chicken",
+    "zurbian_meat"
+   ],
+   "sun": [
+    "lemon_garlic_chicken",
+    "meat_potato_tajin"
+   ],
+   "thu": [
+    "chicken_mushroom_sauce",
+    "armenian_kofta"
+   ],
+   "tue": [
+    "spaghetti_marinara",
+    "spaghetti_bolognese"
+   ],
+   "wed": [
+    "chicken_stroganoff",
+    "meatball_stroganoff"
+   ]
+  },
+  "week4": {
+   "mon": [
+    "sweet_sour_chicken",
+    "kofta_tahini"
+   ],
+   "sat": [
+    "uzbekian_chicken",
+    "uzbekian_meat"
+   ],
+   "sun": [
+    "mexican_chicken",
+    "mexican_meat"
+   ],
+   "thu": [
+    "chicken_fillet_with_lemon_and_coriander",
+    "sayadieh_fish"
+   ],
+   "tue": [
+    "shell_pasta_tomato_cream",
+    "indian_kebab"
+   ],
+   "wed": [
+    "madghoot_chicken",
+    "stuffed_zucchini"
+   ]
+  }
+ },
+ "mealLibrary": {
+  "kabsa_chicken": {
+   "id": "kabsa_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Khaleeji Chicken Kabsa",
+    "ar": "كبسة خليجية بالدجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, grilled chicken, onion, tomato, tomato paste, black lime (loomi), gluten-free kabsa spices.",
+    "ar": "أرز بسمتي، دجاج مشوي، بصل، طماطم، معجون طماطم، لومي، بهارات كبسة خالية من الجلوتين."
+   },
+   "basePrice": 5
+  },
+  "kabsa_meat": {
+   "id": "kabsa_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Khaleeji Meat Kabsa",
+    "ar": "كبسة خليجية باللحم"
+   },
+   "desc": {
+    "en": "Basmati rice, kabab 150 grams (3 pieces), onion, tomato, tomato paste, black lime (loomi), gluten-free kabsa spices.",
+    "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، طماطم، معجون طماطم، لومي، بهارات كبسة خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "creamy_mushroom_chicken": {
+   "id": "creamy_mushroom_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Creamy Mushroom Chicken",
+    "ar": "دجاج بالكريمة والفطر"
+   },
+   "desc": {
+    "en": "Basmati rice, grilled chicken, fresh mushrooms, cooking cream, garlic, black pepper, parmesan cheese.",
+    "ar": "أرز بسمتي، دجاج مشوي، فطر، كريمة طبخ، ثوم، فلفل أسود، جبنة بارميزان."
+   },
+   "basePrice": 5
+  },
+  "meatballs_creamy_mushroom": {
+   "id": "meatballs_creamy_mushroom",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Creamy Mushroom Meatballs",
+    "ar": "كرات اللحم بالكريمة والفطر"
+   },
+   "desc": {
+    "en": "Meatballs, mushrooms, cooking cream, garlic, black pepper, parmesan cheese, served with rice or mashed potatoes.",
+    "ar": "كرات اللحم، فطر، كريمة طبخ، ثوم، فلفل أسود، جبنة بارميزان، يقدم مع الرز أو البطاطا المهروسة."
+   },
+   "basePrice": 6.25
+  },
+  "biryani_chicken": {
+   "id": "biryani_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Indian Chicken Biryani",
+    "ar": "برياني هندي بالدجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, chicken cuts, onion, tomato, ginger, garlic, gluten-free biryani spices.",
+    "ar": "أرز بسمتي، قطع الدجاج، بصل، طماطم، زنجبيل، ثوم، بهارات برياني خالية من الجلوتين."
+   },
+   "basePrice": 5
+  },
+  "biryani_meat": {
+   "id": "biryani_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Indian Meat Biryani",
+    "ar": "برياني هندي باللحم"
+   },
+   "desc": {
+    "en": "Basmati rice, 150 grams of meat balls (6 pieces), onion, tomato, ginger, garlic, gluten-free biryani spices.",
+    "ar": "أرز بسمتي، كرات لحم 150 غرام (6 قطع)، بصل، طماطم، زنجبيل، ثوم، بهارات برياني خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "penne_pesto": {
+   "id": "penne_pesto",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "Chicken Penne Pesto",
+    "ar": "بيني بيستو بالدجاج"
+   },
+   "desc": {
+    "en": "Gluten-free penne pasta, chicken, basil, olive oil, garlic, parmesan cheese, gluten-free pesto sauce.",
+    "ar": "مكرونة بيني، دجاج، ريحان، زيت زيتون، ثوم، جبنة بارميزان، صوص بيستو خالي من الجلوتين."
+   },
+   "basePrice": 4.5
+  },
+  "fusilli_meat": {
+   "id": "fusilli_meat",
+   "type": "meat",
+   "price": 5.75,
+   "name": {
+    "en": "Meat Fusilli",
+    "ar": "فوسيلي باللحم"
+   },
+   "desc": {
+    "en": "Gluten-free fusilli pasta, 125 grams of meat balls (5 pieces), basil, olive oil, parmesan cheese, tomato sauce, Italian herbs and spices.",
+    "ar": "مكرونة فوسيلي، كرات لحم 125 غرام (5قطع)، ريحان، زيت زيتون، جبنة بارميزان، صوص الطماطم، أعشاب وبهارات إيطالية خالية من الجلوتين."
+   },
+   "basePrice": 5.75
+  },
+  "zarb_chicken": {
+   "id": "zarb_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Chicken Zarb",
+    "ar": "زرب الدجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, chicken cuts, onion, gluten-free spices, served with grilled vegetables.",
+    "ar": "أرز بسمتي، قطع الدجاج، بصل، بهارات خالية من الجلوتين، خضار مشوية."
+   },
+   "basePrice": 5
+  },
+  "zarb_meat": {
+   "id": "zarb_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Meat Zarb",
+    "ar": "زرب اللحم"
+   },
+   "desc": {
+    "en": "Basmati rice, kabab 150 grams (3 pieces) , onion, gluten-free spices, served with grilled vegetables.",
+    "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، بهارات خالية من الجلوتين، خضار مشوية."
+   },
+   "basePrice": 6.25
+  },
+  "bbq_chicken": {
+   "id": "bbq_chicken",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "BBQ Chicken Breast",
+    "ar": "صدر دجاج باربيكيو"
+   },
+   "desc": {
+    "en": "Grilled chicken breast, gluten-free BBQ sauce, spices, served with mashed potatoes.",
+    "ar": "صدر دجاج مشوي، صوص الباربيكيو، بهارات خالية من الجلوتين، بطاطا مهروسة."
+   },
+   "basePrice": 4.5
+  },
+  "fish_cream_lemon": {
+   "id": "fish_cream_lemon",
+   "type": "fish",
+   "price": 6.5,
+   "name": {
+    "en": "Fish with Cream & Lemon",
+    "ar": "سمك بالكريمة والليمون"
+   },
+   "desc": {
+    "en": "Grilled fish fillet, lemon cooking cream, gluten-free seasonings, served with mashed potatoes or rice.",
+    "ar": "فيليه سمك مشوي، كريمة الطبخ بالليمون، بهارات خالية من الجلوتين، يقدم مع بطاطا مهروسة أو الرز."
+   },
+   "basePrice": 6.5
+  },
+  "mandi_chicken": {
+   "id": "mandi_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Chicken Mandi",
+    "ar": "مندي بالدجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, grilled chicken, onion, black lime (loomi), gluten-free mandi spices.",
+    "ar": "أرز بسمتي، دجاج مشوي، بصل، لومي، بهارات مندي خالية من الجلوتين."
+   },
+   "basePrice": 5
+  },
+  "mandi_meat": {
+   "id": "mandi_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Meat Mandi",
+    "ar": "مندي باللحم"
+   },
+   "desc": {
+    "en": "Basmati rice, kabab 150 grams (3 pieces), onion, black lime (loomi), gluten-free mandi spices.",
+    "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، لومي، بهارات مندي خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "fajita_chicken": {
+   "id": "fajita_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Chicken Fajita",
+    "ar": "فاهيتا الدجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, grilled chicken, sweet bell peppers, onion, special house sauces, gluten-free seasonings.",
+    "ar": "أرز بسمتي، دجاج مشوي، فلفل حلو، بصل، صوصات خاصة، بهارات خالية من الجلوتين."
+   },
+   "basePrice": 5
+  },
+  "fajita_meat": {
+   "id": "fajita_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Meat Fajita",
+    "ar": "فاهيتا اللحم"
+   },
+   "desc": {
+    "en": "Basmati rice, beef steak strips, sweet bell peppers, onion, special house sauces, gluten-free spices.",
+    "ar": "أرز بسمتي، شرائح لحم عجل، فلفل حلو، بصل، صوصات خاصة، بهارات خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "chinese_style_chicken_and_vegetables": {
+   "id": "chinese_style_chicken_and_vegetables",
+   "type": "chicken",
+   "price": 5.25,
+   "name": {
+    "en": "Chinese Style Chicken and Vegetables",
+    "ar": "صيني دجاج وخضار"
+   },
+   "desc": {
+    "en": "Basmati rice, chicken pieces in gluten-free teriyaki sauce, garlic, ginger and bell peppers.",
+    "ar": "أرز بسمتي، قطع الدجاج بصوص الترياكي (خالي من الجلوتين)، ثوم، زنجبيل، فلفل حلو."
+   },
+   "basePrice": 5.25
+  },
+  "chinese_style_meat_and_vegetables": {
+   "id": "chinese_style_meat_and_vegetables",
+   "type": "meat",
+   "price": 6.5,
+   "name": {
+    "en": "Chinese Style Meat and Vegetables",
+    "ar": "صيني باللحم والخضار"
+   },
+   "desc": {
+    "en": "Basmati rice, sliced beef meat in gluten-free soy and oyster sauce, garlic, ginger and bell peppers.",
+    "ar": "أرز بسمتي، شرائح لحم عجل بصوص الصويا والمحار (خالي من الجلوتين)، ثوم، زنجبيل، فلفل حلو، يقدم مع الارز."
+   },
+   "basePrice": 6.5
+  },
+  "fettuccine_chicken": {
+   "id": "fettuccine_chicken",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "Chicken Fettuccine",
+    "ar": "فيتوتشيني بالدجاج"
+   },
+   "desc": {
+    "en": "Gluten-free fettuccine pasta, grilled chicken, basil, olive oil, garlic, cooking cream, parmesan cheese.",
+    "ar": "مكرونة فيتوتشيني، دجاج مشوي، ريحان، زيت زيتون، ثوم، كريمة الطبخ، جبنة بارميزان."
+   },
+   "basePrice": 4.5
+  },
+  "dawood_basha": {
+   "id": "dawood_basha",
+   "type": "meat",
+   "price": 5.75,
+   "name": {
+    "en": "Dawood Basha (Meat)",
+    "ar": "داوود باشا - لحم"
+   },
+   "desc": {
+    "en": "150 grams (6 pieces) of seasoned meatballs, aromatic herbs, olive oil, special black pepper tomato sauce.",
+    "ar": "كرات لحم 150 جرام (6 قطع) بالتتبيلة الخاصة، أعشاب عطرية، زيت زيتون، صلصة الطماطم الخاصة بالفلفل الأسود."
+   },
+   "basePrice": 5.75
+  },
+  "ouzi_chicken": {
+   "id": "ouzi_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Chicken Ouzi",
+    "ar": "أوزي الدجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, chicken cuts, onion, green peas, carrots, mixed gluten-free spices.",
+    "ar": "أرز بسمتي، قطع الدجاج، بصل، بازيلا وجزر، بهارات مشكلة خالية من الجلوتين."
+   },
+   "basePrice": 5
+  },
+  "ouzi_meat": {
+   "id": "ouzi_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Meat Ouzi",
+    "ar": "أوزي اللحم"
+   },
+   "desc": {
+    "en": "Basmati rice, kabab 150 grams (3 pieces), onion, green peas, carrots, mixed gluten-free spices.",
+    "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، بازيلا وجزر، بهارات مشكلة خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "strips_chicken": {
+   "id": "strips_chicken",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "Chicken Strips",
+    "ar": "ستريبس الدجاج"
+   },
+   "desc": {
+    "en": "Crispy fried chicken breast in gluten-free flour coating, served with mashed potatoes or rice.",
+    "ar": "صدر دجاج كرسبي مقلي مغلف بطبقة طحين خالي من الجلوتين، بطاطا مهروسة أو رز."
+   },
+   "basePrice": 4.5
+  },
+  "fish_lemon_herbs": {
+   "id": "fish_lemon_herbs",
+   "type": "fish",
+   "price": 6.5,
+   "name": {
+    "en": "Fish with Lemon & Herbs",
+    "ar": "سمك بالليمون والأعشاب"
+   },
+   "desc": {
+    "en": "Grilled fish fillet, lemon and herb sauce, gluten-free spices, served with mashed potatoes or rice.",
+    "ar": "فيليه سمك مشوي، صوص الليمون والأعشاب، بهارات خالية من الجلوتين، يقدم مع بطاطا مهروسة أو رز."
+   },
+   "basePrice": 6.5
+  },
+  "zurbian_chicken": {
+   "id": "zurbian_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Chicken Zurbian",
+    "ar": "زربيان دجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, grilled chicken, onion, tomato, potatoes, black lime (loomi), special gluten-free spices.",
+    "ar": "أرز بسمتي، دجاج مشوي، بصل، طماطم، بطاطا، لومي، بهارات مميزة خالية من الجلوتين."
+   },
+   "basePrice": 5
+  },
+  "zurbian_meat": {
+   "id": "zurbian_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Meat Zurbian",
+    "ar": "زربيان لحم"
+   },
+   "desc": {
+    "en": "Basmati rice, kabab 150 grams (3 pieces), onion, tomato, potatoes, black lime (loomi), special gluten-free spices.",
+    "ar": "أرز بسمتي، كباب 150 جرام (3 قطع)، بصل، طماطم، بطاطا، لومي، بهارات مميزة خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "lemon_garlic_chicken": {
+   "id": "lemon_garlic_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Lemon Garlic Chicken",
+    "ar": "دجاج بالليمون والثوم"
+   },
+   "desc": {
+    "en": "Grilled chicken breast with lemon and herbs, garlic and mushroom slices, parmesan, basmati rice.",
+    "ar": "صدر دجاج مشوي بالليمون والأعشاب العطرية، شرحات ثوم وفطر، جبنة البارميزان، رز بسمتي."
+   },
+   "basePrice": 5
+  },
+  "meat_potato_tajin": {
+   "id": "meat_potato_tajin",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Meat & Potato Tajin",
+    "ar": "طاجن بطاطا باللحم"
+   },
+   "desc": {
+    "en": "150 grams of meat balls (3 pieces) with seasoned spiced potatoes, onion, herbs, black pepper, served with basmati rice.",
+    "ar": "كرات لحم 150 غرام (3 قطع) مع قطع بطاطا متبلة ومبهرة، بصل، أعشاب عطرية، فلفل أسود، يقدم مع رز بسمتي."
+   },
+   "basePrice": 6.25
+  },
+  "curry_chicken": {
+   "id": "curry_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Indian Chicken Curry",
+    "ar": "كاري دجاج هندي"
+   },
+   "desc": {
+    "en": "Basmati rice, yogurt-marinated chicken cuts, onion, tomato, ginger, garlic, gluten-free curry spices.",
+    "ar": "أرز بسمتي، قطع الدجاج متبلة باللبن، بصل، طماطم، زنجبيل، ثوم، بهارات كاري خالية من الجلوتين."
+   },
+   "basePrice": 5
+  },
+  "curry_fish": {
+   "id": "curry_fish",
+   "type": "fish",
+   "price": 6.25,
+   "name": {
+    "en": "Indian Fish Curry",
+    "ar": "كاري السمك الهندي"
+   },
+   "desc": {
+    "en": "Basmati rice, fish pieces cooked in curry sauce, onion, tomato, ginger, garlic, gluten-free curry spices.",
+    "ar": "أرز بسمتي، قطع السمك مطبوخة بصوص الكاري، بصل، طماطم، زنجبيل، ثوم، بهارات كاري خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "spaghetti_marinara": {
+   "id": "spaghetti_marinara",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "Chicken Spaghetti Marinara",
+    "ar": "سباغيتي مارينارا بالدجاج"
+   },
+   "desc": {
+    "en": "Gluten-free spaghetti, chicken pieces, oregano, olive oil, garlic, parmesan cheese, tomato sauce.",
+    "ar": "مكرونة سباغيتي، قطع الدجاج، أوريغانو، زيت زيتون، ثوم، جبنة بارميزان، صوص الطماطم."
+   },
+   "basePrice": 4.5
+  },
+  "spaghetti_bolognese": {
+   "id": "spaghetti_bolognese",
+   "type": "meat",
+   "price": 5.75,
+   "name": {
+    "en": "Meat Spaghetti Bolognese",
+    "ar": "سباغيتي بولونيز باللحم"
+   },
+   "desc": {
+    "en": "Gluten-free spaghetti, minced meat, oregano, olive oil, garlic, parmesan cheese, tomato sauce.",
+    "ar": "مكرونة سباغيتي، لحم مفروم، أوريغانو، زيت زيتون، ثوم، جبنة بارميزان، صوص الطماطم."
+   },
+   "basePrice": 5.75
+  },
+  "chicken_stroganoff": {
+   "id": "chicken_stroganoff",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Chicken Stroganoff",
+    "ar": "دجاج ستراجانوف"
+   },
+   "desc": {
+    "en": "Tender strips of chicken and mushrooms in a rich, creamy sauce on basmati rice.",
+    "ar": "شرائح دجاج طرية مع الفطر بصلصة غنية وكريمية تقدم مع ارز بسمتي."
+   },
+   "basePrice": 5
+  },
+  "meatball_stroganoff": {
+   "id": "meatball_stroganoff",
+   "type": "chicken",
+   "price": 6.25,
+   "name": {
+    "en": "Meatball Stroganoff",
+    "ar": "كرات لحم ستراجانوف"
+   },
+   "desc": {
+    "en": "125 grams (5 pieces) of meatballs and mushrooms in a rich, creamy sauce on basmati rice.",
+    "ar": "كرات لحم 125 جرام (5 قطع) مع الفطر بصلصة غنية وكريمية تقدم مع ارز بسمتي."
+   },
+   "basePrice": 6.25
+  },
+  "chicken_mushroom_sauce": {
+   "id": "chicken_mushroom_sauce",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "Chicken in Mushroom Sauce",
+    "ar": "صدر دجاج بصوص الفطر"
+   },
+   "desc": {
+    "en": "Grilled chicken breast, fresh sliced mushrooms, cooked mushroom cream and gluten-free spices. Served with rice or mashed potatoes.",
+    "ar": "صدر دجاج مشوي، شرحات الفطر الطازجة، كريمة الفطر المطبوخ، بهارات (خالية من الجلوتين)، رز أو بطاطا مهروسة."
+   },
+   "basePrice": 4.5
+  },
+  "armenian_kofta": {
+   "id": "armenian_kofta",
+   "type": "meat",
+   "price": 6.5,
+   "name": {
+    "en": "Armenian Kofta with Potatoes (Meat)",
+    "ar": "كفتة أرمنية بالبطاطا - لحم"
+   },
+   "desc": {
+    "en": "Grilled kofta patties, tomato slices, gluten-free seasonings, served with rice or mashed potatoes.",
+    "ar": "كفتة مشوية، شرحات الطماطم، بهارات خالية من الجلوتين، تقدم مع الرز أو البطاطا المهروسة."
+   },
+   "basePrice": 6.5
+  },
+  "uzbekian_chicken": {
+   "id": "uzbekian_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Uzbekian Chicken",
+    "ar": "أوزباكيان الدجاج"
+   },
+   "desc": {
+    "en": "Premium Uzbek basmati rice, chicken pieces, onion slices, carrot julienne, raisins, special Uzbek spices.",
+    "ar": "طبق أوزبكي فاخر برز البسمتي، قطع الدجاج، شرحات بصل، شرحات الجزر، زبيب، بهارات أوزبكية خاصة."
+   },
+   "basePrice": 5
+  },
+  "uzbekian_meat": {
+   "id": "uzbekian_meat",
+   "type": "meat",
+   "price": 5.75,
+   "name": {
+    "en": "Uzbekian Meat",
+    "ar": "أوزباكيان اللحم"
+   },
+   "desc": {
+    "en": "Premium Uzbek basmati rice, kabab 150 grams (3 pieces), onion slices, carrot julienne, raisins, special Uzbek spices.",
+    "ar": "طبق أوزبكي فاخر برز البسمتي، كباب 150 جرام (3 قطع)، شرحات بصل، شرحات الجزر، زبيب، بهارات أوزبكية خاصة خالية من الجلوتين."
+   },
+   "basePrice": 5.75
+  },
+  "mexican_chicken": {
+   "id": "mexican_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Mexican Chicken",
+    "ar": "دجاج مكسيكي"
+   },
+   "desc": {
+    "en": "Basmati rice with Mexican vegetables, grilled chicken, sweet peppers, onion, red beans, corn, Mexican spices.",
+    "ar": "أرز بسمتي بالخضار المكسيكية، دجاج مشوي، فلفل حلو، بصل، فاصوليا حمراء، ذرة، بهارات مكسيكية."
+   },
+   "basePrice": 5
+  },
+  "mexican_meat": {
+   "id": "mexican_meat",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Mexican Meat",
+    "ar": "لحم مكسيكي"
+   },
+   "desc": {
+    "en": "Basmati rice with Mexican vegetables,150 grams (6 pieces) of meatballs, sweet peppers, onion, red beans, corn, Mexican spices.",
+    "ar": "أرز بسمتي بالخضار المكسيكية، كرات لحم 150 غرام (6 قطع)، فلفل حلو، بصل، فاصوليا حمراء، ذرة، بهارات مكسيكية خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "sweet_sour_chicken": {
+   "id": "sweet_sour_chicken",
+   "type": "chicken",
+   "price": 5.25,
+   "name": {
+    "en": "Sweet & Sour Chicken",
+    "ar": "سويت ساور دجاج"
+   },
+   "desc": {
+    "en": "Basmati rice, chicken cuts in gluten-free sweet sauce, garlic, ginger, sweet bell peppers.",
+    "ar": "أرز بسمتي، قطع الدجاج بالصوص الحلو خالي من الجلوتين، ثوم، زنجبيل، فلفل حلو."
+   },
+   "basePrice": 5.25
+  },
+  "kofta_tahini": {
+   "id": "kofta_tahini",
+   "type": "meat",
+   "price": 6.5,
+   "name": {
+    "en": "Kofta with Tahini (Meat)",
+    "ar": "كفتة بالطحينية - لحم"
+   },
+   "desc": {
+    "en": "150 grams (3 pieces) of oven-baked kofta fingers with potato and onion slices in tahini and lemon sauce, garlic, pepper, served with basmati rice.",
+    "ar": "150 جرام (3 قطع) من أصابع الكفتة المشوية بالفرن مع شرحات البطاطا والبصل بصوص الطحينية والليمون والثوم و الفلفل، يقدم مع أرز بسمتي."
+   },
+   "basePrice": 6.5
+  },
+  "shell_pasta_tomato_cream": {
+   "id": "shell_pasta_tomato_cream",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "Shell Pasta with Tomato Cream (Chicken)",
+    "ar": "شيل باستا بكريمة الطماطم (دجاج)"
+   },
+   "desc": {
+    "en": "Gluten-free shell pasta, grilled chicken cuts, olive oil, garlic, cooking cream, tomato sauce, parmesan cheese.",
+    "ar": "مكرونة شيل (صدف) خالية من الجلوتين، دجاج قطع مشوية، زيت زيتون، ثوم، كريمة الطبخ، صوص الطماطم، بارميزان."
+   },
+   "basePrice": 4.5
+  },
+  "indian_kebab": {
+   "id": "indian_kebab",
+   "type": "meat",
+   "price": 5.75,
+   "name": {
+    "en": "Indian Kebab (Meat)",
+    "ar": "كباب هندي - لحم"
+   },
+   "desc": {
+    "en": "150 grams (3 pieces) oven-grilled kebab, olive oil, served over roasted tomato sauce with nuts, accompanied by basmati rice.",
+    "ar": "150 جرام (3 قطع) كباب مشوي بالفرن، زيت زيتون، يقدم على أرضية من صوص الطماطم المشوية، مكسرات، يقدم مع الرز البسمتي."
+   },
+   "basePrice": 5.75
+  },
+  "madghoot_chicken": {
+   "id": "madghoot_chicken",
+   "type": "chicken",
+   "price": 5,
+   "name": {
+    "en": "Madghoot Chicken",
+    "ar": "دجاج مضغوط"
+   },
+   "desc": {
+    "en": "Chicken cuts and basmati rice pressure-cooked together for concentrated flavor, onion, loomi, house spices.",
+    "ar": "قطع الدجاج والأرز البسمتي مطبوخة في قدر الضغط معاً لنكهة مركزة، بصل، لومي، بهارات خاصة."
+   },
+   "basePrice": 5
+  },
+  "stuffed_zucchini": {
+   "id": "stuffed_zucchini",
+   "type": "meat",
+   "price": 6.25,
+   "name": {
+    "en": "Minced Zucchini with Meat",
+    "ar": "كوسا مخشي باللحم (قطع كوسا)"
+   },
+   "desc": {
+    "en": "Zucchini cuts with minced beef meat cooked in yogurt sauce, dried mint, special gluten-free spices.",
+    "ar": "قطع الكوسا مع لحم عجل المفروم مطبوخ باللبن، نعنع مجفف، بهارات خاصة خالية من الجلوتين."
+   },
+   "basePrice": 6.25
+  },
+  "chicken_fillet_with_lemon_and_coriander": {
+   "id": "chicken_fillet_with_lemon_and_coriander",
+   "type": "chicken",
+   "price": 4.5,
+   "name": {
+    "en": "Chicken Fillet with Lemon and Coriander",
+    "ar": "فيليه دجاج بالليمون والكزبرة"
+   },
+   "desc": {
+    "en": "Grilled chicken breast slices with our special gluten-free spices, finished with lemon juice and coriander. Served with mashed potatoes.",
+    "ar": "شرحات من صدر الدجاج المشوية ببهاراتنا الخاصة الخالية من الجلوتين، مطفية بعصير الليمون والكزبرة، تقدم مع البطاطا المهروسة."
+   },
+   "basePrice": 4.5
+  },
+  "sayadieh_fish": {
+   "id": "sayadieh_fish",
+   "type": "fish",
+   "price": 6.5,
+   "name": {
+    "en": "Fish Sayadieh",
+    "ar": "صيادية سمك"
+   },
+   "desc": {
+    "en": "Fried fish fillet, caramelized onion, tomato, black lime (loomi), cooked with rice in gluten-free seafood spices.",
+    "ar": "فيليه سمك مقلي، بصل مكرمل، طماطم، لومي، مطبوخ مع الرز بالبهارات البحرية الغنية والخالية من الجلوتين."
+   },
+   "basePrice": 6.5
+  },
+  "mongolian_beef": {
+   "id": "mongolian_beef",
+   "desc": {
+    "ar": "أرز بسمتي، شرائح لحم عجل بصوص الصويا والمحار خالي من الجلوتين، ثوم، زنجبيل، فلفل حلو، يقدم مع الرز.",
+    "en": "Basmati rice, beef strips in gluten-free soy and oyster sauce, garlic, ginger, bell peppers, served with rice."
+   },
+   "name": {
+    "ar": "بيف مانغوليان",
+    "en": "Mongolian Beef"
+   },
+   "type": "meat",
+   "price": 6.5,
+   "basePrice": 6.5
+  },
+  "teriyaki_chicken": {
+   "id": "teriyaki_chicken",
+   "name": {
+    "ar": "دجاج ترياكي",
+    "en": "Teriyaki Chicken"
+   },
+   "type": "chicken",
+   "price": 5.5,
+   "basePrice": 5.5,
+   "desc": {}
+  },
+  "shawarma_chicken_cuts": {
+   "id": "shawarma_chicken_cuts",
+   "name": {
+    "ar": "شرحات شاورما الدجاج",
+    "en": "Chicken Shawarma Cuts"
+   },
+   "type": "chicken",
+   "price": 5.5,
+   "basePrice": 5.5,
+   "desc": {}
+  }
+ }
 }

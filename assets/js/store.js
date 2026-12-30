@@ -38,9 +38,14 @@ class PureBiteStore {
     }
     this.cart = this.loadCart();
     
-    // Automatically fetch latest data from Supabase on load
-    this.dataReady = this.initSupabaseData();
+    // Fetch the latest data from Supabase. Pages that arrive ready-made show their pictures first
+    // and refresh the prices right after; every other view fetches immediately.
+    this.dataReady = this.pageArrivedReady()
+      ? this.whenPageOpened().then(() => this.startLiveData())
+      : this.startLiveData();
+  }
 
+  startLiveData() {
     // Fallback timer: ensure isLoaded becomes true after 4s even if offline/disconnected
     setTimeout(() => {
       if (!this.isLoaded) {
@@ -49,6 +54,27 @@ class PureBiteStore {
         this.emit("data-updated", this.state);
       }
     }, 4000);
+    return this.initSupabaseData();
+  }
+
+  pageArrivedReady() {
+    if (document.readyState === "complete" || this.getLang() !== "ar") return false;
+    const home = document.querySelector("[data-prerendered]") && /^(#\/?(home)?)?$/.test(window.location.hash);
+    const weeks = document.getElementById("sub-all-weeks-grid");
+    return !!(home || (weeks && weeks.children.length));
+  }
+
+  // Resolves when the page has finished opening, or as soon as the visitor starts using it
+  whenPageOpened() {
+    return new Promise(resolve => {
+      const events = ["pointerdown", "keydown", "scroll", "hashchange"];
+      const done = () => {
+        events.forEach(name => window.removeEventListener(name, done));
+        resolve();
+      };
+      events.forEach(name => window.addEventListener(name, done, { passive: true }));
+      window.addEventListener("load", () => setTimeout(done, 300), { once: true });
+    });
   }
 
   // Columns of the products table, without the image (used for photos stored inside the database)

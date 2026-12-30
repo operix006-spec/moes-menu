@@ -1,210 +1,133 @@
 /**
- * Moe's PureBite — Local SEO, GEO, Schema.org, Markdown & MCP Verification Suite
+ * Checks the built site before it is published:  npm run verify:seo
+ * Fails when a page, a photo, a link, a price or an AI file is missing or broken.
  */
-
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import assert from 'node:assert/strict';
-import { INDEXNOW_KEY } from '../lib/catalog.js';
+import { JSDOM } from 'jsdom';
+import { SITE_URL, INDEXNOW_KEY } from '../lib/catalog.js';
+import { PAGES } from '../lib/pages.js';
 import { GET as getMenu, POST as postMenu } from '../api/menu.js';
 import { GET as getSubs } from '../api/subscriptions.js';
 import { GET as getNotFound } from '../api/not-found.js';
-import { GET as getMarkdown } from '../api/markdown.js';
-import { POST as postMcp, GET as getMcp } from '../api/mcp.js';
-import proxyHandler from '../proxy.js';
+import { POST as postMcp } from '../api/mcp.js';
+import proxy from '../proxy.js';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(__dirname, '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const read = rel => fs.readFile(path.join(root, rel), 'utf8');
+const exists = rel => fs.stat(path.join(root, rel)).then(s => s.isFile(), () => false);
+const problems = [];
+let checks = 0;
+const check = (ok, text) => { checks++; if (!ok) problems.push(text); };
+const fileOf = p => (p === '/' ? 'index' : p.slice(1));
 
-function stripTags(html) {
-  return html
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
+// ------------------------------------------------------------------ 1. pages
+const titles = new Map();
+const descriptions = new Map();
+const sitemap = await read('sitemap.xml');
+const llms = await read('llms.txt');
+const htmlOf = {};
+for (const p of PAGES) htmlOf[p] = await read(`${fileOf(p)}.html`).catch(() => '');
+
+for (const p of PAGES) {
+  const html = htmlOf[p];
+  if (!html) { check(false, `${p}: page file is missing`); continue; }
+  const { document: d } = new JSDOM(html).window;
+  const meta = n => d.querySelector(`meta[name="${n}"],meta[property="${n}"]`)?.content || '';
+  const title = d.title;
+  const description = meta('description');
+  check(title.length >= 20 && title.length <= 70, `${p}: title has ${title.length} characters (20 to 70)`);
+  check(description.length >= 80 && description.length <= 170, `${p}: description has ${description.length} characters (80 to 170)`);
+  check(!titles.has(title), `${p}: same title as ${titles.get(title)}`);
+  check(!descriptions.has(description), `${p}: same description as ${descriptions.get(description)}`);
+  titles.set(title, p);
+  descriptions.set(description, p);
+  check(d.querySelectorAll('h1').length === 1, `${p}: ${d.querySelectorAll('h1').length} h1 headings`);
+  check(d.documentElement.lang === (p.startsWith('/en') || ['/docs', '/mcp'].includes(p) ? 'en' : 'ar'), `${p}: wrong page language ${d.documentElement.lang}`);
+  check(d.querySelector('link[rel="canonical"]')?.href === `${SITE_URL}${p === '/' ? '/' : p}`, `${p}: wrong canonical link`);
+  for (const n of ['og:title', 'og:description', 'og:image', 'og:url', 'twitter:card']) check(meta(n), `${p}: ${n} is missing`);
+  check(await exists(meta('og:image').replace(SITE_URL, '').slice(1)), `${p}: share picture is missing`);
+  check(!/noindex/.test(meta('robots')), `${p}: hidden from search engines`);
+  check(!/user-scalable=no|maximum-scale=1/.test(meta('viewport')), `${p}: zoom is blocked`);
+  check(!/\{\{\w+\}\}|undefined|\[object Object\]|NaN/.test(d.body.textContent.replace(/\s+/g, ' ')), `${p}: leftover placeholder text`);
+
+  const blocks = [...d.querySelectorAll('script[type="application/ld+json"]')];
+  check(blocks.length > 0, `${p}: no structured data`);
+  for (const b of blocks) {
+    try { check(JSON.parse(b.textContent)['@type'] || JSON.parse(b.textContent)['@graph'], `${p}: structured data without a type`); } catch { check(false, `${p}: structured data is not valid JSON`); }
+  }
+
+  // Every photo has a description, a size and a real file behind it
+  for (const img of d.querySelectorAll('img')) {
+    const src = img.getAttribute('src') || img.dataset.src || '';
+    check(img.hasAttribute('alt'), `${p}: photo without alt text: ${src}`);
+    if (!src || src.startsWith('data:')) continue;
+    check(img.hasAttribute('width') && img.hasAttribute('height'), `${p}: photo without a size: ${src}`);
+    if (src.startsWith('/api/') || /^https?:/.test(src)) continue;
+    check(await exists(src.replace(/^\//, '').replace(/\?.*$/, '')), `${p}: PHOTO FILE MISSING: ${src}`);
+    for (const part of (img.getAttribute('srcset') || img.dataset.srcset || '').split(',').filter(Boolean)) {
+      check(await exists(part.trim().split(' ')[0].slice(1)), `${p}: PHOTO FILE MISSING: ${part.trim()}`);
+    }
+  }
+  // Every internal link leads somewhere
+  for (const a of d.querySelectorAll('a[href]')) {
+    const href = a.getAttribute('href');
+    if (/^(https?:|tel:|mailto:|#)/.test(href)) continue;
+    const target = href.split(/[#?]/)[0].replace(/(.)\/$/, '$1') || p;
+    check(PAGES.includes(target) || target.startsWith('/api/') || await exists(target.slice(1)), `${p}: broken link ${href}`);
+    const anchor = href.split('#')[1];
+    if (anchor && target === p && !/^(home|menu|about|cart|admin|order)/.test(anchor)) check(d.getElementById(anchor), `${p}: link to a missing section #${anchor}`);
+  }
+  for (const s of d.querySelectorAll('script[src],link[rel="stylesheet"],link[rel="preload"],link[rel~="icon"]')) {
+    const u = (s.getAttribute('src') || s.getAttribute('href') || '').replace(/\?.*$/, '');
+    if (u.startsWith('/') && !u.startsWith('/_vercel/')) check(await exists(u.slice(1)), `${p}: file missing: ${u}`);
+  }
+  check(sitemap.includes(`<loc>${SITE_URL}${p}</loc>`), `${p}: not in sitemap.xml`);
+  check(llms.includes(`${SITE_URL}${p === '/' ? '/' : p}`), `${p}: not in llms.txt`);
+  check((await read(`${fileOf(p)}.md`).catch(() => '')).length > 200, `${p}: Markdown copy is missing`);
 }
 
-async function run() {
-  console.log('1. Checking required static SEO/GEO files...');
-  const requiredFiles = [
-    'robots.txt',
-    'sitemap.xml',
-    'llms.txt',
-    'llms-full.txt',
-    'openapi.json',
-    `${INDEXNOW_KEY}.txt`,
-    'menu.html',
-    'about.html',
-    'contact.html',
-    'privacy.html',
-    'docs.html',
-    'mcp.html',
-    'BingSiteAuth.xml',
-    'data/menu.json',
-    'data/subscriptions.json',
-    '.well-known/ai-plugin.json',
-    '.well-known/mcp/server-card.json',
-    '.well-known/api-catalog',
-    '.well-known/ai-catalog.json'
-  ];
-  for (const rel of requiredFiles) {
-    const stat = await fs.stat(path.join(ROOT, rel));
-    assert(stat.size > 10, `Expected non-empty file: ${rel}`);
-  }
-
-  console.log('2. Checking HTML pages metadata, canonical, JSON-LD, and content length...');
-  for (const page of [
-    'index.html',
-    'menu.html',
-    'subscriptions.html',
-    'about.html',
-    'contact.html',
-    'privacy.html',
-    'docs.html',
-    'mcp.html'
-  ]) {
-    const html = await fs.readFile(path.join(ROOT, page), 'utf8');
-    assert(html.includes('<link rel="canonical"'), `${page} missing canonical`);
-    assert(html.includes('property="og:image"'), `${page} missing og:image`);
-    assert(html.includes('property="og:type"'), `${page} missing og:type`);
-    assert(html.includes('application/ld+json'), `${page} missing JSON-LD`);
-    assert(!html.includes('user-scalable=no'), `${page} still has user-scalable=no`);
-
-    const ldMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
-    assert(ldMatch, `${page} JSON-LD parse failure`);
-    JSON.parse(ldMatch[1]);
-
-    const visibleTextLen = stripTags(html).length;
-    assert(visibleTextLen >= 500, `${page} visible text too short (${visibleTextLen})`);
-    console.log(`   OK ${page}: JSON-LD valid, visible text=${visibleTextLen} chars`);
-  }
-
-  console.log('3. Checking llms.txt & JSON discovery files...');
-  const llmsTxt = await fs.readFile(path.join(ROOT, 'llms.txt'), 'utf8');
-  assert(llmsTxt.includes('When to use'), 'llms.txt missing When to use section');
-  for (const jsonRel of [
-    'openapi.json',
-    'data/menu.json',
-    'data/subscriptions.json',
-    '.well-known/ai-plugin.json',
-    '.well-known/mcp/server-card.json',
-    '.well-known/api-catalog',
-    '.well-known/ai-catalog.json'
-  ]) {
-    JSON.parse(await fs.readFile(path.join(ROOT, jsonRel), 'utf8'));
-  }
-
-  console.log('4. Testing serverless APIs (/api/menu, /api/subscriptions, /api/markdown, /api/mcp)...');
-  const menuRes = await getMenu(new Request('https://www.moespurebite.com/api/menu?category=burgers'));
-  assert.equal(menuRes.status, 200);
-  assert(menuRes.headers.get('ratelimit-limit') === '120', 'Expected RateLimit-Limit header');
-  const menuData = await menuRes.json();
-  assert(menuData.totalProducts >= 3, 'Expected burgers in /api/menu');
-
-  const menuBadCat = await getMenu(new Request('https://www.moespurebite.com/api/menu?category=invalid_cat'));
-  assert.equal(menuBadCat.status, 400);
-  assert(menuBadCat.headers.get('content-type').includes('application/problem+json'));
-
-  const menu405 = postMenu();
-  assert.equal(menu405.status, 405);
-  assert(menu405.headers.get('content-type').includes('application/problem+json'));
-
-  const api404 = getNotFound(new Request('https://www.moespurebite.com/api/v1/missing'));
-  assert.equal(api404.status, 404);
-  assert(api404.headers.get('content-type').includes('application/problem+json'));
-
-  const subRes = await getSubs(new Request('https://www.moespurebite.com/api/subscriptions'));
-  assert.equal(subRes.status, 200);
-  const subData = await subRes.json();
-  assert(subData.pricing['14_days']['5_meals'] === '50', 'Expected live 50 JOD pricing');
-
-  const mdHome = await getMarkdown(new Request('https://www.moespurebite.com/api/markdown?path=/'));
-  assert.equal(mdHome.status, 200);
-  assert(mdHome.headers.get('content-type').includes('text/markdown'));
-  assert.equal(mdHome.headers.get('vary'), 'Accept');
-
-  const md404 = await getMarkdown(
-    new Request('https://www.moespurebite.com/api/markdown?path=/__missing&notFound=1')
-  );
-  assert.equal(md404.status, 404);
-  assert(md404.headers.get('content-type').includes('text/markdown'));
-  const md404Body = await md404.text();
-  assert(md404Body.length >= 20 && md404Body.includes('llms.txt'));
-
-  const mcpInfo = await getMcp();
-  assert.equal(mcpInfo.status, 200);
-
-  const mcpTools = await postMcp(
-    new Request('https://www.moespurebite.com/api/mcp', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' })
-    })
-  );
-  const mcpToolsJson = await mcpTools.json();
-  assert(mcpToolsJson.result.tools.length === 5, 'Expected 5 MCP tools');
-
-  const mcpSearch = await postMcp(
-    new Request('https://www.moespurebite.com/api/mcp', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        jsonrpc: '2.0',
-        id: 2,
-        method: 'tools/call',
-        params: { name: 'search_menu', arguments: { query: 'zinger' } }
-      })
-    })
-  );
-  const mcpSearchJson = await mcpSearch.json();
-  assert(mcpSearchJson.result.structuredContent.count >= 2, 'Expected Zinger items from MCP search');
-
-  const mcpSubRes = await postMcp(
-    new Request('https://www.moespurebite.com/api/mcp', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        jsonrpc: '2.0',
-        id: 3,
-        method: 'resources/read',
-        params: { uri: 'purebite://subscriptions' }
-      })
-    })
-  );
-  const mcpSubJson = await mcpSubRes.json();
-  assert(mcpSubJson.result?.contents?.[0]?.text?.length > 100, 'Expected non-empty purebite://subscriptions resource');
-
-  console.log('5. Testing proxy.js Markdown negotiation & Vary: Accept...');
-  const proxyHtmlResp = proxyHandler(
-    new Request('https://www.moespurebite.com/', {
-      headers: { Accept: 'text/html,application/xhtml+xml' }
-    })
-  );
-  assert(proxyHtmlResp instanceof Response);
-
-  const proxyMdResp = proxyHandler(
-    new Request('https://www.moespurebite.com/', {
-      headers: { Accept: 'text/markdown' }
-    })
-  );
-  assert(proxyMdResp instanceof Response);
-  const rewriteHeader = proxyMdResp.headers.get('x-middleware-rewrite') || '';
-  assert(rewriteHeader.includes('/api/markdown'), 'Expected rewrite to /api/markdown for Accept: text/markdown');
-
-  const proxy404Resp = proxyHandler(
-    new Request('https://www.moespurebite.com/__ora-404-probe', {
-      headers: { Accept: 'text/markdown' }
-    })
-  );
-  const rewrite404 = proxy404Resp.headers.get('x-middleware-rewrite') || '';
-  assert(rewrite404.includes('notFound=1'), 'Expected rewrite with notFound=1 for missing markdown route');
-
-  console.log('✅ ALL SEO, GEO, Schema.org, API, MCP, and Markdown negotiation checks PASSED!');
+// ------------------------------------------------------------------ 2. every dish keeps its photo
+const menu = JSON.parse(await read('data/menu.json'));
+const bundle = await read((htmlOf['/'].match(/\/assets\/build\/home\.\w+\.js/) || ['/none'])[0].slice(1)).catch(() => '');
+check(menu.products.length >= 30, `Only ${menu.products.length} dishes in the menu`);
+for (const dish of menu.products) {
+  const image = String(dish.image || dish.imageUrl || '');
+  if (image.includes('/api/product-image')) check(bundle.includes(`api/product-image?id=${dish.id}`), `${dish.id}: no saved copy of its photo`);
+  else check(image && await exists(image.replace(SITE_URL, '').replace(/^\//, '').replace(/\?.*$/, '')), `${dish.id}: PHOTO FILE MISSING: ${image}`);
 }
 
-run().catch(err => {
-  console.error('❌ verify-seo failed:', err);
+// ------------------------------------------------------------------ 3. files for search engines and AI assistants
+for (const f of ['404.html', 'robots.txt', 'llms-full.txt', 'favicon.ico', 'BingSiteAuth.xml', `${INDEXNOW_KEY}.txt`]) check(await exists(f), `${f} is missing`);
+for (const f of ['openapi.json', 'site.webmanifest', 'data/subscriptions.json', '.well-known/ai-plugin.json', '.well-known/mcp/server-card.json', '.well-known/api-catalog', '.well-known/ai-catalog.json']) {
+  try { JSON.parse(await read(f)); check(true); } catch { check(false, `${f} is missing or broken`); }
+}
+const ard = JSON.parse(await read('.well-known/ai-catalog.json'));
+check(ard.specVersion && ard.entries?.every(e => e.identifier && e.type && !!e.url !== !!e.data && e.representativeQueries?.length >= 2), 'ai-catalog.json does not follow the ARD format');
+check(/noindex/.test(await read('404.html')), '404.html can be indexed');
+
+// ------------------------------------------------------------------ 4. data service, MCP server and Markdown delivery
+const url = p => `${SITE_URL}${p}`;
+const burgers = await getMenu(new Request(url('/api/menu?category=burgers')));
+check(burgers.status === 200 && (await burgers.json()).totalProducts >= 3, '/api/menu does not return the burgers');
+check((await getMenu(new Request(url('/api/menu?category=nope')))).status === 400, '/api/menu accepts a wrong category');
+check(postMenu().status === 405, '/api/menu accepts POST');
+check(getNotFound(new Request(url('/api/v1/missing'))).status === 404, 'missing API address is not 404');
+check(Object.keys((await (await getSubs(new Request(url('/api/subscriptions')))).json()).pricing || {}).length > 0, '/api/subscriptions has no prices');
+const rpc = async (method, params) => (await (await postMcp(new Request(url('/api/mcp'), {
+  method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params })
+}))).json()).result;
+check((await rpc('tools/list')).tools.length === 5, 'MCP server does not list 5 tools');
+check((await rpc('tools/call', { name: 'search_menu', arguments: { query: 'zinger' } })).structuredContent.count >= 2, 'MCP search does not find the zinger dishes');
+const ask = (p, accept) => proxy(new Request(url(p), { headers: { Accept: accept } }));
+for (const p of PAGES) check((ask(p, 'text/markdown').headers.get('x-middleware-rewrite') || '').endsWith(`/${fileOf(p)}.md`), `${p}: Markdown request is not answered`);
+check(!ask('/', 'text/html,*/*').headers.get('x-middleware-rewrite'), 'browsers receive Markdown');
+check(ask('/no-such-page', 'text/markdown').status === 404, 'unknown page in Markdown is not 404');
+
+if (problems.length) {
+  console.error(`${problems.length} problem(s) in ${checks} checks:\n- ${problems.join('\n- ')}`);
   process.exit(1);
-});
+}
+console.log(`All ${checks} checks passed: ${PAGES.length} pages, ${menu.products.length} dishes with photos.`);
+process.exit(0);

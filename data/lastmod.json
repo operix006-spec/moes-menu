@@ -1,0 +1,78 @@
+{
+  "/menu": {
+    "hash": "8219da63e7fc",
+    "date": "2026-12-30"
+  },
+  "/menu/burgers": {
+    "hash": "bf32fd721950",
+    "date": "2026-12-30"
+  },
+  "/menu/sandwiches": {
+    "hash": "d9c641ac2b78",
+    "date": "2026-12-30"
+  },
+  "/menu/broasted": {
+    "hash": "d208692bbbcc",
+    "date": "2026-12-30"
+  },
+  "/menu/daily-meals": {
+    "hash": "3eaa392871bc",
+    "date": "2026-12-30"
+  },
+  "/menu/tawasi": {
+    "hash": "2ce2392c3b8c",
+    "date": "2026-12-30"
+  },
+  "/about": {
+    "hash": "718951172495",
+    "date": "2026-12-30"
+  },
+  "/contact": {
+    "hash": "21a937810ff2",
+    "date": "2026-12-30"
+  },
+  "/privacy": {
+    "hash": "a9eead39e8bf",
+    "date": "2026-12-30"
+  },
+  "/faq": {
+    "hash": "856c2a0c33cf",
+    "date": "2026-12-30"
+  },
+  "/celiac": {
+    "hash": "4b5fd816b281",
+    "date": "2026-12-30"
+  },
+  "/gluten-free": {
+    "hash": "ce8ae6684548",
+    "date": "2026-12-30"
+  },
+  "/for-you": {
+    "hash": "1275e85decda",
+    "date": "2026-12-31"
+  },
+  "/en": {
+    "hash": "134aa53f97d5",
+    "date": "2026-12-30"
+  },
+  "/en/menu": {
+    "hash": "76db99dd195f",
+    "date": "2026-12-30"
+  },
+  "/docs": {
+    "hash": "006a625c4b9c",
+    "date": "2026-12-30"
+  },
+  "/mcp": {
+    "hash": "2887d28c7219",
+    "date": "2026-12-30"
+  },
+  "/": {
+    "hash": "e4a432a489b2",
+    "date": "2026-12-30"
+  },
+  "/subscriptions": {
+    "hash": "91885e3ef0ac",
+    "date": "2026-12-31"
+  }
+}

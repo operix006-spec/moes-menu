@@ -4843,3 +4843,11 @@ a.home-product-card {
   display: inline-flex;
   align-items: center;
 }
+
+/* Working hours bar before the live status is known */
+.working-hours-sticky-bar:not(.open):not(.closed):not(.tawasi) {
+  background: #F4FBF7;
+  color: #0F5132;
+  border-bottom: 1px solid rgba(16, 185, 129, 0.18);
+}
+.working-hours-sticky-bar:not(.open):not(.closed):not(.tawasi) .hours-bar-dot { background: #6B8F7B; }
