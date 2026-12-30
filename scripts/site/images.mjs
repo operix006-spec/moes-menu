@@ -75,9 +75,11 @@ export async function buildImages(root, raw) {
       }
       buf = await read(key);
     }
+    const size = await sharp(buf).metadata();
+    const scale = size.width > size.height * 2 ? 2 : 1; // wide banners: the dish is small in the middle
     dishes[p.id] = {
-      card: await light(key, buf, p.id, 480, { quality: 70 }),
-      large: await light(null, buf, p.id, 960, { quality: 74 }),
+      card: await light(key, buf, p.id, 480 * scale, { quality: 70 }),
+      large: await light(null, buf, p.id, 960 * scale, { quality: 74 }),
       thumb: await thumb(buf, p.id),
       buf
     };

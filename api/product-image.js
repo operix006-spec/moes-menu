@@ -35,7 +35,9 @@ export async function GET(request) {
     let type = match[1];
     try {
       const { default: sharp } = await import('sharp');
-      body = await sharp(body).resize({ width, withoutEnlargement: true }).webp({ quality: 72 }).toBuffer();
+      // Wide banners show a small dish in the middle, so they need twice the width to look sharp
+      const { width: w, height: h } = await sharp(body).metadata();
+      body = await sharp(body).resize({ width: w > h * 2 ? width * 2 : width, withoutEnlargement: true }).webp({ quality: 72 }).toBuffer();
       type = 'image/webp';
     } catch (err) {
       console.error('api/product-image: sending the original photo:', err.message);

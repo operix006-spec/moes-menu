@@ -4851,3 +4851,9 @@ a.home-product-card {
   border-bottom: 1px solid rgba(16, 185, 129, 0.18);
 }
 .working-hours-sticky-bar:not(.open):not(.closed):not(.tawasi) .hours-bar-dot { background: #6B8F7B; }
+
+/* Home sections below the first screen are laid out when the visitor gets near them */
+.home-view > .home-faq,
+.home-view > .kitchen-location-section,
+.home-view > .home-contact-card,
+.home-view > .home-footer-compact { content-visibility: auto; contain-intrinsic-size: auto 420px; }

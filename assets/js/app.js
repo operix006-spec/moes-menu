@@ -276,6 +276,6 @@ const App = {
 window.App = App;
 
 // Bootstrap when DOM is ready
-document.addEventListener("DOMContentLoaded", () => {
-  App.init();
-});
+// The published page loads this file after the first paint and asks it to start at once
+if (window.MOE_START_NOW) App.init();
+else document.addEventListener("DOMContentLoaded", () => App.init());

@@ -78,7 +78,40 @@ export async function buildApps(ctx) {
     bundle(ctx, 'home', 'css', [main, customer].join('\n')),
     bundle(ctx, 'subscriptions', 'css', [main, sub].join('\n'))
   ]);
-  const scripts = file => `  <script defer src="${file.url}"></script>\n  <script defer src="/_vercel/insights/script.js"></script>`;
+  // The page is complete without JavaScript, so the app loads right after the first paint.
+  // A tap that comes before the app is ready is kept and carried out once it is.
+  const scripts = file => `  <script>(function (w, d) {
+    var tapped, started;
+    function start() {
+      if (started) return;
+      started = 1;
+      ['${file.url}', '/_vercel/insights/script.js'].forEach(function (url, i) {
+        var s = d.createElement('script');
+        s.src = url;
+        s.async = false;
+        if (!i) s.onload = s.onerror = function () {
+          d.removeEventListener('click', hold, true);
+          if (tapped) { var el = tapped; tapped = 0; el.click(); }
+        };
+        d.body.appendChild(s);
+      });
+    }
+    function hold(e) {
+      var el = e.target.closest && e.target.closest('[onclick],a[href^="#"]');
+      if (el) { e.preventDefault(); e.stopImmediatePropagation(); tapped = el; }
+      start();
+    }
+    w.MOE_START_NOW = 1;
+    d.addEventListener('click', hold, true);
+    if (/route-other|lang-pending/.test(d.documentElement.className)) return start();
+    try {
+      new PerformanceObserver(function (list) {
+        if (list.getEntriesByName('first-contentful-paint').length) setTimeout(start, 50);
+      }).observe({ type: 'paint', buffered: true });
+    } catch (e) {}
+    w.addEventListener('load', function () { setTimeout(start, 1000); });
+    ['scroll', 'pointerdown', 'keydown'].forEach(function (n) { w.addEventListener(n, start, { passive: true, once: true }); });
+  })(window, document)</script>`;
   const fill = (tpl, values) => tpl.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in values ? values[k] : m));
 
   // ------------------------------------------------------------ home
@@ -97,7 +130,6 @@ export async function buildApps(ctx) {
   dom.window.close();
 
   const heroImg = /class="hero-image-col">\s*<img src="([^"]+)"/.exec(homeHtml)?.[1];
-  const heroBg = /home-hero-compact"[^>]*url\((?:'|&quot;|&#39;)?([^'")&]+)/.exec(homeHtml)?.[1];
   const homeBody = fill(await read(ctx, 'src/index.html'), {
     HOME: probe.innerHTML,
     LOGO: logo[0],
@@ -107,7 +139,7 @@ export async function buildApps(ctx) {
   const guard = `  <script>(function(d,h){var l;try{l=localStorage.getItem('moe_lang')}catch(e){}if((h&&!/^#\\/?(home)?$/.test(h))||l==='en')d.classList.add('route-other')})(document.documentElement,location.hash)</script>\n`;
   const homeCritical = await critical(homeBody, [fonts, main, customer].join('\n'), ['route-other', 'data-prerendered']);
   const homeHead = head(homePage, ctx, {
-    preload: `${heroBg ? `  <link rel="preload" as="image" href="${heroBg}" type="image/webp" fetchpriority="high">\n` : ''}${heroImg ? `  <link rel="preload" as="image" href="${heroImg}" type="image/webp" fetchpriority="high">\n` : ''}${ctx.fontPreload.home}${guard}`,
+    preload: `${heroImg ? `  <link rel="preload" as="image" href="${heroImg}" type="image/webp" fetchpriority="high">\n` : ''}${ctx.fontPreload.home}${guard}`,
     css: `  <style>${homeCritical}</style>\n${asyncCss(homeCss.url)}`,
     nodes: [website(), ...nodesFor(homePage, ctx)]
   });

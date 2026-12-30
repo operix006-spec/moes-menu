@@ -4398,4 +4398,4 @@ body.sub-modal-open {
 .sub-body .footer-links a { color: var(--c-forest, #063B29); font-weight: 700; padding: 7px 2px; text-decoration: none; }
 [dir="rtl"] .sub-week-num { font-family: 'Tajawal', sans-serif; }
 /* Parts below the first screen are laid out when the visitor gets near them */
-.sub-more section, .sub-main-footer footer { content-visibility: auto; contain-intrinsic-size: auto 420px; }
+.sub-main-lower > .sub-builder-chapter, .sub-more section, .sub-main-footer footer { content-visibility: auto; contain-intrinsic-size: auto 420px; }

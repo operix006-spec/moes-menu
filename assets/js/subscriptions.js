@@ -2226,8 +2226,7 @@ if (typeof window !== 'undefined') {
 }
 
 // Initialize once DOM is ready
-document.addEventListener('DOMContentLoaded', () => {
-  SubscriptionApp.init();
-});
+if (window.MOE_START_NOW) SubscriptionApp.init();
+else document.addEventListener('DOMContentLoaded', () => SubscriptionApp.init());
 
 
