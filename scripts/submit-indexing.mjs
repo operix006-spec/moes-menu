@@ -19,6 +19,8 @@ const URLS = [
   `${SITE_URL}/about`,
   `${SITE_URL}/contact`,
   `${SITE_URL}/privacy`,
+  `${SITE_URL}/docs`,
+  `${SITE_URL}/mcp`,
   `${SITE_URL}/llms.txt`,
   `${SITE_URL}/llms-full.txt`
 ];

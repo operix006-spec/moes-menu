@@ -16,7 +16,9 @@ Moe's PureBite prepares gluten-free everyday favorites (burgers, shawarma, wraps
 - **Special Discount**: 10% permanent discount for members of the Celiac Care Providers Society - Jordan.
 - **Location**: Marj Al-Hamam, opposite Grape Village Hotel, Amman, Jordan (Coordinates: 31.8891697, 35.8578758)
 - **Operating Hours**: Saturday – Thursday, 12:00 – 21:00 (Asia/Amman); Friday is advance Tawasi pre-orders only (24h prior).
-- **Ordering Channels**: Direct WhatsApp (https://wa.me/962792512221), Phone (079-251-2221 / +962792512221), and My Things delivery app. No online card payment required; orders confirm via WhatsApp.
+- **Ordering & Payment Methods**: Direct WhatsApp (https://wa.me/962792512221), Phone (079-251-2221 / +962792512221), and My Things delivery app. Pay **Cash on Delivery / Pickup (نقداً عند الاستلام)** or via **CliQ instant transfer in Jordan**. No online credit card required.
+- **Tawasi platters (تواصي)**: Traditional Jordanian/Arabian family-size rice & roasted meat/chicken platters (Kabsa, Mandi, Biryani, Zarb, Ouzi, Zurbian) cooked fresh to order — requires **24-hour advance pre-order** (available including Fridays).
+- **Subscription Policies**: Order today's meal **before 11:00 AM** Jordan time (orders after 11:00 AM schedule tomorrow; Fridays off). Subscriptions may be **paused or frozen** anytime with 24h WhatsApp notice; full cancellation/refund before first prepared meal.
 - **Price Range**: 0.50 – 22.00 JOD for menu dishes; 50 – 110 JOD for 14-day and monthly meal plans.
 - **Categories (7)**: Burgers (البرجر), Sandwiches & Quesadilla (الساندويشات والكساديا), Chicken & Broasted (الدجاج والبروستد), Daily Meals (الوجبات اليومية), Salads (السلطات), Tawasi (التواصي), Drinks & Extras (مشروبات وإضافات).
 - **Subscription Plans**:
@@ -33,14 +35,17 @@ Moe's PureBite prepares gluten-free everyday favorites (burgers, shawarma, wraps
 - [About Us & Celiac Safety](https://www.moespurebite.com/about): Brand story, mission, vision, 4 safety standards, and JFDA license.
 - [Contact, Hours & Kitchen Location](https://www.moespurebite.com/contact): Phone, WhatsApp, Instagram, Facebook, Google Maps pin, and delivery neighborhoods.
 - [Privacy, Ordering & Food Safety Policy](https://www.moespurebite.com/privacy): Ordering terms, local browser storage notice, and celiac cross-contact commitment.
+- [Public API Documentation (v1)](https://www.moespurebite.com/docs): REST endpoints (`/api/v1/*`), versioning policy, rate-limit headers, and RFC 9457 error model.
+- [Remote MCP Server Guide](https://www.moespurebite.com/mcp): Model Context Protocol endpoint (`/api/mcp`), 5 tools, 2 resources, and client configuration.
 - [Complete Menu & Schedule Knowledge Base (Full)](https://www.moespurebite.com/llms-full.txt): Exhaustive Arabic + English reference of all 42 menu products, options, ingredients, and all 42 subscription meals.
 
 ## Machine-Readable APIs & Agent Protocols
 
-- [Live Menu JSON API](https://www.moespurebite.com/api/menu): Real-time JSON feed of categories, products, prices, options, and availability.
-- [Static Menu Snapshot JSON](https://www.moespurebite.com/api/menu.json): Static JSON mirror of the full menu.
-- [Live Subscriptions JSON API](https://www.moespurebite.com/api/subscriptions): Plan pricing, 4-week schedule, and today's/tomorrow's Jordan-time daily meal window.
-- [OpenAPI 3.1 Specification](https://www.moespurebite.com/openapi.json): OpenAPI schema for Custom GPT Actions and tool integrations.
+- [Live Menu JSON API (v1)](https://www.moespurebite.com/api/v1/menu): Real-time JSON feed of categories, products, prices, options, and availability.
+- [Live Subscriptions JSON API (v1)](https://www.moespurebite.com/api/v1/subscriptions): Plan pricing, 4-week schedule, and today's/tomorrow's Jordan-time daily meal window.
+- [OpenAPI 3.1 Specification](https://www.moespurebite.com/openapi.json): OpenAPI schema with typed RFC 9457 ProblemDetails errors for Custom GPT Actions and tool integrations.
 - [Model Context Protocol (MCP) Endpoint](https://www.moespurebite.com/api/mcp): Streamable HTTP JSON-RPC MCP server (`search_menu`, `get_category_items`, `get_todays_subscription_meals`, `get_subscription_plans`, `get_restaurant_info`).
+- [API Documentation Page](https://www.moespurebite.com/docs): Human & agent reference with curl examples, versioning, and rate-limit policy.
+- [MCP Server Info Page](https://www.moespurebite.com/mcp): Remote MCP capabilities and configuration guide.
 - [RFC 9727 API Catalog](https://www.moespurebite.com/.well-known/api-catalog): Standardized API discovery catalog.
 - [MCP Server Card](https://www.moespurebite.com/.well-known/mcp/server-card.json): Well-known MCP capabilities manifest.

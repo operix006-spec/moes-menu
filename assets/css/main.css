@@ -3,7 +3,7 @@
    100% Gluten-Free Restaurant Platform
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap');
+/* Fonts are served from our own domain: see fonts.css (faster, and no third-party request) */
 
 :root {
   /* Brand Colors */
@@ -22,6 +22,8 @@
   --c-orange: #E99A16;
   --c-orange-hover: #D4880B;
   --c-orange-light: #FFF5E6;
+  --c-orange-text: #8F5600; /* orange for text on light backgrounds (readable contrast) */
+  --c-wa-dark: #0B7A3B;     /* WhatsApp green for text and buttons (readable contrast) */
   --c-orange-rgb: 233, 154, 22;
   
   --c-sage: #4E6857;
@@ -30,7 +32,7 @@
   
   --c-text-main: #14241C;
   --c-text-muted: #627267;
-  --c-text-light: #8E9C93;
+  --c-text-light: #5F6E65;
   --c-text-on-dark: #F7F3EA;
   
   --c-danger: #C83220;
@@ -373,6 +375,10 @@ button, input, select, a {
    RTL Global Overrides
    ========================================================================== */
 [dir="rtl"] {
+  /* Arabic pages use one family for Arabic and Latin letters */
+  --font-sans: 'Tajawal', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Tajawal', system-ui, -apple-system, sans-serif;
+  --font-body: 'Tajawal', system-ui, -apple-system, sans-serif;
   font-family: var(--font-arabic);
 }
 [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6,

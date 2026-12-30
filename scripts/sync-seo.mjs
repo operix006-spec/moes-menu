@@ -105,20 +105,20 @@ function buildRestaurantJsonLd(catalog, includeFullMenu = false) {
       'Healthy Meal Plans'
     ],
     keywords: [
-      'Gluten-Free Restaurant Amman',
-      'Celiac Safe Kitchen Jordan',
-      'Gluten-Free Burgers Amman',
-      'Gluten-Free Meal Subscriptions Jordan',
-      'Tawasi Gluten-Free Amman',
+      'gluten-free burgers',
+      'gluten-free shawarma',
+      'gluten-free meal subscriptions',
+      'gluten-free tawasi',
+      'gluten-free food',
       'أكل خالي من الغلوتين عمان',
       'مطعم سيلياك الأردن'
     ],
     knowsAbout: [
-      '100% Gluten-Free Cooking',
-      'Celiac Disease Cross-Contamination Prevention',
-      'Gluten-Free Fast Food',
-      'Gluten-Free Tawasi Catering',
-      'Gluten-Free Monthly Meal Subscriptions'
+      'gluten-free burgers',
+      'gluten-free shawarma',
+      'gluten-free meal subscriptions',
+      'celiac-safe kitchen',
+      '24-hour gluten-free Tawasi catering'
     ],
     address: {
       '@type': 'PostalAddress',
@@ -268,7 +268,9 @@ Moe's PureBite prepares gluten-free everyday favorites (burgers, shawarma, wraps
 - **Special Discount**: ${business.celiacDiscount.en}
 - **Location**: ${business.address.streetAddress}, ${business.address.addressLocality}, Jordan (Coordinates: ${business.geo.latitude}, ${business.geo.longitude})
 - **Operating Hours**: Saturday – Thursday, ${business.workingHours.openTime} – ${business.workingHours.closeTime} (Asia/Amman); Friday is advance Tawasi pre-orders only (24h prior).
-- **Ordering Channels**: Direct WhatsApp (${business.whatsappUrl}), Phone (${business.phoneDisplay} / ${business.phoneE164}), and My Things delivery app. No online card payment required; orders confirm via WhatsApp.
+- **Ordering & Payment Methods**: Direct WhatsApp (${business.whatsappUrl}), Phone (${business.phoneDisplay} / ${business.phoneE164}), and My Things delivery app. Pay **Cash on Delivery / Pickup (نقداً عند الاستلام)** or via **CliQ instant transfer in Jordan**. No online credit card required.
+- **Tawasi platters (تواصي)**: Traditional Jordanian/Arabian family-size rice & roasted meat/chicken platters (Kabsa, Mandi, Biryani, Zarb, Ouzi, Zurbian) cooked fresh to order — requires **24-hour advance pre-order** (available including Fridays).
+- **Subscription Policies**: Order today's meal **before 11:00 AM** Jordan time (orders after 11:00 AM schedule tomorrow; Fridays off). Subscriptions may be **paused or frozen** anytime with 24h WhatsApp notice; full cancellation/refund before first prepared meal.
 - **Price Range**: ${minPrice} – ${maxPrice} JOD for menu dishes; 50 – 110 JOD for 14-day and monthly meal plans.
 - **Categories (${categories.length})**: ${categories.map(c => `${c.name} (${c.name_ar})`).join(', ')}.
 - **Subscription Plans**:
@@ -285,15 +287,18 @@ Moe's PureBite prepares gluten-free everyday favorites (burgers, shawarma, wraps
 - [About Us & Celiac Safety](${SITE_URL}/about): Brand story, mission, vision, 4 safety standards, and JFDA license.
 - [Contact, Hours & Kitchen Location](${SITE_URL}/contact): Phone, WhatsApp, Instagram, Facebook, Google Maps pin, and delivery neighborhoods.
 - [Privacy, Ordering & Food Safety Policy](${SITE_URL}/privacy): Ordering terms, local browser storage notice, and celiac cross-contact commitment.
+- [Public API Documentation (v1)](${SITE_URL}/docs): REST endpoints (\`/api/v1/*\`), versioning policy, rate-limit headers, and RFC 9457 error model.
+- [Remote MCP Server Guide](${SITE_URL}/mcp): Model Context Protocol endpoint (\`/api/mcp\`), 5 tools, 2 resources, and client configuration.
 - [Complete Menu & Schedule Knowledge Base (Full)](${SITE_URL}/llms-full.txt): Exhaustive Arabic + English reference of all ${products.length} menu products, options, ingredients, and all 42 subscription meals.
 
 ## Machine-Readable APIs & Agent Protocols
 
-- [Live Menu JSON API](${SITE_URL}/api/menu): Real-time JSON feed of categories, products, prices, options, and availability.
-- [Static Menu Snapshot JSON](${SITE_URL}/api/menu.json): Static JSON mirror of the full menu.
-- [Live Subscriptions JSON API](${SITE_URL}/api/subscriptions): Plan pricing, 4-week schedule, and today's/tomorrow's Jordan-time daily meal window.
-- [OpenAPI 3.1 Specification](${SITE_URL}/openapi.json): OpenAPI schema for Custom GPT Actions and tool integrations.
+- [Live Menu JSON API (v1)](${SITE_URL}/api/v1/menu): Real-time JSON feed of categories, products, prices, options, and availability.
+- [Live Subscriptions JSON API (v1)](${SITE_URL}/api/v1/subscriptions): Plan pricing, 4-week schedule, and today's/tomorrow's Jordan-time daily meal window.
+- [OpenAPI 3.1 Specification](${SITE_URL}/openapi.json): OpenAPI schema with typed RFC 9457 ProblemDetails errors for Custom GPT Actions and tool integrations.
 - [Model Context Protocol (MCP) Endpoint](${SITE_URL}/api/mcp): Streamable HTTP JSON-RPC MCP server (\`search_menu\`, \`get_category_items\`, \`get_todays_subscription_meals\`, \`get_subscription_plans\`, \`get_restaurant_info\`).
+- [API Documentation Page](${SITE_URL}/docs): Human & agent reference with curl examples, versioning, and rate-limit policy.
+- [MCP Server Info Page](${SITE_URL}/mcp): Remote MCP capabilities and configuration guide.
 - [RFC 9727 API Catalog](${SITE_URL}/.well-known/api-catalog): Standardized API discovery catalog.
 - [MCP Server Card](${SITE_URL}/.well-known/mcp/server-card.json): Well-known MCP capabilities manifest.
 `;
@@ -495,7 +500,9 @@ function generateSitemapXml(catalog) {
     { loc: `${SITE_URL}/subscriptions`, changefreq: 'weekly', priority: '0.95', extra: `    <image:image>\n      <image:loc>${SITE_URL}/assets/images/subscription_hero.jpg</image:loc>\n      <image:title>Moe's PureBite Gluten-Free Meal Subscriptions</image:title>\n    </image:image>` },
     { loc: `${SITE_URL}/about`, changefreq: 'monthly', priority: '0.85', extra: `    <image:image>\n      <image:loc>${SITE_URL}/assets/images/jfda_cert.jpg</image:loc>\n      <image:title>JFDA Official Gluten-Free License Certificate</image:title>\n    </image:image>` },
     { loc: `${SITE_URL}/contact`, changefreq: 'monthly', priority: '0.85', extra: '' },
-    { loc: `${SITE_URL}/privacy`, changefreq: 'yearly', priority: '0.50', extra: '' }
+    { loc: `${SITE_URL}/privacy`, changefreq: 'yearly', priority: '0.50', extra: '' },
+    { loc: `${SITE_URL}/docs`, changefreq: 'monthly', priority: '0.70', extra: '' },
+    { loc: `${SITE_URL}/mcp`, changefreq: 'monthly', priority: '0.70', extra: '' }
   ];
 
   const entries = urls
@@ -518,96 +525,220 @@ ${entries}
 }
 
 function generateOpenApiJson() {
+  const rateLimitHeaders = {
+    'X-API-Version': {
+      description: 'Semantic API contract version',
+      schema: { type: 'string', example: '1.0' }
+    },
+    Deprecation: {
+      description: 'RFC 8594 deprecation status or date',
+      schema: { type: 'string', example: 'false' }
+    },
+    Sunset: {
+      description: 'RFC 8594 sunset date when an endpoint is scheduled for removal',
+      schema: { type: 'string', format: 'date-time' }
+    },
+    'RateLimit-Limit': {
+      description: 'Maximum requests allowed in the current 60s window',
+      schema: { type: 'integer', example: 120 }
+    },
+    'RateLimit-Remaining': {
+      description: 'Remaining requests in the current 60s window',
+      schema: { type: 'integer', example: 119 }
+    },
+    'RateLimit-Reset': {
+      description: 'Seconds until the rate-limit window resets',
+      schema: { type: 'integer', example: 60 }
+    }
+  };
+
+  const problemErrorResponses = {
+    '400': {
+      description: 'Invalid query parameter or malformed request (RFC 9457 Problem Details)',
+      headers: {
+        'X-API-Version': { $ref: '#/components/headers/X-API-Version' },
+        'RateLimit-Limit': { $ref: '#/components/headers/RateLimit-Limit' }
+      },
+      content: {
+        'application/problem+json': {
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+        }
+      }
+    },
+    '404': {
+      description: 'Resource or endpoint not found (RFC 9457 Problem Details)',
+      content: {
+        'application/problem+json': {
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+        }
+      }
+    },
+    '405': {
+      description: 'HTTP method not allowed (RFC 9457 Problem Details)',
+      content: {
+        'application/problem+json': {
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+        }
+      }
+    },
+    '429': {
+      description: 'Rate limit exceeded (RFC 9457 Problem Details)',
+      headers: {
+        'Retry-After': { schema: { type: 'integer', example: 60 } }
+      },
+      content: {
+        'application/problem+json': {
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+        }
+      }
+    },
+    '500': {
+      description: 'Internal server error (RFC 9457 Problem Details)',
+      content: {
+        'application/problem+json': {
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+        }
+      }
+    }
+  };
+
+  const menuOperation = {
+    operationId: 'getMenuV1',
+    summary: 'Get complete gluten-free menu, categories, prices, and kitchen info',
+    description:
+      'Returns all active menu categories and dishes with Arabic/English names, descriptions, JOD prices, options, modifiers, ingredients, availability, and restaurant contact details.',
+    parameters: [
+      {
+        name: 'category',
+        in: 'query',
+        required: false,
+        description:
+          'Optional category ID filter (burgers, sandwiches-quesadilla, chicken-boxes, daily-meals, salads, main-dishes, drinks-extras, or all)',
+        schema: { type: 'string' }
+      },
+      {
+        name: 'q',
+        in: 'query',
+        required: false,
+        description: 'Optional search keyword across Arabic and English dish names/descriptions',
+        schema: { type: 'string' }
+      }
+    ],
+    responses: {
+      '200': {
+        description: 'Structured menu JSON payload',
+        headers: {
+          'X-API-Version': { $ref: '#/components/headers/X-API-Version' },
+          'RateLimit-Limit': { $ref: '#/components/headers/RateLimit-Limit' },
+          'RateLimit-Remaining': { $ref: '#/components/headers/RateLimit-Remaining' },
+          'RateLimit-Reset': { $ref: '#/components/headers/RateLimit-Reset' }
+        },
+        content: {
+          'application/json': {
+            schema: { type: 'object' }
+          }
+        }
+      },
+      ...problemErrorResponses
+    }
+  };
+
+  const subsOperation = {
+    operationId: 'getSubscriptionsV1',
+    summary: 'Get gluten-free meal subscription plans, prices, and 4-week rotating schedule',
+    description:
+      "Returns 14-day and monthly subscription prices, 4-week rotating schedule (Saturday–Thursday), meal library descriptions, delivery zone, and today's/tomorrow's Jordan-time daily meal window.",
+    responses: {
+      '200': {
+        description: 'Structured subscription plans & schedule JSON payload',
+        headers: {
+          'X-API-Version': { $ref: '#/components/headers/X-API-Version' },
+          'RateLimit-Limit': { $ref: '#/components/headers/RateLimit-Limit' },
+          'RateLimit-Remaining': { $ref: '#/components/headers/RateLimit-Remaining' },
+          'RateLimit-Reset': { $ref: '#/components/headers/RateLimit-Reset' }
+        },
+        content: {
+          'application/json': {
+            schema: { type: 'object' }
+          }
+        }
+      },
+      ...problemErrorResponses
+    }
+  };
+
+  const mcpOperation = {
+    operationId: 'mcpEndpointV1',
+    summary: 'Model Context Protocol (MCP) Streamable HTTP JSON-RPC endpoint',
+    description:
+      'Supports MCP JSON-RPC 2.0 methods: initialize, tools/list, tools/call, resources/list, resources/read.',
+    requestBody: {
+      required: true,
+      content: {
+        'application/json': {
+          schema: { type: 'object' }
+        }
+      }
+    },
+    responses: {
+      '200': {
+        description: 'JSON-RPC 2.0 MCP response',
+        headers: {
+          'X-API-Version': { $ref: '#/components/headers/X-API-Version' },
+          'RateLimit-Limit': { $ref: '#/components/headers/RateLimit-Limit' }
+        },
+        content: {
+          'application/json': {
+            schema: { type: 'object' }
+          }
+        }
+      },
+      ...problemErrorResponses
+    }
+  };
+
   return JSON.stringify(
     {
       openapi: '3.1.0',
       info: {
         title: "Moe's PureBite Public Menu & Subscriptions API",
-        version: '2.0.0',
+        version: '1.0.0',
         description:
-          "Read-only AI-ready API for Moe's PureBite — Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman. Provides live menu items, prices in JOD, options, ingredients, JFDA accreditation details, working hours, and 4-week meal subscription schedules.",
+          "Read-only, zero-authentication v1 API for Moe's PureBite — Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman. Versioning policy: URL-path versioning (/api/v1/*) with X-API-Version: 1.0 response headers and at least 90 days notice via RFC 8594 Deprecation/Sunset headers before breaking changes.",
         contact: {
-          name: "Moe's PureBite",
-          url: `${SITE_URL}/contact`
+          name: "Moe's PureBite API Support",
+          url: `${SITE_URL}/docs`
         }
       },
-      servers: [{ url: SITE_URL, description: 'Production' }],
+      externalDocs: {
+        description: 'Public API & MCP Documentation',
+        url: `${SITE_URL}/docs`
+      },
+      servers: [
+        { url: `${SITE_URL}/api/v1`, description: 'Production API v1 (recommended)' },
+        { url: SITE_URL, description: 'Root host' }
+      ],
       paths: {
-        '/api/menu': {
-          get: {
-            operationId: 'getMenu',
-            summary: 'Get complete gluten-free menu, categories, prices, and kitchen info',
-            description:
-              'Returns all active menu categories and dishes with Arabic/English names, descriptions, JOD prices, options, modifiers, ingredients, availability, and restaurant contact details.',
-            parameters: [
-              {
-                name: 'category',
-                in: 'query',
-                required: false,
-                description: 'Optional category ID filter (e.g., burgers, sandwiches-quesadilla, chicken-boxes, daily-meals, salads, main-dishes, drinks-extras)',
-                schema: { type: 'string' }
-              },
-              {
-                name: 'q',
-                in: 'query',
-                required: false,
-                description: 'Optional search keyword across Arabic and English dish names/descriptions',
-                schema: { type: 'string' }
-              }
-            ],
-            responses: {
-              '200': {
-                description: 'Structured menu JSON payload',
-                content: {
-                  'application/json': {
-                    schema: { type: 'object' }
-                  }
-                }
-              }
-            }
-          }
-        },
-        '/api/subscriptions': {
-          get: {
-            operationId: 'getSubscriptions',
-            summary: 'Get gluten-free meal subscription plans, prices, and 4-week rotating schedule',
-            description:
-              "Returns 14-day and monthly subscription prices, 4-week rotating schedule (Saturday–Thursday), meal library descriptions, delivery zone, and today's/tomorrow's Jordan-time daily meal window.",
-            responses: {
-              '200': {
-                description: 'Structured subscription plans & schedule JSON payload',
-                content: {
-                  'application/json': {
-                    schema: { type: 'object' }
-                  }
-                }
-              }
-            }
-          }
-        },
-        '/api/mcp': {
-          post: {
-            operationId: 'mcpEndpoint',
-            summary: 'Model Context Protocol (MCP) Streamable HTTP JSON-RPC endpoint',
-            description:
-              'Supports MCP JSON-RPC 2.0 methods: initialize, tools/list, tools/call, resources/list, resources/read.',
-            requestBody: {
-              required: true,
-              content: {
-                'application/json': {
-                  schema: { type: 'object' }
-                }
-              }
-            },
-            responses: {
-              '200': {
-                description: 'JSON-RPC 2.0 MCP response',
-                content: {
-                  'application/json': {
-                    schema: { type: 'object' }
-                  }
-                }
-              }
+        '/api/v1/menu': { get: menuOperation },
+        '/api/v1/subscriptions': { get: subsOperation },
+        '/api/v1/mcp': { post: mcpOperation },
+        '/api/menu': { get: { ...menuOperation, operationId: 'getMenu' } },
+        '/api/subscriptions': { get: { ...subsOperation, operationId: 'getSubscriptions' } },
+        '/api/mcp': { post: { ...mcpOperation, operationId: 'mcpEndpoint' } }
+      },
+      components: {
+        headers: rateLimitHeaders,
+        schemas: {
+          ProblemDetails: {
+            type: 'object',
+            required: ['type', 'title', 'status', 'code', 'detail'],
+            properties: {
+              type: { type: 'string', format: 'uri', example: `${SITE_URL}/docs#errors` },
+              title: { type: 'string', example: 'API Endpoint Not Found' },
+              status: { type: 'integer', example: 404 },
+              code: { type: 'string', example: 'endpoint_not_found' },
+              detail: { type: 'string', example: 'No API endpoint exists at /api/v1/unknown.' },
+              resolution: { type: 'string', example: `See ${SITE_URL}/docs and ${SITE_URL}/openapi.json.` }
             }
           }
         }
@@ -647,12 +778,26 @@ function generateMcpServerCard() {
     {
       $schema: 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.json',
       name: 'com.moespurebite/kitchen-mcp',
-      title: "Moe's PureBite Gluten-Free Kitchen MCP",
+      title: "Moe's PureBite MCP",
       description:
-        "Read-only MCP server for Moe's PureBite (Amman, Jordan): search 100% gluten-free menu items, check today's/tomorrow's rotating daily meal, inspect subscription plans, and verify hours/location.",
-      version: '2.0.0',
+        "100% gluten-free menu search, JOD prices, daily meal schedule & kitchen info for Amman, Jordan.",
+      version: '1.0.0',
       websiteUrl: SITE_URL,
-      documentationUrl: `${SITE_URL}/llms.txt`,
+      documentationUrl: `${SITE_URL}/mcp`,
+      serverUrl: `${SITE_URL}/api/mcp`,
+      remotes: [
+        {
+          type: 'streamable-http',
+          url: `${SITE_URL}/api/mcp`
+        }
+      ],
+      icons: [
+        {
+          src: `${SITE_URL}/assets/images/logo_new.jpg`,
+          mimeType: 'image/jpeg',
+          sizes: ['512x512']
+        }
+      ],
       transport: {
         type: 'streamable-http',
         endpoint: `${SITE_URL}/api/mcp`
@@ -681,6 +826,8 @@ function generateApiCatalog() {
             { href: `${SITE_URL}/openapi.json`, type: 'application/openapi+json' }
           ],
           'service-doc': [
+            { href: `${SITE_URL}/docs`, type: 'text/html' },
+            { href: `${SITE_URL}/mcp`, type: 'text/html' },
             { href: `${SITE_URL}/llms.txt`, type: 'text/plain' },
             { href: `${SITE_URL}/llms-full.txt`, type: 'text/plain' }
           ],
@@ -689,9 +836,9 @@ function generateApiCatalog() {
             { href: `${SITE_URL}/.well-known/ai-plugin.json`, type: 'application/json' }
           ],
           item: [
-            { href: `${SITE_URL}/api/menu`, type: 'application/json' },
-            { href: `${SITE_URL}/api/subscriptions`, type: 'application/json' },
-            { href: `${SITE_URL}/api/mcp`, type: 'application/json' }
+            { href: `${SITE_URL}/api/v1/menu`, type: 'application/json' },
+            { href: `${SITE_URL}/api/v1/subscriptions`, type: 'application/json' },
+            { href: `${SITE_URL}/api/v1/mcp`, type: 'application/json' }
           ]
         }
       ]
@@ -706,6 +853,8 @@ function generateAiCatalogJson() {
     {
       name: "Moe's PureBite",
       url: SITE_URL,
+      docs_url: `${SITE_URL}/docs`,
+      mcp_docs_url: `${SITE_URL}/mcp`,
       llms_txt: `${SITE_URL}/llms.txt`,
       llms_full_txt: `${SITE_URL}/llms-full.txt`,
       openapi: `${SITE_URL}/openapi.json`,
@@ -713,6 +862,9 @@ function generateAiCatalogJson() {
       mcp_server_card: `${SITE_URL}/.well-known/mcp/server-card.json`,
       api_catalog: `${SITE_URL}/.well-known/api-catalog`,
       endpoints: {
+        menu_v1: `${SITE_URL}/api/v1/menu`,
+        subscriptions_v1: `${SITE_URL}/api/v1/subscriptions`,
+        mcp_v1: `${SITE_URL}/api/v1/mcp`,
         menu: `${SITE_URL}/api/menu`,
         menu_static: `${SITE_URL}/api/menu.json`,
         subscriptions: `${SITE_URL}/api/subscriptions`,
@@ -746,16 +898,26 @@ function buildSsrHomeSnapshot(catalog) {
   return `<article id="ssr-fallback-content" class="seo-ssr-snapshot" style="max-width:960px;margin:24px auto;padding:24px;background:#fff;border-radius:16px;border:1px solid #E8E0D2;color:#14241C;line-height:1.7;">
   <header>
     <p style="font-weight:800;color:#E99A16;font-size:0.85rem;">100% DEDICATED GLUTEN-FREE CLOUD KITCHEN • مطبخ خالٍ ١٠٠٪ من الجلوتين</p>
-    <h1>Moe's PureBite — أول مطبخ خالٍ من الغلوتين وآمن لمرضى السيلياك في الأردن</h1>
-    <p>مطبخ <strong>Moe's PureBite</strong> في مرج الحمام، عمّان (مقابل فندق قرية العنب) هو مطبخ سحابي متخصص بنسبة 100% بتحضير الطعام الخالي من الغلوتين بدون أي تلوث تبادلي، ومرخص رسمياً من المؤسسة العامة للغذاء والدواء الأردنية (JFDA). نقدم خدمة التوصيل والاستلام فقط مع خصم دائم 10% لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية.</p>
+    <h1>Moe's PureBite — gluten-free food, burgers, shawarma &amp; meal subscriptions in Amman, Jordan</h1>
+    <p>مطبخ <strong>Moe's PureBite</strong> في مرج الحمام، عمّان (مقابل فندق قرية العنب) هو أول مطبخ سحابي متخصص بنسبة 100% بتحضير الطعام الخالي من الغلوتين (gluten-free food) وآمن لمرضى السيلياك بدون أي تلوث تبادلي، ومرخص رسمياً من المؤسسة العامة للغذاء والدواء الأردنية (JFDA). نقدم gluten-free burgers و gluten-free shawarma و gluten-free meal subscriptions و gluten-free tawasi بنظام التوصيل والاستلام فقط مع خصم دائم 10% لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية.</p>
     <nav aria-label="Quick navigation" style="display:flex;flex-wrap:wrap;gap:12px;margin:14px 0;">
       <a href="/menu" style="font-weight:700;color:#063B29;text-decoration:underline;">المنيو الكامل (${products.length} صنف) | Full Menu</a>
       <a href="/subscriptions" style="font-weight:700;color:#063B29;text-decoration:underline;">منيو الاشتراكات الشهري | Meal Subscriptions</a>
       <a href="/about" style="font-weight:700;color:#063B29;text-decoration:underline;">من نحن واعتماد الغذاء والدواء | About Us</a>
-      <a href="/contact" style="font-weight:700;color:#063B29;text-decoration:underline;">الموقع والتواصل | Contact & Location</a>
-      <a href="/privacy" style="font-weight:700;color:#063B29;text-decoration:underline;">الخصوصية وسلامة الغذاء | Privacy & Safety</a>
+      <a href="/contact" style="font-weight:700;color:#063B29;text-decoration:underline;">الموقع والتواصل | Contact &amp; Location</a>
+      <a href="/privacy" style="font-weight:700;color:#063B29;text-decoration:underline;">الخصوصية وسلامة الغذاء | Privacy &amp; Safety</a>
+      <a href="/docs" style="font-weight:700;color:#063B29;text-decoration:underline;">API Docs</a>
+      <a href="/mcp" style="font-weight:700;color:#063B29;text-decoration:underline;">MCP Server</a>
     </nav>
   </header>
+  <section aria-label="Ordering Payments and Policies">
+    <h2>الدفع، التواصي وسياسة الاشتراكات | Payments, Tawasi &amp; Subscription Policies</h2>
+    <ul>
+      <li><strong>Payment Methods (طرق الدفع):</strong> Cash on Delivery or Pickup (الدفع نقداً عند الاستلام) and CliQ instant transfer in Jordan. No credit card is required online; orders confirm directly via WhatsApp (<a href="${escHtml(business.whatsappUrl)}">${escHtml(business.phoneDisplay)}</a>) or the My Things app.</li>
+      <li><strong>What is Tawasi (ما هي وجبات التواصي؟):</strong> Traditional Jordanian and Arabic family-size celebratory platters (Kabsa, Mandi, Biryani, Zarb, Ouzi, Zurbian, Qidreh, Kofta) prepared fresh to order with <strong>24-hour advance pre-order</strong>, available Saturday through Friday.</li>
+      <li><strong>Subscription Policies (سياسة الاشتراكات):</strong> Orders before 11:00 AM (Amman time) deliver the same day; orders after 11:00 AM schedule the next operating day (Friday off). Subscribers can <strong>pause, freeze, or reschedule</strong> meals anytime with 24-hour notice via WhatsApp, or cancel before the first prepared meal.</li>
+    </ul>
+  </section>
   <section aria-label="Menu overview">
     <h2>قائمة الطعام الخالية من الغلوتين (${products.length} طبق) | Gluten-Free Menu</h2>
     ${catsHtml}
@@ -763,14 +925,29 @@ function buildSsrHomeSnapshot(catalog) {
   <section aria-label="Subscriptions overview">
     <h2>باقات الاشتراكات الخالية من الغلوتين | Gluten-Free Meal Plans</h2>
     <ul>
-      <li>اشتراك 14 يوم (5 وجبات أسبوعياً - 10 وجبات): ${subscriptions.pricing['14_days']?.['5_meals'] || '50'} دينار أردني</li>
-      <li>اشتراك 14 يوم (6 وجبات أسبوعياً - 12 وجبة): ${subscriptions.pricing['14_days']?.['6_meals'] || '60'} دينار أردني</li>
-      <li>اشتراك شهري (5 وجبات أسبوعياً - 20 وجبة): ${subscriptions.pricing.monthly?.['5_meals'] || '95'} دينار أردني</li>
-      <li>اشتراك شهري (6 وجبات أسبوعياً - 24 وجبة): ${subscriptions.pricing.monthly?.['6_meals'] || '110'} دينار أردني</li>
+      <li>اشتراك 14 يوم (5 وجبات أسبوعياً - 10 وجبات): ${subscriptions.pricing['14_days']?.['5_meals'] || '50'} دينار أردني (${subscriptions.pricing['14_days']?.['5_meals'] || '50'} JOD)</li>
+      <li>اشتراك 14 يوم (6 وجبات أسبوعياً - 12 وجبة): ${subscriptions.pricing['14_days']?.['6_meals'] || '60'} دينار أردني (${subscriptions.pricing['14_days']?.['6_meals'] || '60'} JOD)</li>
+      <li>اشتراك شهري (5 وجبات أسبوعياً - 20 وجبة): ${subscriptions.pricing.monthly?.['5_meals'] || '95'} دينار أردني (${subscriptions.pricing.monthly?.['5_meals'] || '95'} JOD)</li>
+      <li>اشتراك شهري (6 وجبات أسبوعياً - 24 وجبة): ${subscriptions.pricing.monthly?.['6_meals'] || '110'} دينار أردني (${subscriptions.pricing.monthly?.['6_meals'] || '110'} JOD)</li>
     </ul>
   </section>
+  <section aria-label="Frequently Asked Questions">
+    <h2>الأسئلة الشائعة | Frequently Asked Questions</h2>
+    <dl>
+      <dt>Is Moe's PureBite 100% gluten-free and safe for celiac disease?</dt>
+      <dd>Yes. Moe's PureBite is a 100% dedicated gluten-free cloud kitchen in Amman, Jordan, officially licensed by the Jordan Food &amp; Drug Administration (JFDA) with strict cross-contamination prevention protocols and dedicated equipment.</dd>
+      <dt>Where is Moe's PureBite located and do you have dine-in?</dt>
+      <dd>We are located in Marj Al-Hamam, opposite Grape Village Hotel, Amman, Jordan. We operate strictly as a cloud kitchen offering delivery (within ~10 km radius and via My Things app) and kitchen pickup, with no dine-in seating.</dd>
+      <dt>What are the operating hours and how do Friday orders work?</dt>
+      <dd>Operating hours are Saturday to Thursday from 12:00 PM to 9:00 PM (Jordan Time). Fridays are dedicated exclusively to advance Tawasi pre-orders booked at least 24 hours in advance.</dd>
+      <dt>How much do the gluten-free meal subscriptions cost?</dt>
+      <dd>Meal subscriptions start at 50 JOD (14 days, 5 meals/week = 10 meals), 60 JOD (14 days, 6 meals/week = 12 meals), 95 JOD (Monthly, 5 meals/week = 20 meals), and 110 JOD (Monthly, 6 meals/week = 24 meals).</dd>
+      <dt>Is there a discount for Celiac Care Providers Society members?</dt>
+      <dd>Yes, members of the Celiac Care Providers Society - Jordan receive a permanent 10% discount.</dd>
+    </dl>
+  </section>
   <section aria-label="Location and Hours">
-    <h2>الموقع وساعات العمل | Location & Operating Hours</h2>
+    <h2>الموقع وساعات العمل | Location &amp; Operating Hours</h2>
     <address style="font-style:normal;">
       <p>${escHtml(business.address.streetAddress_ar)} — ${escHtml(business.address.streetAddress)}, Amman, Jordan</p>
       <p>الهاتف وواتساب: <a href="tel:${escHtml(business.phoneE164)}" dir="ltr">${escHtml(business.phoneDisplay)}</a> | <a href="${escHtml(business.whatsappUrl)}">WhatsApp</a></p>
@@ -972,6 +1149,8 @@ function buildSharedShellHtml({
         <a href="/about">About Us</a>
         <a href="/contact">Contact & Location</a>
         <a href="/privacy">Privacy & Safety Policy</a>
+        <a href="/docs">API Docs</a>
+        <a href="/mcp">MCP Server</a>
         <a href="/llms.txt">LLMs.txt</a>
       </div>
       <p>© ${new Date().getFullYear()} ${escHtml(business.restaurantName)} — 100% Dedicated Gluten-Free Cloud Kitchen, Amman, Jordan.</p>
@@ -1233,6 +1412,176 @@ function generateContactPageHtml(catalog) {
   });
 }
 
+function generateDocsPageHtml(catalog) {
+  const { business } = catalog;
+  const bodyContent = `
+    <section class="seo-hero-banner">
+      <span class="seo-hero-badge">DEVELOPER &amp; AGENT API • v1.0</span>
+      <h1>Moe's PureBite API Documentation &amp; Integration Guide</h1>
+      <p>Zero-authentication, read-only public REST JSON and Model Context Protocol (MCP) endpoints for querying Moe's PureBite 100% gluten-free menu, prices (JOD), and 4-week meal subscriptions in Amman, Jordan.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;">
+        <a href="/api/v1/menu" class="seo-cta-btn" style="background:#E99A16;color:#063B29;">Try Live Sandbox: GET /api/v1/menu</a>
+        <a href="/openapi.json" class="seo-cta-btn">OpenAPI 3.1 Spec</a>
+        <a href="/mcp" class="seo-cta-btn wa">MCP Server Docs</a>
+      </div>
+    </section>
+
+    <div class="seo-grid-2">
+      <section class="seo-card">
+        <h2>Base URL, Authentication &amp; Versioning</h2>
+        <ul>
+          <li><strong>Base URL:</strong> <code>${SITE_URL}/api/v1</code> (unversioned aliases also at <code>/api/menu</code>, <code>/api/subscriptions</code>)</li>
+          <li><strong>Authentication:</strong> None required (zero-auth public read-only catalog API)</li>
+          <li><strong>Versioning Policy:</strong> Path-based versioning (<code>/api/v1/*</code>) with <code>X-API-Version: 1.0</code> response headers.</li>
+          <li><strong>Deprecation Policy:</strong> Future breaking changes emit RFC 8594 <code>Deprecation</code> and <code>Sunset</code> headers at least 90 days before retirement.</li>
+        </ul>
+      </section>
+
+      <section class="seo-card">
+        <h2>Rate Limiting &amp; RFC 9457 Errors</h2>
+        <ul>
+          <li><strong>Rate Limits:</strong> Public limit of <code>120</code> requests per <code>60s</code> window per IP. Standard headers returned on every response: <code>RateLimit-Limit: 120</code>, <code>RateLimit-Remaining</code>, <code>RateLimit-Reset</code> (plus <code>Retry-After</code> on HTTP <code>429</code>).</li>
+          <li><strong>Typed Error Model:</strong> All <code>400</code>, <code>404</code>, <code>405</code>, and <code>500</code> responses use <code>Content-Type: application/problem+json</code> (RFC 9457) with <code>type</code>, <code>title</code>, <code>status</code>, <code>code</code>, <code>detail</code>, and <code>resolution</code> fields.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="seo-card" id="endpoints">
+      <h2>Endpoints &amp; Live Examples</h2>
+      <h3>1. GET /api/v1/menu</h3>
+      <p>Supports optional <code>?category=burgers</code> and <code>?q=zinger</code> query parameters. Invalid categories return <code>400 application/problem+json</code>.</p>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">curl -s "${SITE_URL}/api/v1/menu?category=burgers"</pre>
+
+      <h3 style="margin-top:16px;">2. GET /api/v1/subscriptions</h3>
+      <p>Returns 14-day (50/60 JOD) &amp; monthly (95/110 JOD) packages, 4-week schedule, and live Jordan-time cutoff window.</p>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">curl -s "${SITE_URL}/api/v1/subscriptions"</pre>
+
+      <h3 style="margin-top:16px;">3. POST /api/v1/mcp (Streamable HTTP JSON-RPC 2.0)</h3>
+      <p>Remote Model Context Protocol server exposing 5 tools and 2 resources.</p>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">curl -s -X POST "${SITE_URL}/api/v1/mcp" -H "Content-Type: application/json" -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</pre>
+    </section>
+
+    <section class="seo-card" id="errors">
+      <h2>RFC 9457 Error Example (404 / 400)</h2>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">{
+  "type": "${SITE_URL}/docs#errors",
+  "title": "API Endpoint Not Found",
+  "status": 404,
+  "code": "endpoint_not_found",
+  "detail": "No API endpoint exists at /api/v1/unknown.",
+  "resolution": "Use GET /api/v1/menu, GET /api/v1/subscriptions, or POST /api/v1/mcp."
+}</pre>
+      <p style="margin-top:10px;color:#627267;">API inquiries: <a href="${escHtml(business.whatsappUrl)}">${escHtml(business.phoneDisplay)}</a> | <a href="/llms.txt">llms.txt</a> | <a href="/.well-known/api-catalog">.well-known/api-catalog</a></p>
+    </section>
+  `;
+
+  return buildSharedShellHtml({
+    title: "API Documentation | Moe's PureBite Gluten-Free Menu & Subscriptions API (v1)",
+    description:
+      "Public developer & AI agent API documentation for Moe's PureBite in Amman, Jordan. Zero-auth GET /api/v1/menu, GET /api/v1/subscriptions, MCP endpoint, RFC 9457 ProblemDetails errors, and OpenAPI 3.1 spec.",
+    keywords:
+      "Moe's PureBite API, gluten free menu API, Jordan restaurant OpenAPI, RFC 9457 problem+json API docs",
+    canonicalPath: '/docs',
+    jsonLdGraph: [
+      {
+        '@type': 'TechArticle',
+        '@id': `${SITE_URL}/docs#article`,
+        url: `${SITE_URL}/docs`,
+        headline: "Moe's PureBite Public API Documentation (v1)",
+        about: { '@id': `${SITE_URL}/#restaurant` }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'API Docs', item: `${SITE_URL}/docs` }
+        ]
+      }
+    ],
+    activeNav: 'docs',
+    bodyContent,
+    catalog
+  });
+}
+
+function generateMcpPageHtml(catalog) {
+  const bodyContent = `
+    <section class="seo-hero-banner">
+      <span class="seo-hero-badge">MODEL CONTEXT PROTOCOL (MCP) • STREAMABLE HTTP</span>
+      <h1>Moe's PureBite MCP Server (<code>/api/mcp</code>)</h1>
+      <p>Connect Claude, ChatGPT, Cursor, or custom AI agents directly to Moe's PureBite live 100% gluten-free menu, daily rotating subscription schedule, and kitchen information with zero authentication.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;">
+        <a href="/api/mcp" class="seo-cta-btn" style="background:#E99A16;color:#063B29;">Inspect Live Server Metadata</a>
+        <a href="/.well-known/mcp/server-card.json" class="seo-cta-btn">MCP Server Card JSON</a>
+        <a href="/docs" class="seo-cta-btn wa">REST API v1 Docs</a>
+      </div>
+    </section>
+
+    <section class="seo-card">
+      <h2>Client Configuration (Streamable HTTP)</h2>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">{
+  "mcpServers": {
+    "moes-purebite": {
+      "type": "streamable-http",
+      "url": "${SITE_URL}/api/mcp"
+    }
+  }
+}</pre>
+    </section>
+
+    <div class="seo-grid-2">
+      <section class="seo-card">
+        <h2>Available MCP Tools (5)</h2>
+        <ul>
+          <li><code>search_menu</code> — Search Arabic/English menu items by query, category, max price (JOD), or 24h Tawasi pre-order flag.</li>
+          <li><code>get_category_items</code> — List all items in any menu category.</li>
+          <li><code>get_todays_subscription_meals</code> — Returns today's or tomorrow's meals automatically using Jordan 11:00 AM cutoff rules.</li>
+          <li><code>get_subscription_plans</code> — Get 14-day &amp; monthly JOD pricing and 4-week rotation schedule.</li>
+          <li><code>get_restaurant_info</code> — Address, hours, WhatsApp, JFDA license, and 10% Celiac discount.</li>
+        </ul>
+      </section>
+
+      <section class="seo-card">
+        <h2>Available MCP Resources (2)</h2>
+        <ul>
+          <li><code>purebite://menu</code> — Complete live JSON menu catalog (<code>application/json</code>).</li>
+          <li><code>purebite://subscriptions</code> — Complete subscription packages &amp; 4-week schedule (<code>application/json</code>).</li>
+        </ul>
+      </section>
+    </div>
+  `;
+
+  return buildSharedShellHtml({
+    title: "MCP Server | Moe's PureBite Model Context Protocol Endpoint",
+    description:
+      "Connect AI assistants via Streamable HTTP MCP to Moe's PureBite (/api/mcp). Query 100% gluten-free menu dishes, prices, and rotating daily meals in Amman, Jordan.",
+    keywords:
+      "Moe's PureBite MCP server, Model Context Protocol restaurant, gluten free food MCP endpoint",
+    canonicalPath: '/mcp',
+    jsonLdGraph: [
+      {
+        '@type': 'WebApplication',
+        '@id': `${SITE_URL}/mcp#app`,
+        name: "Moe's PureBite MCP Server",
+        url: `${SITE_URL}/api/mcp`,
+        applicationCategory: 'DeveloperApplication',
+        operatingSystem: 'Any',
+        provider: { '@id': `${SITE_URL}/#restaurant` }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'MCP Server', item: `${SITE_URL}/mcp` }
+        ]
+      }
+    ],
+    activeNav: 'mcp',
+    bodyContent,
+    catalog
+  });
+}
+
 function generatePrivacyPageHtml(catalog) {
   const { business } = catalog;
   const bodyContent = `
@@ -1310,6 +1659,11 @@ async function run() {
     fs.writeFile(path.join(ROOT, 'robots.txt'), generateRobotsTxt(), 'utf8'),
     fs.writeFile(path.join(ROOT, 'sitemap.xml'), generateSitemapXml(catalog), 'utf8'),
     fs.writeFile(path.join(ROOT, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY, 'utf8'),
+    fs.writeFile(
+      path.join(ROOT, 'BingSiteAuth.xml'),
+      '<?xml version="1.0"?>\n<users>\n\t<user>A5B49598E9CA2256E07FFDBEF01A56ED</user>\n</users>\n',
+      'utf8'
+    ),
     fs.writeFile(path.join(ROOT, 'llms.txt'), generateLlmsTxt(catalog), 'utf8'),
     fs.writeFile(path.join(ROOT, 'llms-full.txt'), generateLlmsFullTxt(catalog), 'utf8'),
     fs.writeFile(path.join(ROOT, 'openapi.json'), generateOpenApiJson(), 'utf8'),
@@ -1369,13 +1723,16 @@ async function run() {
     fs.writeFile(path.join(ROOT, 'menu.html'), generateMenuPageHtml(catalog), 'utf8'),
     fs.writeFile(path.join(ROOT, 'about.html'), generateAboutPageHtml(catalog), 'utf8'),
     fs.writeFile(path.join(ROOT, 'contact.html'), generateContactPageHtml(catalog), 'utf8'),
-    fs.writeFile(path.join(ROOT, 'privacy.html'), generatePrivacyPageHtml(catalog), 'utf8')
+    fs.writeFile(path.join(ROOT, 'privacy.html'), generatePrivacyPageHtml(catalog), 'utf8'),
+    fs.writeFile(path.join(ROOT, 'docs.html'), generateDocsPageHtml(catalog), 'utf8'),
+    fs.writeFile(path.join(ROOT, 'mcp.html'), generateMcpPageHtml(catalog), 'utf8')
   ]);
 
   // 3. Update index.html & subscriptions.html SEO + SSR blocks if markers exist
   const indexPath = path.join(ROOT, 'index.html');
   let indexHtml = await fs.readFile(indexPath, 'utf8');
   const homeHeadSeo = `  <link rel="canonical" href="${SITE_URL}/" />
+  <meta name="msvalidate.01" content="A5B49598E9CA2256E07FFDBEF01A56ED" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="geo.region" content="JO-AM" />
   <meta name="geo.placename" content="Marj Al-Hamam, Amman, Jordan" />

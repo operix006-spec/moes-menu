@@ -1,11 +1,27 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.json",
   "name": "com.moespurebite/kitchen-mcp",
-  "title": "Moe's PureBite Gluten-Free Kitchen MCP",
-  "description": "Read-only MCP server for Moe's PureBite (Amman, Jordan): search 100% gluten-free menu items, check today's/tomorrow's rotating daily meal, inspect subscription plans, and verify hours/location.",
-  "version": "2.0.0",
+  "title": "Moe's PureBite MCP",
+  "description": "100% gluten-free menu search, JOD prices, daily meal schedule & kitchen info for Amman, Jordan.",
+  "version": "1.0.0",
   "websiteUrl": "https://www.moespurebite.com",
-  "documentationUrl": "https://www.moespurebite.com/llms.txt",
+  "documentationUrl": "https://www.moespurebite.com/mcp",
+  "serverUrl": "https://www.moespurebite.com/api/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.moespurebite.com/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://www.moespurebite.com/assets/images/logo_new.jpg",
+      "mimeType": "image/jpeg",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "transport": {
     "type": "streamable-http",
     "endpoint": "https://www.moespurebite.com/api/mcp"

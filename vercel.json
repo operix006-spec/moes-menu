@@ -22,8 +22,19 @@
     { "source": "/about", "destination": "/about.html" },
     { "source": "/contact", "destination": "/contact.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/docs", "destination": "/docs.html" },
+    { "source": "/mcp", "destination": "/mcp.html" },
+    { "source": "/api/v1/menu", "destination": "/api/menu" },
+    { "source": "/api/v1/menu.json", "destination": "/api/menu" },
+    { "source": "/api/v1/subscriptions", "destination": "/api/subscriptions" },
+    { "source": "/api/v1/subscriptions.json", "destination": "/api/subscriptions" },
+    { "source": "/api/v1/mcp", "destination": "/api/mcp" },
     { "source": "/api/menu.json", "destination": "/api/menu" },
-    { "source": "/api/subscriptions.json", "destination": "/api/subscriptions" }
+    { "source": "/api/subscriptions.json", "destination": "/api/subscriptions" },
+    {
+      "source": "/api/((?!menu$|menu\\.json$|subscriptions$|subscriptions\\.json$|mcp$|markdown$|not-found$|v1/menu$|v1/menu\\.json$|v1/subscriptions$|v1/subscriptions\\.json$|v1/mcp$).+)",
+      "destination": "/api/not-found"
+    }
   ],
   "headers": [
     {
@@ -40,7 +51,7 @@
       ]
     },
     {
-      "source": "/(menu|subscriptions|about|contact|privacy)",
+      "source": "/(menu|subscriptions|about|contact|privacy|docs|mcp)",
       "headers": [
         { "key": "Vary", "value": "Accept" }
       ]

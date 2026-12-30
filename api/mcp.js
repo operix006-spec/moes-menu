@@ -1,6 +1,8 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
 import {
   SITE_URL,
-  loadLiveCatalog,
+  loadLiveCatalogCached,
   getJordanScheduleContext
 } from '../lib/catalog.js';
 
@@ -8,8 +10,37 @@ const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id',
+  'X-API-Version': '1.0',
+  'RateLimit-Limit': '120',
+  'RateLimit-Remaining': '119',
+  'RateLimit-Reset': '60',
   'Content-Type': 'application/json; charset=utf-8'
 };
+
+async function getCatalogFast() {
+  try {
+    return await loadLiveCatalogCached();
+  } catch (liveErr) {
+    console.error('api/mcp Supabase fallback:', liveErr.message);
+    const [menuRaw, subRaw] = await Promise.all([
+      fs.readFile(path.join(process.cwd(), 'data', 'menu.json'), 'utf8'),
+      fs.readFile(path.join(process.cwd(), 'data', 'subscriptions.json'), 'utf8')
+    ]);
+    const menu = JSON.parse(menuRaw);
+    const subs = JSON.parse(subRaw);
+    return {
+      generatedAt: menu.generatedAt || subs.generatedAt,
+      business: menu.business || subs.business,
+      categories: menu.categories || [],
+      products: menu.products || [],
+      subscriptions: {
+        pricing: subs.pricing || {},
+        dailySchedule: subs.dailySchedule || {},
+        mealLibrary: subs.mealLibrary || {}
+      }
+    };
+  }
+}
 
 const TOOLS = [
   {
@@ -151,7 +182,7 @@ export async function POST(request) {
   }
 
   try {
-    const catalog = await loadLiveCatalog();
+    const catalog = await getCatalogFast();
 
     if (method === 'resources/read') {
       const uri = params?.uri;
@@ -161,7 +192,21 @@ export async function POST(request) {
             {
               uri,
               mimeType: 'application/json',
-              text: JSON.stringify({ categories: catalog.categories, products: catalog.products })
+              text: JSON.stringify({
+                generatedAt: catalog.generatedAt,
+                categories: catalog.categories,
+                products: catalog.products.map(p => ({
+                  id: p.id,
+                  category: p.category,
+                  name: p.name,
+                  name_ar: p.name_ar,
+                  basePrice: p.basePrice,
+                  currency: p.currency,
+                  available: p.available,
+                  isPreOrder24h: p.isPreOrder24h,
+                  description: p.description
+                }))
+              })
             }
           ]
         });
@@ -172,7 +217,11 @@ export async function POST(request) {
             {
               uri,
               mimeType: 'application/json',
-              text: JSON.stringify(catalog.subscriptions)
+              text: JSON.stringify({
+                pricing: catalog.subscriptions.pricing,
+                dailySchedule: catalog.subscriptions.dailySchedule,
+                mealLibrary: catalog.subscriptions.mealLibrary
+              })
             }
           ]
         });

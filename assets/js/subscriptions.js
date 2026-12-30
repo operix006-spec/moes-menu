@@ -37,7 +37,7 @@ const SubscriptionApp = {
       isPublic: true,
       desc: {
         en: '100% dedicated gluten-free meal schedules crafted fresh weekly.',
-        ar: 'جداول وجبات خالية من الغلوتين ١٠٠٪ ومحضّرة أسبوعياً في مطبخ مخصص وآمن.'
+        ar: 'جداول وجبات خالية من الجلوتين ١٠٠٪ ومحضّرة أسبوعياً في مطبخ مخصص وآمن.'
       }
     },
     standard: {
@@ -844,7 +844,7 @@ const SubscriptionApp = {
       sub_page_title: 'الاشتراكات',
       hero_badge: 'اشتراك الوجبات الشهرية والأسبوعية',
       hero_title: 'طعام نقي، محضّر خصيصاً لك',
-      hero_subtitle: 'جداول وجبات خالية من الغلوتين ١٠٠٪ ومحضّرة أسبوعياً في مطبخنا المخصص والآمن لمرضى السيلياك.',
+      hero_subtitle: 'جداول وجبات خالية من الجلوتين ١٠٠٪ ومحضّرة أسبوعياً في مطبخنا المخصص والآمن لمرضى السيلياك.',
       hero_trust_celiac: 'آمن للسيلياك ١٠٠٪',
       hero_trust_kitchen: 'مطبخ مخصص وآمن',
       hero_trust_fresh: 'جداول متجددة أسبوعياً',
@@ -950,7 +950,7 @@ const SubscriptionApp = {
       whatsapp: 'واتساب',
       call_us: 'اتصل بنا',
       inquiries_suggestions: 'لإستفساراتكم أو اقتراحاتكم',
-      footer_rights: 'جميع الحقوق محفوظة. مطبخ خالٍ من الغلوتين.',
+      footer_rights: 'جميع الحقوق محفوظة. مطبخ خالٍ من الجلوتين.',
       powered_by: 'بدعم من',
       cta_call_subtext: 'أو اتصل بمويز مباشرة: <span dir="ltr" class="sub-call-phone">07 9251 2221</span>',
 
@@ -974,7 +974,7 @@ const SubscriptionApp = {
     { titleEn: 'Subscription Details', titleAr: 'تفاصيل الاشتراكات والأسعار', descEn: 'Details of plans and prices', descAr: 'استعرض باقات الاشتراك والأسعار بالتفصيل', src: 'assets/images/slides/slide_1.jpg' },
     { titleEn: 'Week 1 Menu', titleAr: 'جدول الأسبوع الأول', descEn: 'First week meal plan', descAr: 'خطة وجبات الأسبوع الأول من الاشتراك', src: 'assets/images/slides/slide_2.jpg' },
     { titleEn: 'Week 2 Menu', titleAr: 'جدول الأسبوع الثاني', descEn: 'Second week meal plan', descAr: 'خطة وجبات الأسبوع الثاني من الاشتراك', src: 'assets/images/slides/slide_6.jpg' },
-    { titleEn: '100% GF Kitchen', titleAr: 'مطبخ آمن ومخصص 100%', descEn: 'Our dedicated celiac-safe kitchen', descAr: 'مطبخنا خالٍ من الغلوتين وآمن لمرضى السيلياك', src: 'assets/images/slides/slide_3.jpg' },
+    { titleEn: '100% GF Kitchen', titleAr: 'مطبخ آمن ومخصص 100%', descEn: 'Our dedicated celiac-safe kitchen', descAr: 'مطبخنا خالٍ من الجلوتين وآمن لمرضى السيلياك', src: 'assets/images/slides/slide_3.jpg' },
     { titleEn: 'Week 3 Menu', titleAr: 'جدول الأسبوع الثالث', descEn: 'Third week meal plan', descAr: 'خطة وجبات الأسبوع الثالث من الاشتراك', src: 'assets/images/slides/slide_4.jpg' },
     { titleEn: 'Week 4 Menu', titleAr: 'جدول الأسبوع الرابع', descEn: 'Fourth week meal plan', descAr: 'خطة وجبات الأسبوع الرابع من الاشتراك', src: 'assets/images/slides/slide_5.jpg' }
   ],
@@ -1020,6 +1020,8 @@ const SubscriptionApp = {
     const dots = document.querySelectorAll('.slider-dot');
     dots.forEach((dot, idx) => {
       dot.classList.toggle('active', idx === index);
+      if (idx === index) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
     });
 
     // Update counter
@@ -1140,6 +1142,53 @@ const SubscriptionApp = {
   // =========================================================================
   // CMS SYNC LOGIC
   // =========================================================================
+  // Light version of a photo when scripts/build.mjs prepared one
+  lightImage(src) {
+    const known = (typeof MOE_IMAGES !== 'undefined') && MOE_IMAGES[String(src).replace(/^\//, '')];
+    return known ? known[0] : src;
+  },
+
+  setHeroImage(src) {
+    const img = document.querySelector('.sub-hero-food-img');
+    if (!img || img.dataset.src === src) return;
+    img.dataset.src = src;
+    img.src = this.lightImage(src);
+  },
+
+  hashText(text) {
+    let h = 5381;
+    for (let i = 0; i < text.length; i++) h = ((h * 33) ^ text.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  },
+
+  slidesSignature(slider) {
+    return slider.map(s => this.hashText(String(s.url || ''))).join('.');
+  },
+
+  // The brochures arrive ready inside the page. Once the visitor starts scrolling,
+  // check whether the admin changed them since the last build and refresh them if so.
+  watchSlider() {
+    const track = document.getElementById('slider-track');
+    if (!track) return;
+    if (track.dataset.slides) {
+      this.flyerSlides = Array.from(track.querySelectorAll('img')).map((img, i) => ({
+        titleEn: `Slide ${i + 1}`, titleAr: `صورة ${i + 1}`, descEn: '', descAr: '', src: img.getAttribute('src')
+      }));
+    }
+    const events = ['scroll', 'pointerdown', 'keydown'];
+    const check = async () => {
+      events.forEach(name => window.removeEventListener(name, check));
+      const { data } = await window.supabaseClient.from('subscription_config').select('slider').eq('id', 'global').single();
+      if (!data || !Array.isArray(data.slider) || data.slider.length === 0) return;
+      const signature = this.slidesSignature(data.slider);
+      if (track.dataset.slides === signature) return;
+      this.state.slideIndex = 0;
+      this.mergeRemoteConfig({ slider: data.slider });
+      track.dataset.slides = signature;
+    };
+    events.forEach(name => window.addEventListener(name, check, { passive: true }));
+  },
+
   mergeRemoteConfig(remoteConfig) {
     if (!remoteConfig) return;
 
@@ -1202,8 +1251,7 @@ const SubscriptionApp = {
       if (rc.hero_image) {
         this.content.ar.hero_image = rc.hero_image;
         this.content.en.hero_image = rc.hero_image;
-        const heroImg = document.querySelector('.sub-hero-food-img');
-        if (heroImg) heroImg.src = rc.hero_image;
+        this.setHeroImage(rc.hero_image);
       }
       
       if (rc.delivery_areas_ar || rc.delivery_areas) {
@@ -1231,7 +1279,7 @@ const SubscriptionApp = {
           <div class="sub-slide-item ${i === 0 ? 'active' : ''}" data-index="${i}">
             <div class="sub-slide-card">
               <div class="sub-slide-img-box">
-                <img src="${slide.url}" alt="Slide ${i+1}" loading="lazy" />
+                <img src="${this.lightImage(slide.url)}" alt="نشرة اشتراكات Moe's PureBite (${i+1} من ${remoteConfig.slider.length})" width="1080" height="1080" loading="lazy" decoding="async" />
               </div>
             </div>
           </div>
@@ -1240,7 +1288,7 @@ const SubscriptionApp = {
         const dots = document.getElementById('slider-dots');
         if (dots) {
           dots.innerHTML = remoteConfig.slider.map((_, i) => `
-            <button type="button" class="slider-dot ${i === 0 ? 'active' : ''}" onclick="SubscriptionApp.goToSlide(${i})" aria-label="Slide ${i+1}"></button>
+            <button type="button" class="slider-dot ${i === 0 ? 'active' : ''}" onclick="SubscriptionApp.goToSlide(${i})" aria-label="${this.state.lang === 'ar' ? 'صورة' : 'Slide'} ${i+1}"${i === 0 ? ' aria-current="true"' : ''}></button>
           `).join('');
         }
         // Update slider total count
@@ -1275,7 +1323,7 @@ const SubscriptionApp = {
       if (window.supabaseClient) {
         const { data: configData, error } = await window.supabaseClient
           .from('subscription_config')
-          .select('*')
+          .select('id,content,pricing,meal_library,schedules')
           .eq('id', 'global')
           .single();
         if (!error && configData) {
@@ -1285,7 +1333,7 @@ const SubscriptionApp = {
 
       // Direct REST fallback if supabaseClient is not ready or failed
       if (!data) {
-        const SUPABASE_REST = 'https://rycyfvhxlglnrkbvmwcb.supabase.co/rest/v1/subscription_config?id=eq.global&select=*';
+        const SUPABASE_REST = 'https://rycyfvhxlglnrkbvmwcb.supabase.co/rest/v1/subscription_config?id=eq.global&select=id,content,pricing,meal_library,schedules';
         const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ5Y3lmdmh4bGdsbnJrYnZtd2NiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc3NjQ2NjQsImV4cCI6MjEwMzM0MDY2NH0.nmVHTRcHa1JGy_PClyHvzthHhHVUBDjgn3vV86WmRJU';
         const resp = await fetch(SUPABASE_REST, {
           headers: {
@@ -1364,9 +1412,6 @@ const SubscriptionApp = {
           const footerPhoneLink = document.getElementById('sub-footer-phone-link');
           if (footerPhoneLink) footerPhoneLink.href = `tel:${this.contact.phone}`;
         }
-        if (db.subscriptionConfig) {
-          this.mergeRemoteConfig(db.subscriptionConfig);
-        }
       }
     } catch (e) {}
 
@@ -1408,10 +1453,32 @@ const SubscriptionApp = {
 
     // 5. If NOT on subscriptions page, stop UI initialization here!
     // (This guarantees the main storefront index.html will never have its direction or lang hijacked)
-    if (!this.isSubscriptionsPage()) {
-      if (!this._fetchedConfig) {
-        this._fetchedConfig = true;
-        await this.fetchRemoteConfig();
+    // The store already loads the subscription config there and merges it.
+    if (!this.isSubscriptionsPage()) return;
+
+    this._pageTitle = document.title;
+    this.updateCartBadge();
+    this.watchSlider();
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        this.closeMealModal();
+        this.closeFlyerLightbox();
+      }
+    });
+
+    // The page arrives ready in Arabic with the schedule and prices: show it as it is,
+    // then refresh it with the live data (the store emits moe:data-updated).
+    if (document.getElementById('sub-all-weeks-grid')?.children.length) {
+      this._hasRendered = true;
+      this.hideLoader();
+      if (this.state.lang !== 'ar') {
+        this.applyLanguage();
+        this.render();
+      }
+      if (typeof MoeStore !== 'undefined' && MoeStore.dataReady) {
+        await MoeStore.dataReady;
+        if (!MoeStore.getSubscriptionConfig()?.pricing) await this.fetchRemoteConfig();
       }
       return;
     }
@@ -1447,14 +1514,6 @@ const SubscriptionApp = {
       this.updateSliderUI();
     }
     this.hideLoader();
-    this.updateCartBadge();
-
-    window.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        this.closeMealModal();
-        this.closeFlyerLightbox();
-      }
-    });
   },
 
   toggleLanguage() {
@@ -1479,11 +1538,13 @@ const SubscriptionApp = {
     const isAr = this.state.lang === 'ar';
     document.documentElement.setAttribute('lang', this.state.lang);
     document.documentElement.setAttribute('dir', isAr ? 'rtl' : 'ltr');
-    document.title = isAr ? "الاشتراكات | Moe's PureBite" : "Subscriptions | Moe's PureBite";
+    document.title = isAr && this._pageTitle ? this._pageTitle : "Gluten-Free Meal Subscriptions in Amman | Moe's PureBite";
+    document.documentElement.classList.remove('lang-pending');
 
     const btnLang = document.getElementById('btn-lang-switcher');
     if (btnLang) {
       btnLang.textContent = isAr ? 'EN' : 'عربي';
+      btnLang.setAttribute('aria-label', isAr ? 'EN – Switch to English' : 'عربي – تغيير اللغة');
     }
 
     // Update all elements with data-i18n
@@ -1491,7 +1552,7 @@ const SubscriptionApp = {
     const dict = this.content[this.state.lang] || this.content.en;
     elements.forEach(el => {
       const key = el.getAttribute('data-i18n');
-      if (dict[key]) {
+      if (dict[key] && el.innerHTML !== dict[key]) {
         el.innerHTML = dict[key];
       }
     });
@@ -1540,8 +1601,7 @@ const SubscriptionApp = {
 
     // Update hero image if customized
     if (dict.hero_image) {
-      const heroImg = document.querySelector('.sub-hero-food-img');
-      if (heroImg) heroImg.src = dict.hero_image;
+      this.setHeroImage(dict.hero_image);
     }
 
     // Update slider UI and counter in correct language
@@ -1908,7 +1968,13 @@ const SubscriptionApp = {
       `;
     });
 
-    container.innerHTML = html;
+    // Leave the ready-made schedule alone when nothing changed
+    if (this._weeksHtml === undefined && container.dataset.ready) this._weeksHtml = container.dataset.ready;
+    const signature = this.hashText(html);
+    if (this._weeksHtml !== signature) {
+      container.innerHTML = html;
+      this._weeksHtml = signature;
+    }
     this.applyMasterPlanEmphasis();
   },
 
@@ -2049,8 +2115,8 @@ const SubscriptionApp = {
       : (meal.name || mealId);
     const mealDesc = (meal.desc && typeof meal.desc === 'object')
       ? (meal.desc[lang] || meal.desc.ar || meal.desc.en || '')
-      : (meal.desc || (isAr ? 'وجبة محضرة بعناية بمكونات طازجة خالية من الغلوتين ١٠٠٪.' : 'Carefully crafted 100% gluten-free meal with fresh ingredients.'));
-    const celiacText = isAr ? 'خالٍ من الغلوتين ١٠٠٪ • مطبخ مخصص وآمن للسيلياك' : '100% Gluten-Free • Dedicated Celiac Safe Kitchen';
+      : (meal.desc || (isAr ? 'وجبة محضرة بعناية بمكونات طازجة خالية من الجلوتين ١٠٠٪.' : 'Carefully crafted 100% gluten-free meal with fresh ingredients.'));
+    const celiacText = isAr ? 'خالٍ من الجلوتين ١٠٠٪ • مطبخ مخصص وآمن للسيلياك' : '100% Gluten-Free • Dedicated Celiac Safe Kitchen';
     const closeBtnText = isAr ? 'إغلاق' : 'Close';
 
     const sheetBody = document.getElementById('sub-meal-sheet-body');

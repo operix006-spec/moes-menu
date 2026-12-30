@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (function() {
+      try {
+        var lang = localStorage.getItem('moe_lang') || 'ar';
+        if (!localStorage.getItem('moe_lang')) localStorage.setItem('moe_lang', 'ar');
+        document.documentElement.lang = lang;
+        document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#063B29" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <title>API Documentation | Moe&#39;s PureBite Gluten-Free Menu &amp; Subscriptions API (v1)</title>
+  <meta name="description" content="Public developer &amp; AI agent API documentation for Moe&#39;s PureBite in Amman, Jordan. Zero-auth GET /api/v1/menu, GET /api/v1/subscriptions, MCP endpoint, RFC 9457 ProblemDetails errors, and OpenAPI 3.1 spec." />
+  <meta name="keywords" content="Moe&#39;s PureBite API, gluten free menu API, Jordan restaurant OpenAPI, RFC 9457 problem+json API docs" />
+  <meta name="author" content="Moe's PureBite" />
+  <meta name="geo.region" content="JO-AM" />
+  <meta name="geo.placename" content="Marj Al-Hamam, Amman, Jordan" />
+  <meta name="geo.position" content="31.8891697;35.8578758" />
+  <meta name="ICBM" content="31.8891697, 35.8578758" />
+
+  <link rel="canonical" href="https://www.moespurebite.com/docs" />
+  <link rel="icon" type="image/png" href="/assets/images/logo_circle.png" />
+  <link rel="alternate" type="application/json" href="/api/menu.json" title="Moe's PureBite Menu JSON" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt AI Guide" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Moe's PureBite" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.moespurebite.com/docs" />
+  <meta property="og:title" content="API Documentation | Moe&#39;s PureBite Gluten-Free Menu &amp; Subscriptions API (v1)" />
+  <meta property="og:description" content="Public developer &amp; AI agent API documentation for Moe&#39;s PureBite in Amman, Jordan. Zero-auth GET /api/v1/menu, GET /api/v1/subscriptions, MCP endpoint, RFC 9457 ProblemDetails errors, and OpenAPI 3.1 spec." />
+  <meta property="og:image" content="https://www.moespurebite.com/assets/images/logo_new.jpg" />
+  <meta property="og:locale" content="ar_JO" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="API Documentation | Moe&#39;s PureBite Gluten-Free Menu &amp; Subscriptions API (v1)" />
+  <meta name="twitter:description" content="Public developer &amp; AI agent API documentation for Moe&#39;s PureBite in Amman, Jordan. Zero-auth GET /api/v1/menu, GET /api/v1/subscriptions, MCP endpoint, RFC 9457 ProblemDetails errors, and OpenAPI 3.1 spec." />
+  <meta name="twitter:image" content="https://www.moespurebite.com/assets/images/logo_new.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/customer.css?v=2.8" />
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://www.moespurebite.com/docs#article","url":"https://www.moespurebite.com/docs","headline":"Moe's PureBite Public API Documentation (v1)","about":{"@id":"https://www.moespurebite.com/#restaurant"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.moespurebite.com/"},{"@type":"ListItem","position":2,"name":"API Docs","item":"https://www.moespurebite.com/docs"}]}]}</script>
+
+  <style>
+    .seo-page-wrap { max-width: 1080px; margin: 0 auto; padding: 20px 16px 48px; }
+    .seo-hero-banner { background: linear-gradient(135deg, #063B29 0%, #0D523B 100%); color: #F7F3EA; border-radius: 24px; padding: 28px 24px; margin-bottom: 24px; box-shadow: 0 12px 32px rgba(6,59,41,0.16); }
+    .seo-hero-badge { display: inline-block; background: rgba(233,154,22,0.2); border: 1px solid #E99A16; color: #FCD27B; padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 800; margin-bottom: 10px; }
+    .seo-hero-banner h1 { font-size: clamp(1.5rem, 3.2vw, 2.2rem); line-height: 1.3; margin-bottom: 10px; color: #FFFFFF; }
+    .seo-hero-banner p { color: rgba(247,243,234,0.92); font-size: 0.98rem; max-width: 780px; }
+    .seo-top-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .seo-nav-chip { display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.12); color: #fff; font-weight: 700; font-size: 0.85rem; border: 1px solid rgba(255,255,255,0.18); transition: background 0.2s; min-height: 40px; }
+    .seo-nav-chip:hover, .seo-nav-chip.active { background: #E99A16; color: #063B29; border-color: #E99A16; }
+    .seo-card { background: #FFFFFF; border: 1px solid #E8E0D2; border-radius: 18px; padding: 20px; margin-bottom: 18px; box-shadow: 0 4px 16px rgba(6,59,41,0.05); }
+    .seo-card h2 { color: #063B29; font-size: 1.25rem; margin-bottom: 12px; }
+    .seo-card h3 { color: #063B29; font-size: 1.05rem; margin-bottom: 6px; }
+    .seo-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .seo-dish-card { background: #FAF7F0; border: 1px solid #E8E0D2; border-radius: 14px; padding: 14px; display: flex; gap: 14px; align-items: flex-start; }
+    .seo-dish-img { width: 84px; height: 84px; border-radius: 12px; object-fit: cover; flex-shrink: 0; background: #fff; }
+    .seo-dish-price { color: #E99A16; font-weight: 800; font-size: 1rem; white-space: nowrap; }
+    .seo-badge-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .seo-pill { font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: #EBF3EC; color: #063B29; }
+    .seo-pill-warn { background: #FFF3E0; color: #D84315; }
+    .seo-footer { border-top: 1px solid #E8E0D2; margin-top: 32px; padding: 24px 16px; text-align: center; color: #627267; font-size: 0.85rem; }
+    .seo-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 12px; }
+    .seo-footer-links a { color: #063B29; font-weight: 700; }
+    .seo-cta-btn { display: inline-flex; align-items: center; gap: 8px; background: #063B29; color: #fff; padding: 11px 20px; border-radius: 999px; font-weight: 800; font-size: 0.9rem; }
+    .seo-cta-btn.wa { background: #25D366; color: #032217; }
+    [data-bilingual="en"] { display: none; }
+    html[lang="en"] [data-bilingual="ar"] { display: none; }
+    html[lang="en"] [data-bilingual="en"] { display: initial; }
+    html[lang="en"] .block-bilingual[data-bilingual="en"] { display: block; }
+  </style>
+
+  <!-- Vercel Web Analytics -->
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <div class="site-header-sticky-wrapper">
+    <header class="site-header">
+      <div class="header-left">
+        <a href="/" class="btn-hamburger" aria-label="Moe's PureBite Home" style="font-size:1rem;width:auto;padding:0 14px;gap:8px;">
+          <span>🏠</span>
+        </a>
+      </div>
+      <div class="header-center">
+        <a href="/" class="header-page-title">Moe's PureBite</a>
+      </div>
+      <div class="header-right">
+        <button id="seo-lang-btn" class="btn-lang-toggle" type="button" onclick="(function(){var cur=document.documentElement.lang==='en'?'ar':'en';try{localStorage.setItem('moe_lang',cur);}catch(e){}document.documentElement.lang=cur;document.documentElement.dir=cur==='ar'?'rtl':'ltr';document.getElementById('seo-lang-btn').textContent=cur==='ar'?'EN':'عربي';})()">EN</button>
+        <a href="/#menu" class="btn-cart-icon" aria-label="Order Online">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <main class="seo-page-wrap">
+    <nav class="seo-top-nav" aria-label="Site Pages" style="background:#063B29;padding:10px 14px;border-radius:16px;margin-bottom:18px;">
+      <a href="/" class="seo-nav-chip ">الرئيسية | Home</a>
+      <a href="/menu" class="seo-nav-chip ">المنيو | Menu</a>
+      <a href="/subscriptions" class="seo-nav-chip ">الاشتراكات | Subscriptions</a>
+      <a href="/about" class="seo-nav-chip ">من نحن | About</a>
+      <a href="/contact" class="seo-nav-chip ">التواصل والموقع | Contact</a>
+      <a href="/privacy" class="seo-nav-chip ">الخصوصية | Privacy</a>
+    </nav>
+
+    
+    <section class="seo-hero-banner">
+      <span class="seo-hero-badge">DEVELOPER &amp; AGENT API • v1.0</span>
+      <h1>Moe's PureBite API Documentation &amp; Integration Guide</h1>
+      <p>Zero-authentication, read-only public REST JSON and Model Context Protocol (MCP) endpoints for querying Moe's PureBite 100% gluten-free menu, prices (JOD), and 4-week meal subscriptions in Amman, Jordan.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;">
+        <a href="/api/v1/menu" class="seo-cta-btn" style="background:#E99A16;color:#063B29;">Try Live Sandbox: GET /api/v1/menu</a>
+        <a href="/openapi.json" class="seo-cta-btn">OpenAPI 3.1 Spec</a>
+        <a href="/mcp" class="seo-cta-btn wa">MCP Server Docs</a>
+      </div>
+    </section>
+
+    <div class="seo-grid-2">
+      <section class="seo-card">
+        <h2>Base URL, Authentication &amp; Versioning</h2>
+        <ul>
+          <li><strong>Base URL:</strong> <code>https://www.moespurebite.com/api/v1</code> (unversioned aliases also at <code>/api/menu</code>, <code>/api/subscriptions</code>)</li>
+          <li><strong>Authentication:</strong> None required (zero-auth public read-only catalog API)</li>
+          <li><strong>Versioning Policy:</strong> Path-based versioning (<code>/api/v1/*</code>) with <code>X-API-Version: 1.0</code> response headers.</li>
+          <li><strong>Deprecation Policy:</strong> Future breaking changes emit RFC 8594 <code>Deprecation</code> and <code>Sunset</code> headers at least 90 days before retirement.</li>
+        </ul>
+      </section>
+
+      <section class="seo-card">
+        <h2>Rate Limiting &amp; RFC 9457 Errors</h2>
+        <ul>
+          <li><strong>Rate Limits:</strong> Public limit of <code>120</code> requests per <code>60s</code> window per IP. Standard headers returned on every response: <code>RateLimit-Limit: 120</code>, <code>RateLimit-Remaining</code>, <code>RateLimit-Reset</code> (plus <code>Retry-After</code> on HTTP <code>429</code>).</li>
+          <li><strong>Typed Error Model:</strong> All <code>400</code>, <code>404</code>, <code>405</code>, and <code>500</code> responses use <code>Content-Type: application/problem+json</code> (RFC 9457) with <code>type</code>, <code>title</code>, <code>status</code>, <code>code</code>, <code>detail</code>, and <code>resolution</code> fields.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="seo-card" id="endpoints">
+      <h2>Endpoints &amp; Live Examples</h2>
+      <h3>1. GET /api/v1/menu</h3>
+      <p>Supports optional <code>?category=burgers</code> and <code>?q=zinger</code> query parameters. Invalid categories return <code>400 application/problem+json</code>.</p>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">curl -s "https://www.moespurebite.com/api/v1/menu?category=burgers"</pre>
+
+      <h3 style="margin-top:16px;">2. GET /api/v1/subscriptions</h3>
+      <p>Returns 14-day (50/60 JOD) &amp; monthly (95/110 JOD) packages, 4-week schedule, and live Jordan-time cutoff window.</p>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">curl -s "https://www.moespurebite.com/api/v1/subscriptions"</pre>
+
+      <h3 style="margin-top:16px;">3. POST /api/v1/mcp (Streamable HTTP JSON-RPC 2.0)</h3>
+      <p>Remote Model Context Protocol server exposing 5 tools and 2 resources.</p>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">curl -s -X POST "https://www.moespurebite.com/api/v1/mcp" -H "Content-Type: application/json" -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</pre>
+    </section>
+
+    <section class="seo-card" id="errors">
+      <h2>RFC 9457 Error Example (404 / 400)</h2>
+      <pre style="background:#0F231A;color:#F7F3EA;padding:12px;border-radius:10px;overflow-x:auto;font-size:0.84rem;" dir="ltr">{
+  "type": "https://www.moespurebite.com/docs#errors",
+  "title": "API Endpoint Not Found",
+  "status": 404,
+  "code": "endpoint_not_found",
+  "detail": "No API endpoint exists at /api/v1/unknown.",
+  "resolution": "Use GET /api/v1/menu, GET /api/v1/subscriptions, or POST /api/v1/mcp."
+}</pre>
+      <p style="margin-top:10px;color:#627267;">API inquiries: <a href="https://wa.me/962792512221">079-251-2221</a> | <a href="/llms.txt">llms.txt</a> | <a href="/.well-known/api-catalog">.well-known/api-catalog</a></p>
+    </section>
+  
+
+    <footer class="seo-footer">
+      <div class="seo-footer-links">
+        <a href="/">Home</a>
+        <a href="/menu">Menu</a>
+        <a href="/subscriptions">Subscriptions</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact & Location</a>
+        <a href="/privacy">Privacy & Safety Policy</a>
+        <a href="/docs">API Docs</a>
+        <a href="/mcp">MCP Server</a>
+        <a href="/llms.txt">LLMs.txt</a>
+      </div>
+      <p>© 2026 Moe&#39;s PureBite — 100% Dedicated Gluten-Free Cloud Kitchen, Amman, Jordan.</p>
+      <p style="margin-top:6px;">مرج الحمام، مقابل فندق قرية العنب | <a href="tel:+962792512221" dir="ltr">079-251-2221</a></p>
+    </footer>
+  </main>
+
+  <script>
+    (function(){
+      var btn = document.getElementById('seo-lang-btn');
+      if (btn) btn.textContent = (document.documentElement.lang === 'ar') ? 'EN' : 'عربي';
+    })();
+  </script>
+</body>
+</html>

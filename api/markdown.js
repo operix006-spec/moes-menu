@@ -1,6 +1,6 @@
 import {
   SITE_URL,
-  loadLiveCatalog,
+  loadLiveCatalogCached,
   getJordanScheduleContext
 } from '../lib/catalog.js';
 
@@ -171,6 +171,56 @@ function renderContactMarkdown(catalog) {
 `;
 }
 
+function renderDocsMarkdown() {
+  return `# Moe's PureBite — Public API Documentation (v1)
+
+> Zero-authentication read-only REST & MCP APIs for Moe's PureBite 100% gluten-free menu, prices (JOD), and 4-week meal subscriptions in Amman, Jordan.
+
+## Base URL & Versioning Policy
+- **Production Base URL**: \`${SITE_URL}\`
+- **Versioned Prefix**: \`/api/v1/\` (canonical, e.g. \`GET /api/v1/menu\`, \`GET /api/v1/subscriptions\`, \`POST /api/v1/mcp\`)
+- **Unversioned Aliases**: \`/api/menu\`, \`/api/subscriptions\`, \`/api/mcp\` mirror \`v1\`.
+- **Versioning & Deprecation**: Responses include \`X-API-Version: 1.0\` and \`Deprecation: false\`. Any future breaking deprecation will return RFC 8594 \`Deprecation\` and \`Sunset\` headers at least 90 days before removal.
+
+## Rate Limiting Headers
+Every API response includes RFC RateLimit headers (public read limit: 120 requests per 60s):
+- \`RateLimit-Limit: 120\`
+- \`RateLimit-Remaining: <count>\`
+- \`RateLimit-Reset: 60\`
+
+## Endpoints
+- \`GET /api/v1/menu\` (optional query params: \`category\`, \`q\`) — Full gluten-free menu JSON
+- \`GET /api/v1/subscriptions\` — Subscription plans, 4-week schedule, and live Jordan-time window
+- \`POST /api/v1/mcp\` — Streamable HTTP JSON-RPC 2.0 MCP Server
+- \`GET /openapi.json\` — OpenAPI 3.1.0 specification
+
+## Error Model (RFC 9457 Problem Details)
+Errors (\`400\`, \`404\`, \`405\`, \`500\`) return \`Content-Type: application/problem+json\` with \`type\`, \`title\`, \`status\`, \`code\`, \`detail\`, and \`resolution\`.
+`;
+}
+
+function renderMcpMarkdown() {
+  return `# Moe's PureBite MCP Server (Model Context Protocol)
+
+> Official remote Streamable HTTP MCP server for Moe's PureBite — 100% dedicated gluten-free cloud kitchen in Amman, Jordan.
+
+- **MCP Endpoint**: \`${SITE_URL}/api/mcp\` (or \`${SITE_URL}/api/v1/mcp\`)
+- **Server Card**: \`${SITE_URL}/.well-known/mcp/server-card.json\`
+- **Authentication**: None (public read-only server)
+
+## Tools
+1. \`search_menu\` — Search dishes in English or Arabic by keyword, category, max price (JOD), or 24h pre-order Tawasi filter.
+2. \`get_category_items\` — List all dishes inside a category.
+3. \`get_todays_subscription_meals\` — Get today's or tomorrow's rotating meals based on current Asia/Amman time and 11:00 AM cutoff.
+4. \`get_subscription_plans\` — Get 14-day (50/60 JOD) and Monthly (95/110 JOD) plans + 4-week schedule.
+5. \`get_restaurant_info\` — Get Marj Al-Hamam address, WhatsApp/phone, JFDA license, hours, and 10% Celiac Society discount.
+
+## Resources
+- \`purebite://menu\` — Live JSON menu catalog
+- \`purebite://subscriptions\` — Live JSON subscription pricing & 4-week schedule
+`;
+}
+
 function renderPrivacyMarkdown(catalog) {
   const { business } = catalog;
   return `# Privacy, Ordering & Food Safety Policy — Moe's PureBite
@@ -209,7 +259,7 @@ The requested path \`${reqPath}\` does not exist on Moe's PureBite.
   }
 
   try {
-    const catalog = await loadLiveCatalog();
+    const catalog = await loadLiveCatalogCached();
     const clean = reqPath.replace(/\.html$/, '') || '/';
     let body;
     if (clean === '/' || clean === '/index') {
@@ -224,6 +274,10 @@ The requested path \`${reqPath}\` does not exist on Moe's PureBite.
       body = renderContactMarkdown(catalog);
     } else if (clean === '/privacy') {
       body = renderPrivacyMarkdown(catalog);
+    } else if (clean === '/docs') {
+      body = renderDocsMarkdown();
+    } else if (clean === '/mcp') {
+      body = renderMcpMarkdown();
     } else {
       return new Response(
         `# 404 — Page Not Found\n\nNo Markdown page found for \`${reqPath}\`. See ${SITE_URL}/llms.txt or ${SITE_URL}/sitemap.xml.\n`,

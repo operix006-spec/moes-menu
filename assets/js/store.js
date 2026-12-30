@@ -51,7 +51,48 @@ class PureBiteStore {
     }, 4000);
   }
 
-  async initSupabaseData() {
+  // Columns of the products table, without the image (used for photos stored inside the database)
+  static get PRODUCT_COLUMNS() {
+    return 'id,category,name,name_ar,description,description_ar,basePrice,available,isBestSeller,isFeatured,isPreOrder24h,optionGroups,modifiers,ingredients,order,isImmediateDelivery';
+  }
+
+  // Photos uploaded from the admin panel are saved as text inside the database (hundreds of KB each).
+  // Customers get them as normal cacheable images through /api/product-image instead.
+  static productImageUrl(id) {
+    return `/api/product-image?id=${encodeURIComponent(id)}`;
+  }
+
+  async fetchCustomerProducts() {
+    const db = window.supabaseClient;
+    const [files, embedded] = await Promise.all([
+      db.from('products').select('*').or('image.is.null,image.not.like.data:*'),
+      db.from('products').select(PureBiteStore.PRODUCT_COLUMNS).filter('image', 'like', 'data:*')
+    ]);
+    if (files.error || embedded.error) {
+      return db.from('products').select('*');
+    }
+    return {
+      data: [
+        ...files.data,
+        ...embedded.data.map(p => ({ ...p, image: PureBiteStore.productImageUrl(p.id) }))
+      ]
+    };
+  }
+
+  /**
+   * The admin panel edits and saves whole rows, so it must work on the complete data
+   * (including embedded photos and the subscription slider), never on the light customer copy.
+   */
+  async loadFullData() {
+    await this.initSupabaseData(true);
+    if (!this.isFull) throw new Error('Could not load the full data from the database.');
+  }
+
+  notFullError() {
+    return { success: false, error: { message: 'Data is not fully loaded yet. Please reload the admin page and try again.' } };
+  }
+
+  async initSupabaseData(full = false) {
     if (!window.supabaseClient) return;
     const isSubPage = typeof window !== 'undefined' && (
       window.location.pathname.includes('subscriptions') ||
@@ -66,7 +107,7 @@ class PureBiteStore {
           { data: subConfigData }
         ] = await Promise.all([
           window.supabaseClient.from('settings').select('*').eq('id', 'global').single(),
-          window.supabaseClient.from('subscription_config').select('*').eq('id', 'global').single()
+          window.supabaseClient.from('subscription_config').select('id,content,pricing,meal_library,schedules').eq('id', 'global').single()
         ]);
 
         if (settingsData) {
@@ -82,11 +123,9 @@ class PureBiteStore {
         }
         if (subConfigData) {
           this.state.subscriptionConfig = subConfigData;
-          if (typeof SubscriptionApp !== 'undefined' && typeof SubscriptionApp.mergeRemoteConfig === 'function') {
-            SubscriptionApp.mergeRemoteConfig(subConfigData);
-          }
         }
         this.isLoaded = true;
+        this.emit("data-updated", this.state);
         return;
       }
 
@@ -99,11 +138,11 @@ class PureBiteStore {
         { data: subConfigData }
       ] = await Promise.all([
         window.supabaseClient.from('categories').select('*').order('order', { ascending: true }),
-        window.supabaseClient.from('products').select('*'),
+        full ? window.supabaseClient.from('products').select('*') : this.fetchCustomerProducts(),
         window.supabaseClient.from('settings').select('*').eq('id', 'global').single(),
         window.supabaseClient.from('home_content').select('*').eq('id', 'global').single(),
         window.supabaseClient.from('about_content').select('*').eq('id', 'global').single(),
-        window.supabaseClient.from('subscription_config').select('*').eq('id', 'global').single()
+        window.supabaseClient.from('subscription_config').select(full ? '*' : 'id,content,pricing,meal_library,schedules').eq('id', 'global').single()
       ]);
 
       if (categories) this.state.categories = categories;
@@ -138,6 +177,7 @@ class PureBiteStore {
       }
 
       this.isLoaded = true;
+      if (full) this.isFull = !!(categories && products && settingsData && homeData && aboutData && subConfigData);
       this.saveDatabase(); // Persist and trigger UI update
     } catch (e) {
       console.error("Failed to load data from Supabase", e);
@@ -187,7 +227,7 @@ class PureBiteStore {
         if (Array.isArray(parsed.products)) {
           parsed.products.forEach(p => {
             if (p && p.image && p.image.startsWith('data:')) {
-              p.image = `assets/images/products/${p.id}.webp`;
+              p.image = PureBiteStore.productImageUrl(p.id);
             }
           });
         }
@@ -387,6 +427,7 @@ class PureBiteStore {
 
   // --- PRODUCT CRUD ---
   async saveProduct(productData) {
+    if (!this.isFull) return this.notFullError();
     const oldProducts = JSON.parse(JSON.stringify(this.state.products));
     const isNew = !productData.id || !this.getProductById(productData.id);
     
@@ -543,6 +584,7 @@ class PureBiteStore {
   }
 
   async deleteCategory(id) {
+    if (!this.isFull) return this.notFullError();
     if (id === "all") return { success: false, error: { message: "Cannot delete default category" } };
     
     const oldCategories = JSON.parse(JSON.stringify(this.state.categories));
@@ -579,6 +621,7 @@ class PureBiteStore {
 
   // --- SETTINGS & CMS UPDATES ---
   async updateSettings(newSettings) {
+    if (!this.isFull) return this.notFullError();
     const oldSettings = { ...this.state.settings };
     this.state.settings = { ...this.state.settings, ...newSettings };
     this.saveDatabase();
@@ -596,6 +639,7 @@ class PureBiteStore {
   }
 
   async updateHomeContent(newContent) {
+    if (!this.isFull) return this.notFullError();
     const oldHome = { ...this.state.homeContent };
     this.state.homeContent = { ...this.state.homeContent, ...newContent };
     
@@ -618,6 +662,7 @@ class PureBiteStore {
   }
 
   async updateAboutContent(newContent) {
+    if (!this.isFull) return this.notFullError();
     const oldAbout = { ...this.state.aboutContent };
     this.state.aboutContent = { ...this.state.aboutContent, ...newContent };
     this.saveDatabase();
@@ -635,6 +680,7 @@ class PureBiteStore {
   }
 
   async updateSubscriptionConfig(newConfig) {
+    if (!this.isFull) return this.notFullError();
     const oldConfig = { ...this.state.subscriptionConfig };
     this.state.subscriptionConfig = { ...this.state.subscriptionConfig, ...newConfig };
     if (typeof SubscriptionApp !== 'undefined' && typeof SubscriptionApp.mergeRemoteConfig === 'function') {

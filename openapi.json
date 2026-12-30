@@ -2,23 +2,31 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Moe's PureBite Public Menu & Subscriptions API",
-    "version": "2.0.0",
-    "description": "Read-only AI-ready API for Moe's PureBite — Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman. Provides live menu items, prices in JOD, options, ingredients, JFDA accreditation details, working hours, and 4-week meal subscription schedules.",
+    "version": "1.0.0",
+    "description": "Read-only, zero-authentication v1 API for Moe's PureBite — Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman. Versioning policy: URL-path versioning (/api/v1/*) with X-API-Version: 1.0 response headers and at least 90 days notice via RFC 8594 Deprecation/Sunset headers before breaking changes.",
     "contact": {
-      "name": "Moe's PureBite",
-      "url": "https://www.moespurebite.com/contact"
+      "name": "Moe's PureBite API Support",
+      "url": "https://www.moespurebite.com/docs"
     }
+  },
+  "externalDocs": {
+    "description": "Public API & MCP Documentation",
+    "url": "https://www.moespurebite.com/docs"
   },
   "servers": [
     {
+      "url": "https://www.moespurebite.com/api/v1",
+      "description": "Production API v1 (recommended)"
+    },
+    {
       "url": "https://www.moespurebite.com",
-      "description": "Production"
+      "description": "Root host"
     }
   ],
   "paths": {
-    "/api/menu": {
+    "/api/v1/menu": {
       "get": {
-        "operationId": "getMenu",
+        "operationId": "getMenuV1",
         "summary": "Get complete gluten-free menu, categories, prices, and kitchen info",
         "description": "Returns all active menu categories and dishes with Arabic/English names, descriptions, JOD prices, options, modifiers, ingredients, availability, and restaurant contact details.",
         "parameters": [
@@ -26,7 +34,7 @@
             "name": "category",
             "in": "query",
             "required": false,
-            "description": "Optional category ID filter (e.g., burgers, sandwiches-quesadilla, chicken-boxes, daily-meals, salads, main-dishes, drinks-extras)",
+            "description": "Optional category ID filter (burgers, sandwiches-quesadilla, chicken-boxes, daily-meals, salads, main-dishes, drinks-extras, or all)",
             "schema": {
               "type": "string"
             }
@@ -44,10 +52,411 @@
         "responses": {
           "200": {
             "description": "Structured menu JSON payload",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              },
+              "RateLimit-Remaining": {
+                "$ref": "#/components/headers/RateLimit-Remaining"
+              },
+              "RateLimit-Reset": {
+                "$ref": "#/components/headers/RateLimit-Reset"
+              }
+            },
             "content": {
               "application/json": {
                 "schema": {
                   "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query parameter or malformed request (RFC 9457 Problem Details)",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource or endpoint not found (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "HTTP method not allowed (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded (RFC 9457 Problem Details)",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer",
+                  "example": 60
+                }
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/subscriptions": {
+      "get": {
+        "operationId": "getSubscriptionsV1",
+        "summary": "Get gluten-free meal subscription plans, prices, and 4-week rotating schedule",
+        "description": "Returns 14-day and monthly subscription prices, 4-week rotating schedule (Saturday–Thursday), meal library descriptions, delivery zone, and today's/tomorrow's Jordan-time daily meal window.",
+        "responses": {
+          "200": {
+            "description": "Structured subscription plans & schedule JSON payload",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              },
+              "RateLimit-Remaining": {
+                "$ref": "#/components/headers/RateLimit-Remaining"
+              },
+              "RateLimit-Reset": {
+                "$ref": "#/components/headers/RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query parameter or malformed request (RFC 9457 Problem Details)",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource or endpoint not found (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "HTTP method not allowed (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded (RFC 9457 Problem Details)",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer",
+                  "example": 60
+                }
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/mcp": {
+      "post": {
+        "operationId": "mcpEndpointV1",
+        "summary": "Model Context Protocol (MCP) Streamable HTTP JSON-RPC endpoint",
+        "description": "Supports MCP JSON-RPC 2.0 methods: initialize, tools/list, tools/call, resources/list, resources/read.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 MCP response",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query parameter or malformed request (RFC 9457 Problem Details)",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource or endpoint not found (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "HTTP method not allowed (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded (RFC 9457 Problem Details)",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer",
+                  "example": 60
+                }
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/menu": {
+      "get": {
+        "operationId": "getMenu",
+        "summary": "Get complete gluten-free menu, categories, prices, and kitchen info",
+        "description": "Returns all active menu categories and dishes with Arabic/English names, descriptions, JOD prices, options, modifiers, ingredients, availability, and restaurant contact details.",
+        "parameters": [
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "description": "Optional category ID filter (burgers, sandwiches-quesadilla, chicken-boxes, daily-meals, salads, main-dishes, drinks-extras, or all)",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Optional search keyword across Arabic and English dish names/descriptions",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured menu JSON payload",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              },
+              "RateLimit-Remaining": {
+                "$ref": "#/components/headers/RateLimit-Remaining"
+              },
+              "RateLimit-Reset": {
+                "$ref": "#/components/headers/RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query parameter or malformed request (RFC 9457 Problem Details)",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource or endpoint not found (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "HTTP method not allowed (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded (RFC 9457 Problem Details)",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer",
+                  "example": 60
+                }
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
                 }
               }
             }
@@ -63,10 +472,90 @@
         "responses": {
           "200": {
             "description": "Structured subscription plans & schedule JSON payload",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              },
+              "RateLimit-Remaining": {
+                "$ref": "#/components/headers/RateLimit-Remaining"
+              },
+              "RateLimit-Reset": {
+                "$ref": "#/components/headers/RateLimit-Reset"
+              }
+            },
             "content": {
               "application/json": {
                 "schema": {
                   "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query parameter or malformed request (RFC 9457 Problem Details)",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource or endpoint not found (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "HTTP method not allowed (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded (RFC 9457 Problem Details)",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer",
+                  "example": 60
+                }
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
                 }
               }
             }
@@ -92,6 +581,14 @@
         "responses": {
           "200": {
             "description": "JSON-RPC 2.0 MCP response",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
             "content": {
               "application/json": {
                 "schema": {
@@ -99,6 +596,157 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Invalid query parameter or malformed request (RFC 9457 Problem Details)",
+            "headers": {
+              "X-API-Version": {
+                "$ref": "#/components/headers/X-API-Version"
+              },
+              "RateLimit-Limit": {
+                "$ref": "#/components/headers/RateLimit-Limit"
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource or endpoint not found (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "HTTP method not allowed (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded (RFC 9457 Problem Details)",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer",
+                  "example": 60
+                }
+              }
+            },
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal server error (RFC 9457 Problem Details)",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "headers": {
+      "X-API-Version": {
+        "description": "Semantic API contract version",
+        "schema": {
+          "type": "string",
+          "example": "1.0"
+        }
+      },
+      "Deprecation": {
+        "description": "RFC 8594 deprecation status or date",
+        "schema": {
+          "type": "string",
+          "example": "false"
+        }
+      },
+      "Sunset": {
+        "description": "RFC 8594 sunset date when an endpoint is scheduled for removal",
+        "schema": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "RateLimit-Limit": {
+        "description": "Maximum requests allowed in the current 60s window",
+        "schema": {
+          "type": "integer",
+          "example": 120
+        }
+      },
+      "RateLimit-Remaining": {
+        "description": "Remaining requests in the current 60s window",
+        "schema": {
+          "type": "integer",
+          "example": 119
+        }
+      },
+      "RateLimit-Reset": {
+        "description": "Seconds until the rate-limit window resets",
+        "schema": {
+          "type": "integer",
+          "example": 60
+        }
+      }
+    },
+    "schemas": {
+      "ProblemDetails": {
+        "type": "object",
+        "required": [
+          "type",
+          "title",
+          "status",
+          "code",
+          "detail"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "format": "uri",
+            "example": "https://www.moespurebite.com/docs#errors"
+          },
+          "title": {
+            "type": "string",
+            "example": "API Endpoint Not Found"
+          },
+          "status": {
+            "type": "integer",
+            "example": 404
+          },
+          "code": {
+            "type": "string",
+            "example": "endpoint_not_found"
+          },
+          "detail": {
+            "type": "string",
+            "example": "No API endpoint exists at /api/v1/unknown."
+          },
+          "resolution": {
+            "type": "string",
+            "example": "See https://www.moespurebite.com/docs and https://www.moespurebite.com/openapi.json."
           }
         }
       }

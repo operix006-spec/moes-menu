@@ -13,7 +13,11 @@ const KNOWN_HTML_PATHS = new Set([
   '/contact',
   '/contact.html',
   '/privacy',
-  '/privacy.html'
+  '/privacy.html',
+  '/docs',
+  '/docs.html',
+  '/mcp',
+  '/mcp.html'
 ]);
 
 const STATIC_EXT_RE =

@@ -461,12 +461,15 @@ body.sub-body {
   justify-content: space-between;
   padding: 32px 20px calc(24px + env(safe-area-inset-bottom));
   transform: translateX(-105%);
-  transition: transform 0.25s ease;
+  visibility: hidden; /* closed: out of reach for the keyboard and screen readers */
+  transition: transform 0.25s ease, visibility 0s 0.25s;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
 }
 
 .sidebar-drawer.open {
   transform: translateX(0);
+  visibility: visible;
+  transition: transform 0.25s ease;
 }
 
 [dir="rtl"] .sidebar-drawer {
@@ -3260,20 +3263,21 @@ body.sub-modal-open {
   flex-direction: row !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 8px !important;
-  height: 14px !important;
+  gap: 2px !important;
+  height: 24px !important;
   flex-grow: 1;
 }
 
 .slider-dot {
-  width: 9px !important;
-  height: 9px !important;
-  min-width: 9px !important;
-  max-width: 9px !important;
-  min-height: 9px !important;
-  max-height: 9px !important;
-  border-radius: 50% !important;
-  background: rgba(255, 255, 255, 0.35) !important;
+  /* 24px touch area around a 9px dot */
+  position: relative;
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  max-width: 24px !important;
+  min-height: 24px !important;
+  max-height: 24px !important;
+  background: transparent !important;
   border: none !important;
   padding: 0 !important;
   margin: 0 !important;
@@ -3284,11 +3288,21 @@ body.sub-modal-open {
   box-sizing: border-box !important;
 }
 
-.slider-dot.active {
-  width: 24px !important;
-  max-width: 24px !important;
-  border-radius: 12px !important;
-  background: #D8A24A !important;
+.slider-dot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 9px;
+  height: 9px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.35);
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.slider-dot.active::before {
+  width: 22px;
+  background: #D8A24A;
 }
 
 .slider-counter {

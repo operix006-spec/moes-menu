@@ -7,8 +7,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { INDEXNOW_KEY } from '../lib/catalog.js';
-import { GET as getMenu } from '../api/menu.js';
+import { GET as getMenu, POST as postMenu } from '../api/menu.js';
 import { GET as getSubs } from '../api/subscriptions.js';
+import { GET as getNotFound } from '../api/not-found.js';
 import { GET as getMarkdown } from '../api/markdown.js';
 import { POST as postMcp, GET as getMcp } from '../api/mcp.js';
 import proxyHandler from '../proxy.js';
@@ -38,6 +39,9 @@ async function run() {
     'about.html',
     'contact.html',
     'privacy.html',
+    'docs.html',
+    'mcp.html',
+    'BingSiteAuth.xml',
     'data/menu.json',
     'data/subscriptions.json',
     '.well-known/ai-plugin.json',
@@ -57,7 +61,9 @@ async function run() {
     'subscriptions.html',
     'about.html',
     'contact.html',
-    'privacy.html'
+    'privacy.html',
+    'docs.html',
+    'mcp.html'
   ]) {
     const html = await fs.readFile(path.join(ROOT, page), 'utf8');
     assert(html.includes('<link rel="canonical"'), `${page} missing canonical`);
@@ -93,8 +99,21 @@ async function run() {
   console.log('4. Testing serverless APIs (/api/menu, /api/subscriptions, /api/markdown, /api/mcp)...');
   const menuRes = await getMenu(new Request('https://www.moespurebite.com/api/menu?category=burgers'));
   assert.equal(menuRes.status, 200);
+  assert(menuRes.headers.get('ratelimit-limit') === '120', 'Expected RateLimit-Limit header');
   const menuData = await menuRes.json();
   assert(menuData.totalProducts >= 3, 'Expected burgers in /api/menu');
+
+  const menuBadCat = await getMenu(new Request('https://www.moespurebite.com/api/menu?category=invalid_cat'));
+  assert.equal(menuBadCat.status, 400);
+  assert(menuBadCat.headers.get('content-type').includes('application/problem+json'));
+
+  const menu405 = postMenu();
+  assert.equal(menu405.status, 405);
+  assert(menu405.headers.get('content-type').includes('application/problem+json'));
+
+  const api404 = getNotFound(new Request('https://www.moespurebite.com/api/v1/missing'));
+  assert.equal(api404.status, 404);
+  assert(api404.headers.get('content-type').includes('application/problem+json'));
 
   const subRes = await getSubs(new Request('https://www.moespurebite.com/api/subscriptions'));
   assert.equal(subRes.status, 200);
@@ -141,6 +160,21 @@ async function run() {
   );
   const mcpSearchJson = await mcpSearch.json();
   assert(mcpSearchJson.result.structuredContent.count >= 2, 'Expected Zinger items from MCP search');
+
+  const mcpSubRes = await postMcp(
+    new Request('https://www.moespurebite.com/api/mcp', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        jsonrpc: '2.0',
+        id: 3,
+        method: 'resources/read',
+        params: { uri: 'purebite://subscriptions' }
+      })
+    })
+  );
+  const mcpSubJson = await mcpSubRes.json();
+  assert(mcpSubJson.result?.contents?.[0]?.text?.length > 100, 'Expected non-empty purebite://subscriptions resource');
 
   console.log('5. Testing proxy.js Markdown negotiation & Vary: Accept...');
   const proxyHtmlResp = proxyHandler(

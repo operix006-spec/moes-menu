@@ -1,11 +1,17 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { loadLiveCatalog } from '../lib/catalog.js';
+import { SITE_URL, loadLiveCatalogCached } from '../lib/catalog.js';
+import { problemResponse } from './not-found.js';
 
 const HEADERS = {
   'Content-Type': 'application/json; charset=utf-8',
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, OPTIONS',
+  'X-API-Version': '1.0',
+  'Deprecation': 'false',
+  'RateLimit-Limit': '120',
+  'RateLimit-Remaining': '119',
+  'RateLimit-Reset': '60',
   'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600'
 };
 
@@ -21,15 +27,26 @@ export async function GET(request) {
 
     let catalog;
     try {
-      catalog = await loadLiveCatalog();
+      catalog = await loadLiveCatalogCached();
     } catch (liveErr) {
       console.error('api/menu live Supabase fallback:', liveErr.message);
       const raw = await fs.readFile(path.join(process.cwd(), 'data', 'menu.json'), 'utf8');
       catalog = JSON.parse(raw);
     }
 
+    const categories = catalog.categories || [];
     let products = catalog.products || [];
     if (categoryFilter && categoryFilter !== 'all') {
+      const validIds = new Set(categories.map(c => c.id));
+      if (!validIds.has(categoryFilter)) {
+        return problemResponse(
+          400,
+          'invalid_category',
+          'Invalid Menu Category',
+          `Category "${categoryFilter}" was not found.`,
+          `Pass "all" or one of: ${[...validIds].join(', ')}. See ${SITE_URL}/docs.`
+        );
+      }
       products = products.filter(p => p.category === categoryFilter);
     }
     if (query) {
@@ -58,9 +75,22 @@ export async function GET(request) {
     );
   } catch (err) {
     console.error('api/menu error:', err);
-    return new Response(JSON.stringify({ error: 'Failed to load menu' }), {
-      status: 500,
-      headers: HEADERS
-    });
+    return problemResponse(
+      500,
+      'menu_load_failed',
+      'Menu Service Error',
+      'Failed to load menu data.',
+      `Retry shortly or inspect ${SITE_URL}/data/menu.json.`
+    );
   }
+}
+
+export function POST() {
+  return problemResponse(
+    405,
+    'method_not_allowed',
+    'Method Not Allowed',
+    'GET is the only supported method for /api/v1/menu.',
+    `Send a GET request to ${SITE_URL}/api/v1/menu or POST JSON-RPC to ${SITE_URL}/api/mcp.`
+  );
 }

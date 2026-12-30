@@ -10,6 +10,14 @@
       ],
       "service-doc": [
         {
+          "href": "https://www.moespurebite.com/docs",
+          "type": "text/html"
+        },
+        {
+          "href": "https://www.moespurebite.com/mcp",
+          "type": "text/html"
+        },
+        {
           "href": "https://www.moespurebite.com/llms.txt",
           "type": "text/plain"
         },
@@ -30,15 +38,15 @@
       ],
       "item": [
         {
-          "href": "https://www.moespurebite.com/api/menu",
+          "href": "https://www.moespurebite.com/api/v1/menu",
           "type": "application/json"
         },
         {
-          "href": "https://www.moespurebite.com/api/subscriptions",
+          "href": "https://www.moespurebite.com/api/v1/subscriptions",
           "type": "application/json"
         },
         {
-          "href": "https://www.moespurebite.com/api/mcp",
+          "href": "https://www.moespurebite.com/api/v1/mcp",
           "type": "application/json"
         }
       ]

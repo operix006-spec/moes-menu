@@ -10,6 +10,12 @@
     "verify:seo": "node scripts/verify-seo.mjs"
   },
   "dependencies": {
-    "@vercel/functions": "^4.0.9"
+    "@vercel/functions": "^4.0.9",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "purgecss": "^9.1.0"
   }
 }
