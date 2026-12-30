@@ -44,12 +44,6 @@ function wantsMarkdown(acceptHeader) {
   return mdQ > 0 && mdQ >= htmlQ;
 }
 
-export const config = {
-  matcher: [
-    '/((?!assets/|api/|\\.well-known/|favicon\\.ico|robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt|openapi\\.json|7c9e4b2a1f8d4e609a3c5b7d2e8f1a4c\\.txt).*)'
-  ]
-};
-
 export default function proxy(request) {
   const url = new URL(request.url);
   const accept = request.headers.get('accept') || '';
