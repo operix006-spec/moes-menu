@@ -117,6 +117,9 @@ await Promise.all([
   out('data/subscriptions.json', `${JSON.stringify({ generatedAt: dates['/subscriptions'].date, business: stable.business, pricing: stable.subscriptions.pricing, dailySchedule: stable.subscriptions.dailySchedule, mealLibrary: stable.subscriptions.mealLibrary }, null, 1)}\n`)
 ]);
 
+const proxyFile = await fs.readFile(at('proxy.js'), 'utf8');
+await out('proxy.js', proxyFile.replace(/const KNOWN = new Set\(\[.*?\]\);/, () => `const KNOWN = new Set(${JSON.stringify(list.map(p => p.path))});`));
+
 // Old bundles are not needed any more
 for (const f of await fs.readdir(at('assets/build'))) if (!ctx.built.has(f)) await fs.rm(at('assets/build', f));
 

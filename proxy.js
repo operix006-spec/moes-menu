@@ -3,9 +3,9 @@
  * Everyone else gets the normal page.
  */
 import { next, rewrite } from '@vercel/functions';
-import { PAGES } from './lib/pages.js';
 
-const KNOWN = new Set(PAGES);
+// Pages with a Markdown copy (this line is written by scripts/build.mjs)
+const KNOWN = new Set(["/","/menu","/subscriptions","/menu/burgers","/menu/sandwiches","/menu/broasted","/menu/daily-meals","/menu/tawasi","/about","/contact","/privacy","/faq","/celiac","/gluten-free","/for-you","/en","/en/menu","/docs","/mcp"]);
 
 function wantsMarkdown(accept) {
   let md = 0;
