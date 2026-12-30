@@ -21,7 +21,9 @@
     { "source": "/menu", "destination": "/menu.html" },
     { "source": "/about", "destination": "/about.html" },
     { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/privacy", "destination": "/privacy.html" }
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/api/menu.json", "destination": "/api/menu" },
+    { "source": "/api/subscriptions.json", "destination": "/api/subscriptions" }
   ],
   "headers": [
     {

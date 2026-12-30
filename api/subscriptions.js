@@ -28,7 +28,7 @@ export async function GET() {
     } catch (liveErr) {
       console.error('api/subscriptions live Supabase fallback:', liveErr.message);
       const raw = await fs.readFile(
-        path.join(process.cwd(), 'api', 'subscriptions.json'),
+        path.join(process.cwd(), 'data', 'subscriptions.json'),
         'utf8'
       );
       payload = JSON.parse(raw);

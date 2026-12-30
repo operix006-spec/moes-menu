@@ -1303,7 +1303,7 @@ async function run() {
   );
 
   // 1. Write machine-readable GEO & search files
-  await fs.mkdir(path.join(ROOT, 'api'), { recursive: true });
+  await fs.mkdir(path.join(ROOT, 'data'), { recursive: true });
   await fs.mkdir(path.join(ROOT, '.well-known', 'mcp'), { recursive: true });
 
   await Promise.all([
@@ -1314,7 +1314,7 @@ async function run() {
     fs.writeFile(path.join(ROOT, 'llms-full.txt'), generateLlmsFullTxt(catalog), 'utf8'),
     fs.writeFile(path.join(ROOT, 'openapi.json'), generateOpenApiJson(), 'utf8'),
     fs.writeFile(
-      path.join(ROOT, 'api', 'menu.json'),
+      path.join(ROOT, 'data', 'menu.json'),
       JSON.stringify(
         {
           generatedAt: catalog.generatedAt,
@@ -1328,7 +1328,7 @@ async function run() {
       'utf8'
     ),
     fs.writeFile(
-      path.join(ROOT, 'api', 'subscriptions.json'),
+      path.join(ROOT, 'data', 'subscriptions.json'),
       JSON.stringify(
         {
           generatedAt: catalog.generatedAt,

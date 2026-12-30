@@ -24,7 +24,7 @@ export async function GET(request) {
       catalog = await loadLiveCatalog();
     } catch (liveErr) {
       console.error('api/menu live Supabase fallback:', liveErr.message);
-      const raw = await fs.readFile(path.join(process.cwd(), 'api', 'menu.json'), 'utf8');
+      const raw = await fs.readFile(path.join(process.cwd(), 'data', 'menu.json'), 'utf8');
       catalog = JSON.parse(raw);
     }
 

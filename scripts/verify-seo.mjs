@@ -38,8 +38,8 @@ async function run() {
     'about.html',
     'contact.html',
     'privacy.html',
-    'api/menu.json',
-    'api/subscriptions.json',
+    'data/menu.json',
+    'data/subscriptions.json',
     '.well-known/ai-plugin.json',
     '.well-known/mcp/server-card.json',
     '.well-known/api-catalog',
@@ -80,8 +80,8 @@ async function run() {
   assert(llmsTxt.includes('When to use'), 'llms.txt missing When to use section');
   for (const jsonRel of [
     'openapi.json',
-    'api/menu.json',
-    'api/subscriptions.json',
+    'data/menu.json',
+    'data/subscriptions.json',
     '.well-known/ai-plugin.json',
     '.well-known/mcp/server-card.json',
     '.well-known/api-catalog',
