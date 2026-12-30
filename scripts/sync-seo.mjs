@@ -715,8 +715,7 @@ function generateOpenApiJson() {
         url: `${SITE_URL}/docs`
       },
       servers: [
-        { url: `${SITE_URL}/api/v1`, description: 'Production API v1 (recommended)' },
-        { url: SITE_URL, description: 'Root host' }
+        { url: SITE_URL, description: 'Production' }
       ],
       paths: {
         '/api/v1/menu': { get: menuOperation },
