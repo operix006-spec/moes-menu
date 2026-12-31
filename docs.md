@@ -1,9 +1,9 @@
 ---
-title: "Public API Documentation | Moe's PureBite Menu API"
-description: "Read-only JSON API for the Moe's PureBite gluten-free menu, prices in JOD and meal subscriptions in Amman, Jordan. No key needed, with OpenAPI 3.1."
+title: "Public REST API v1 Documentation | Moe's PureBite"
+description: "Read-only JSON REST API for the Moe's PureBite gluten-free menu, prices in JOD and meal subscriptions in Amman, Jordan. No key needed, with OpenAPI 3.1."
 url: https://www.moespurebite.com/docs
 language: en
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Moe's PureBite public API

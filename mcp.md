@@ -1,9 +1,9 @@
 ---
-title: "MCP Server for AI Assistants | Moe's PureBite"
+title: "Remote MCP Server (AI Assistants) | Moe's PureBite"
 description: "Connect an AI assistant to the Moe's PureBite gluten-free menu through the Model Context Protocol: dish search, prices, daily meals and opening hours."
 url: https://www.moespurebite.com/mcp
 language: en
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Moe's PureBite MCP server

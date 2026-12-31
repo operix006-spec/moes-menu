@@ -490,7 +490,7 @@ const CustomerApp = {
           </div>
           <div class="home-about-content">
             <span style="font-size: 0.8rem; font-weight: 800; color: var(--c-orange-text); letter-spacing: 0.1em; text-transform: uppercase;">${CustomerApp.T(homeContent, 'promiseSubtitle') || i18n("who_we_are")}</span>
-            <h2 class="home-about-title">${CustomerApp.T(homeContent, 'promiseTitle') || i18n("who_we_are")}</h2>
+            <h2 class="home-about-title">${(CustomerApp.T(homeContent, 'promiseTitle') || i18n("who_we_are")).replace(/Moe['’]?s\s+Pure\s+Bite/gi, "Moe's PureBite")}</h2>
             <p>${CustomerApp.T(homeContent, 'promiseText') || i18n("home_about_text")}</p>
             <a href="#about" class="btn-outline-compact">${i18n("read_our_story")}</a>
           </div>
@@ -567,9 +567,35 @@ const CustomerApp = {
   getFooterLinksHtml(withHome = false) {
     const isAr = MoeStore.getLang() === "ar";
     const links = isAr
-      ? [["/menu", i18n("nav_menu")], ["/subscriptions", i18n("nav_subscriptions")], ["/celiac", "دليل السيلياك"], ["/gluten-free", "ما هو الجلوتين"], ["/for-you", "لمن طعامنا"], ["/faq", "الأسئلة الشائعة"], ["/about", i18n("nav_about")], ["/contact", "التواصل والموقع"], ["/privacy", "الخصوصية"], ["/en", "English", "en"]]
-      : [["/en/menu", i18n("nav_menu")], ["/subscriptions", i18n("nav_subscriptions")], ["/en", "About & FAQ"], ["/contact", "Contact"], ["/privacy", "Privacy"]];
-    if (withHome) links.unshift(["/", i18n("nav_home")]);
+      ? [
+          ["/menu", i18n("nav_menu")],
+          ["/menu/burgers", "برجر خالي من الجلوتين"],
+          ["/menu/sandwiches", "شاورما وساندويشات"],
+          ["/menu/broasted", "بروستد وزنجر"],
+          ["/menu/tawasi", "تواصي عمّان"],
+          ["/subscriptions", i18n("nav_subscriptions")],
+          ["/celiac", "دليل السيلياك"],
+          ["/gluten-free", "ما هو الجلوتين"],
+          ["/for-you", "لمن طعامنا"],
+          ["/faq", "الأسئلة الشائعة"],
+          ["/about", i18n("nav_about")],
+          ["/contact", "التواصل والموقع"],
+          ["/privacy", "الخصوصية"],
+          ["/en", "English", "en"],
+          ["/docs", "API Docs", "en"],
+          ["/mcp", "MCP Server", "en"]
+        ]
+      : [
+          ["/en/menu", i18n("nav_menu")],
+          ["/en/subscriptions", i18n("nav_subscriptions")],
+          ["/en", "About & FAQ"],
+          ["/contact", "Contact"],
+          ["/privacy", "Privacy"],
+          ["/docs", "API Docs"],
+          ["/mcp", "MCP Server"],
+          ["/", "العربية", "ar"]
+        ];
+    if (withHome) links.unshift([isAr ? "/" : "/en", i18n("nav_home")]);
     return `
       <nav class="footer-links" aria-label="${isAr ? "روابط الموقع" : "Site links"}">
         ${links.map(([href, label, lang]) => `<a href="${href}"${lang ? ` lang="${lang}" hreflang="${lang}"` : ""}>${label}</a>`).join("")}
@@ -1960,13 +1986,7 @@ const CustomerApp = {
 
         <!-- 8. Minimal Footer -->
         <footer class="about-minimal-footer">
-          <nav aria-label="Site links" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:10px;font-size:0.8rem;font-weight:700;color:var(--c-forest);">
-            <a href="/">${i18n("nav_home")}</a>
-            <a href="/menu">${i18n("nav_menu")}</a>
-            <a href="/subscriptions">${i18n("nav_subscriptions")}</a>
-            <a href="/contact">${MoeStore.getLang() === "ar" ? "التواصل والموقع" : "Contact"}</a>
-            <a href="/privacy">${MoeStore.getLang() === "ar" ? "الخصوصية" : "Privacy"}</a>
-          </nav>
+          ${this.getFooterLinksHtml(true)}
           <p><span dir="ltr">© ${new Date().getFullYear()} ${settings.restaurantName || "Moe's PureBite"}</span> - ${i18n("footer_rights")}</p>
           <div style="margin-top: 12px; font-size: 0.85rem; color: var(--c-text-muted); display: flex; align-items: center; justify-content: center; gap: 6px;">
             <span>${i18n("powered_by")}</span>
@@ -1998,7 +2018,8 @@ const CustomerApp = {
             </div>
             <div class="location-header-info">
               <span class="location-eyebrow">${i18n("location_title")}</span>
-              <h2 class="location-main-address">${i18n("location_address")}</h2>
+              <h2 class="location-main-address">${i18n("location_heading")}</h2>
+              <address class="location-sub-text" style="font-style:normal;color:var(--c-forest);font-weight:700;margin-bottom:2px;">${i18n("location_address")}</address>
               <p class="location-sub-text">
                 <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                 <span>${i18n("location_sub")}</span>

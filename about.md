@@ -1,9 +1,9 @@
 ---
-title: "من نحن | Moe's PureBite، مطبخ خالي من الجلوتين في عمّان"
-description: "Moe's PureBite مطبخ في مرج الحمام مخصص بالكامل للأكل الخالي من الجلوتين، بتصريح من المؤسسة العامة للغذاء والدواء. تعرّف على طريقة عملنا."
+title: "من نحن وتصريح الغذاء والدواء عمّان | Moe's PureBite"
+description: "تعرّف على Moe's PureBite في مرج الحمام: أول مطبخ سحابي خالٍ 100% من الجلوتين في الأردن بتصريح JFDA وخصم 10% لجمعية مرضى السيلياك."
 url: https://www.moespurebite.com/about
 language: ar
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # من هو Moe's PureBite؟

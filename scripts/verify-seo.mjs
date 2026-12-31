@@ -46,7 +46,13 @@ for (const p of PAGES) {
   check(d.querySelectorAll('h1').length === 1, `${p}: ${d.querySelectorAll('h1').length} h1 headings`);
   check(d.documentElement.lang === (p.startsWith('/en') || ['/docs', '/mcp'].includes(p) ? 'en' : 'ar'), `${p}: wrong page language ${d.documentElement.lang}`);
   check(d.querySelector('link[rel="canonical"]')?.href === `${SITE_URL}${p === '/' ? '/' : p}`, `${p}: wrong canonical link`);
-  for (const n of ['og:title', 'og:description', 'og:image', 'og:url', 'twitter:card']) check(meta(n), `${p}: ${n} is missing`);
+  for (const n of ['og:title', 'og:description', 'og:image', 'og:url', 'twitter:card', 'twitter:title', 'twitter:description', 'twitter:image']) check(meta(n), `${p}: ${n} is missing`);
+  check(d.querySelectorAll('link[rel="alternate"][hreflang]').length >= 1, `${p}: hreflang is missing`);
+  if (p === '/') {
+    check(meta('msvalidate.01') === 'A5B49598E9CA2256E07FFDBEF01A56ED', '/: msvalidate.01 is missing');
+    check(!!d.querySelector('a[href="/docs"]'), '/: missing homepage link to /docs');
+    check(![...d.querySelectorAll('h2')].some(h => /Admin Login/i.test(h.textContent)), '/: hidden Admin Login h2 in public DOM');
+  }
   check(await exists(meta('og:image').replace(SITE_URL, '').slice(1)), `${p}: share picture is missing`);
   check(!/noindex/.test(meta('robots')), `${p}: hidden from search engines`);
   check(!/user-scalable=no|maximum-scale=1/.test(meta('viewport')), `${p}: zoom is blocked`);

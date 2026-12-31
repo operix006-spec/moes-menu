@@ -96,8 +96,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ==================================================================== menu
     {
       path: '/menu', image: 'menu', type: 'CollectionPage', short: 'المنيو', crumbs: home,
-      title: "منيو خالي من الجلوتين في عمّان | Moe's PureBite",
-      description: `منيو Moe's PureBite بالصور والأسعار: ${dishCount} طبقاً خالياً من الجلوتين من البرجر والشاورما والبروستد إلى التواصي. اطلب على واتساب من مرج الحمام، عمّان.`,
+      title: "منيو خالي من الجلوتين بالأسعار في عمّان | Moe's PureBite",
+      description: `تصفّح ${dishCount} طبقاً خالياً من الجلوتين في عمّان بالصور والأسعار: برجر، شاورما، بروستد، وجبات يومية، سلطات وتواصي من ${jod(cheapest)}. توصيل واستلام.`,
       h1: 'منيو خالي من الجلوتين في عمّان',
       answer: `عندنا ${dishCount} طبقاً، وكلها خالية من الجلوتين: برجر، شاورما، بروستد، وجبات يومية مع الأرز، سلطات وتواصي. الأسعار تبدأ من ${jod(cheapest)}، والطلب على واتساب للتوصيل أو الاستلام من مرج الحمام.`,
       actions: [['ابدأ الطلب', '/#menu', 'main'], waBtn("مرحباً Moe's PureBite، عندي سؤال عن المنيو.")],
@@ -113,8 +113,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ================================================================= burgers
     {
       path: '/menu/burgers', image: 'burgers', type: 'CollectionPage', short: 'البرجر', crumbs: menuCrumbs,
-      title: "برجر خالي من الجلوتين في عمّان | Moe's PureBite",
-      description: `برجر لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك وفاير وباربيكيو، سنجل أو دبل أو وجبة مع بطاطا. الأسعار من ${jod(min(inCat('burgers')))}.`,
+      title: "برجر لحم ودجاج خالي من الجلوتين عمّان | Moe's PureBite",
+      description: `برجر لحم بقري طازج وزنجر في خبز خالٍ 100% من الجلوتين وبطاطا بزيت معزول من ${jod(min(inCat('burgers')))}. خالٍ من التلوث التبادلي في مرج الحمام، عمّان.`,
       h1: 'برجر خالي من الجلوتين في عمّان',
       answer: `نحضّر برجر لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك، فاير بالهلابينو، وباربيكيو. تختار سنجل 100 غرام أو دبل 200 غرام، وحده أو وجبة مع بطاطا ومشروب، والسعر من ${jod(min(inCat('burgers')))}.`,
       actions: [orderBtn('burgers', 'اطلب برجر'), waBtn('مرحباً، عندي سؤال عن البرجر الخالي من الجلوتين.')],
@@ -133,8 +133,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ============================================================== sandwiches
     {
       path: '/menu/sandwiches', image: 'sandwiches', type: 'CollectionPage', short: 'الساندويشات والشاورما', crumbs: menuCrumbs,
-      title: "شاورما وساندويشات خالية من الجلوتين في عمّان | Moe's PureBite",
-      description: `شاورما دجاج، زنجر، فاهيتا وباربيكيو تشيكن في خبز خالي من الجلوتين، من ${jod(min(inCat('sandwiches-quesadilla')))}. اطلب على واتساب من مرج الحمام، عمّان.`,
+      title: "شاورما وساندويشات خالية من الجلوتين عمّان | Moe's PureBite",
+      description: `شاورما دجاج، زنجر راب، فاهيتا وباربيكيو في خبز وتتبيلات خالية 100% من الجلوتين من ${jod(min(inCat('sandwiches-quesadilla')))} في عمّان. آمن تماماً لمرضى السيلياك.`,
       h1: 'شاورما وساندويشات خالية من الجلوتين',
       answer: `نعم، توجد في عمّان شاورما خالية من الجلوتين. نحضّر شاورما الدجاج بتوابل وخبز خاليين من الجلوتين مع المثومة والمخلل، ومعها زنجر وفاهيتا وباربيكيو تشيكن. الأسعار من ${jod(min(inCat('sandwiches-quesadilla')))}.`,
       actions: [orderBtn('sandwiches-quesadilla', 'اطلب ساندويش'), waBtn('مرحباً، عندي سؤال عن الساندويشات الخالية من الجلوتين.')],
@@ -152,8 +152,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ================================================================ broasted
     {
       path: '/menu/broasted', image: 'broasted', type: 'CollectionPage', short: 'الدجاج والبروستد', crumbs: menuCrumbs,
-      title: "بروستد خالي من الجلوتين في عمّان | Moe's PureBite",
-      description: `بروستد دجاج مقرمش خالي من الجلوتين في مرج الحمام: 4 قطع بـ ${jod(byId['broasted-4']?.basePrice ?? 6)}، و8 قطع بـ ${jod(byId['broasted-8']?.basePrice ?? 11)}، وزنجر بوكس مع صوص من اختيارك.`,
+      title: "بروستد وزنجر بوكس خالي من الجلوتين عمّان | Moe's PureBite",
+      description: `دجاج بروستد مقرمش بخلطة وصوصات خالية من الجلوتين ومقالي معزولة في عمّان: 4 قطع (${jod(byId['broasted-4']?.basePrice ?? 6)}) أو 8 قطع (${jod(byId['broasted-8']?.basePrice ?? 11)}) وزنجر بوكس (${jod(byId['zinger-box']?.basePrice ?? 3.99)}).`,
       h1: 'بروستد خالي من الجلوتين',
       answer: `بروستد دجاج مقرمش بتغطية خالية من الجلوتين، مع بطاطا ومثومة: 4 قطع بـ ${jod(byId['broasted-4']?.basePrice ?? 6)}، و8 قطع بـ ${jod(byId['broasted-8']?.basePrice ?? 11)}. وعندنا زنجر بوكس من 3 قطع تندر بـ ${jod(byId['zinger-box']?.basePrice ?? 3.99)}.`,
       actions: [orderBtn('chicken-boxes', 'اطلب بروستد'), waBtn('مرحباً، عندي سؤال عن البروستد الخالي من الجلوتين.')],
@@ -171,8 +171,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ============================================================= daily meals
     {
       path: '/menu/daily-meals', image: 'daily-meals', type: 'CollectionPage', short: 'الوجبات اليومية', crumbs: menuCrumbs,
-      title: "وجبات يومية خالية من الجلوتين في عمّان | Moe's PureBite",
-      description: `وجبات غداء خالية من الجلوتين مع الأرز أو البطاطا: برياني، كاجو، سويت أند سور وتيمبورا، دجاج أو روبيان، من ${jod(min(daily))}. توصيل واستلام في عمّان.`,
+      title: "وجبات غداء يومية خالية من الجلوتين عمّان | Moe's PureBite",
+      description: `وجبات غداء دجاج وروبيان خالية من الجلوتين في عمّان بصويا صوص وتيمبورا خالية من القمح: برياني، كاجو وسويت أند سور بدءاً من ${jod(min(daily))}.`,
       h1: 'وجبات يومية خالية من الجلوتين',
       answer: `وجبات كاملة للغداء أو العشاء، دجاج أو روبيان مع الأرز أو البطاطا: كاجو، برياني، سويت أند سور، تيمبورا وبيتزايولا. كلها خالية من الجلوتين، والصويا صوص أيضاً، والأسعار من ${jod(min(daily))}.`,
       actions: [orderBtn('daily-meals', 'اطلب وجبتك'), ['شاهد الاشتراك', '/subscriptions', '']],
@@ -191,8 +191,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ================================================================== tawasi
     {
       path: '/menu/tawasi', image: 'tawasi', type: 'CollectionPage', short: 'التواصي', crumbs: menuCrumbs,
-      title: "تواصي خالية من الجلوتين: مندي وكبسة وأوزي في عمّان",
-      description: `مطبخ تواصي خالي من الجلوتين في عمّان: مندي، كبسة، أوزي، زرب وقدرة خليلية بالدجاج أو الخروف، من ${jod(min(inCat('main-dishes')))}. الطلب قبل 24 ساعة.`,
+      title: "تواصي خالية من الجلوتين: مندي وكبسة عمّان | Moe's PureBite",
+      description: `اطلب تواصي عائلية خالية من الجلوتين في عمّان قبل 24 ساعة: مندي، كبسة، أوزي، زرب، قدرة وكفتة بالدجاج أو الخروف بدءاً من ${jod(min(inCat('main-dishes')))} شاملة الجمعة.`,
       h1: 'تواصي خالية من الجلوتين في عمّان',
       answer: `نطبخ تواصي للعائلة والعزائم خالية من الجلوتين: مندي، كبسة، برياني، أوزي، زرب، زربيان وقدرة خليلية، بالدجاج أو لحم الخروف. الأسعار من ${jod(min(inCat('main-dishes')))}، والطلب قبل 24 ساعة، ونستقبل تواصي يوم الجمعة أيضاً.`,
       actions: [orderBtn('main-dishes', 'اختر التوصية'), ['احجز على واتساب', wa("مرحباً Moe's PureBite، أريد حجز توصية خالية من الجلوتين."), 'wa']],
@@ -211,8 +211,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // =================================================================== about
     {
       path: '/about', image: 'about', type: 'AboutPage', short: 'من نحن', crumbs: home,
-      title: "من نحن | Moe's PureBite، مطبخ خالي من الجلوتين في عمّان",
-      description: "Moe's PureBite مطبخ في مرج الحمام مخصص بالكامل للأكل الخالي من الجلوتين، بتصريح من المؤسسة العامة للغذاء والدواء. تعرّف على طريقة عملنا.",
+      title: "من نحن وتصريح الغذاء والدواء عمّان | Moe's PureBite",
+      description: "تعرّف على Moe's PureBite في مرج الحمام: أول مطبخ سحابي خالٍ 100% من الجلوتين في الأردن بتصريح JFDA وخصم 10% لجمعية مرضى السيلياك.",
       h1: "من هو Moe's PureBite؟",
       answer: "Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص بالكامل للأكل الخالي من الجلوتين. نقدّم التوصيل والاستلام بدون صالة طعام، ومعنا تصريح من المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين.",
       actions: [['تصفح المنيو', '/menu', 'main'], ['تواصل معنا', '/contact', '']],
@@ -225,21 +225,21 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ================================================================= contact
     {
       path: '/contact', image: 'home', type: 'ContactPage', short: 'التواصل والموقع', crumbs: home,
-      title: "التواصل والموقع وساعات العمل | Moe's PureBite مرج الحمام",
-      description: `مطبخ Moe's PureBite في مرج الحمام مقابل فندق قرية العنب، عمّان. هاتف وواتساب ${b.phoneDisplay}. ساعات العمل ومناطق التوصيل والموقع على الخريطة.`,
+      title: "العنوان وساعات العمل والتوصيل عمّان | Moe's PureBite",
+      description: `موقع Moe's PureBite: شارع الأميرة تغريد بن محمد 12، مرج الحمام مقابل فندق قرية العنب. هاتف/واتساب ${b.phoneDisplay}. العمل 12م–9م والتوصيل في عمّان.`,
       h1: 'التواصل والموقع وساعات العمل',
-      answer: `مطبخنا في مرج الحمام في عمّان، مقابل فندق قرية العنب. نعمل ${hoursAr}، والجمعة للتواصي المحجوزة مسبقاً. للطلب والاستفسار: ${phone}، اتصالاً أو واتساب.`,
+      answer: `مطبخنا في شارع الأميرة تغريد بن محمد 12، مرج الحمام، عمّان (مقابل فندق قرية العنب). نعمل ${hoursAr}، والجمعة للتواصي المحجوزة مسبقاً. للطلب والاستفسار: ${phone}، اتصالاً أو واتساب.`,
       actions: [['راسلنا على واتساب', wa("مرحباً Moe's PureBite، عندي استفسار."), 'wa'], ['افتح الموقع على الخريطة', b.mapsUrl, '']],
       body: section('ساعات العمل', table('ساعات العمل بتوقيت عمّان', ['اليوم', 'الوقت'], [['السبت إلى الخميس', `${hour(open)} – ${hour(close)}`], ['الجمعة', 'تواصي محجوزة مسبقاً فقط']]))
-        + section('التوصيل والاستلام', `${list([`<b>الاستلام:</b> من المطبخ في مرج الحمام، بعد تأكيد الطلب.`, '<b>توصيل الطلبات:</b> عبر تطبيق أشيائي (My Things)، أو اسألنا على واتساب.', `<b>توصيل الاشتراكات:</b> ضمن ${b.deliveryRadiusKm} كم من المطبخ، مثل ${areasAr}. خارجها ننسّق معك مسبقاً.`])}<p>لا توجد صالة طعام.</p>`)
+        + section('التوصيل إلى مناطق عمّان (مرج الحمام، عبدون، الصويفية، الدوار السابع، البنيات، دير غبار)', `${list([`<b>الاستلام:</b> من المطبخ في شارع الأميرة تغريد بن محمد 12، مرج الحمام، عمّان، بعد تأكيد الطلب.`, '<b>توصيل الطلبات:</b> عبر تطبيق أشيائي (My Things)، أو التنسيق المباشر على واتساب.', `<b>توصيل الاشتراكات:</b> ضمن ${b.deliveryRadiusKm} كم من المطبخ، ويشمل ${areasAr}، خلدا ودابوق. خارجها ننسّق معك مسبقاً.`])}<p>لا توجد صالة طعام (مطبخ سحابي للتوصيل والاستلام فقط). الدفع نقداً عند الاستلام أو عبر CliQ.</p>`)
         + section('تابعنا', `<p class="chips"><a href="${esc(b.instagramUrl)}" rel="noopener">إنستغرام</a><a href="${esc(b.facebookUrl)}" rel="noopener">فيسبوك</a></p>`),
       faq: []
     },
     // ================================================================= privacy
     {
       path: '/privacy', image: 'home', type: 'WebPage', short: 'الخصوصية', crumbs: home,
-      title: "الخصوصية وسياسة الطلب وسلامة الغذاء | Moe's PureBite",
-      description: 'ما الذي يحفظه موقعنا على جهازك، وكيف يُؤكَّد طلبك على واتساب، وما الذي يجب أن تخبرنا به عن الحساسية قبل الطلب.',
+      title: "الخصوصية وسياسة الطلب والدفع وسلامة الغذاء | Moe's PureBite",
+      description: 'سياسة التخزين المحلي بالمتصفح، آلية تأكيد الطلبات عبر واتساب دون بطاقات بنكية، وإجراءات عزل مسببات الحساسية الغذائية الإضافية.',
       h1: 'الخصوصية وسياسة الطلب',
       answer: 'لا نطلب منك حساباً ولا بيانات بطاقة. الموقع يحفظ لغتك وسلة مشترياتك على جهازك فقط، والطلب لا يصلنا إلا عندما ترسله بنفسك على واتساب.',
       actions: [],
@@ -252,8 +252,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ===================================================================== faq
     {
       path: '/faq', image: 'menu', type: 'WebPage', short: 'الأسئلة الشائعة', crumbs: home,
-      title: "أسئلة شائعة عن الأكل الخالي من الجلوتين | Moe's PureBite",
-      description: 'إجابات قصيرة عن الطلب والتوصيل والاشتراك، وعن أمان الأكل لمرضى السيلياك في مطبخ Moe\'s PureBite في عمّان.',
+      title: "أسئلة شائعة عن السيلياك والتوصيل عمّان | Moe's PureBite",
+      description: 'كل ما تحتاج معرفته عن أمان المطبخ لمرضى السيلياك، مناطق التوصيل في عمّان، الدفع (نقداً أو CliQ)، التواصي، وتجميد الاشتراكات في Moe\'s PureBite.',
       h1: 'الأسئلة الشائعة',
       answer: `هنا إجابات أكثر الأسئلة التي تصلنا عن الأمان لمرضى السيلياك، والطلب والتوصيل، والاشتراكات. إذا لم تجد سؤالك، راسلنا على ${phone}.`,
       actions: [['تصفح المنيو', '/menu', 'main'], waBtn("مرحباً Moe's PureBite، عندي سؤال.")],
@@ -280,8 +280,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ================================================================== celiac
     {
       path: '/celiac', image: 'about', type: 'Article', short: 'دليل السيلياك', crumbs: home,
-      title: 'مرض السيلياك: الأعراض والفحص والأكل المسموح | دليل عملي',
-      description: 'ما هو السيلياك، وما أعراضه عند الكبار والأطفال، وكيف يُشخّص، وما المسموح والممنوع، والفرق بينه وبين حساسية القمح. مع مصادر طبية.',
+      title: "دليل مرض السيلياك والأكل المسموح | Moe's PureBite عمّان",
+      description: 'دليل طبي موثّق لمرض السيلياك: الأعراض عند الكبار والأطفال، الفحص قبل ترك الجلوتين، جدول الأكل المسموح والممنوع، والفرق عن حساسية القمح.',
       h1: 'مرض السيلياك: الأعراض والفحص والأكل',
       answer: 'السيلياك مرض مناعي مزمن: عندما يأكل المصاب به الجلوتين، يهاجم جهاز المناعة بطانة الأمعاء الدقيقة ويؤذيها. يصيب نحو 1% من الناس، وعلاجه حمية خالية من الجلوتين مدى الحياة تحت إشراف الطبيب.',
       actions: [['ماذا آكل؟', '#food', 'main'], ['أين يوجد الجلوتين؟', '/gluten-free', '']],
@@ -315,8 +315,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     // ============================================================= gluten-free
     {
       path: '/gluten-free', image: 'daily-meals', type: 'Article', short: 'ما هو الجلوتين', crumbs: home,
-      title: 'ما هو الجلوتين وأين يوجد؟ جدول الأكل المسموح والممنوع',
-      description: 'هل الأرز والشوفان والبرغل والفريكة والبطاطا والمنسف فيها جلوتين؟ جدول واضح بالأكل الأردني، مع أماكن الجلوتين المخفي وطريقة قراءة الملصق.',
+      title: "ما هو الجلوتين؟ جدول الأكل الأردني | Moe's PureBite",
+      description: 'هل المنسف والبرغل والفريكة والشوفان والأرز فيها جلوتين؟ جدول واضح للأكل الأردني، أماكن الجلوتين المخفي، وطريقة قراءة الملصقات الغذائية.',
       h1: 'ما هو الجلوتين وأين يوجد؟',
       answer: 'الجلوتين بروتين موجود طبيعياً في القمح والشعير والجاودار، وهو الذي يعطي العجين مرونته. تجده في الخبز والمعكرونة والبرغل والفريكة والسميد، ويختبئ أحياناً في الصوصات والمقليات. الأرز والذرة والبطاطا والبقول خالية منه بطبيعتها.',
       actions: [['شاهد الجدول', '#table', 'main'], ['دليل السيلياك', '/celiac', '']],
@@ -357,7 +357,7 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     {
       path: '/for-you', image: 'subscriptions', type: 'WebPage', short: 'لمن طعامنا', crumbs: home,
       title: "لمن يناسب الأكل الخالي من الجلوتين؟ | Moe's PureBite",
-      description: 'مرضى السيلياك، من عنده حساسية قمح، أهل الأطفال، الموظفون، أصحاب العزائم وزوار عمّان: ماذا يناسب كل واحد من منيو خالي من الجلوتين.',
+      description: 'دليل مخصص لمرضى السيلياك، حساسية القمح، الأطفال، مرضى السكري النوع الأول، الموظفين، أصحاب العزائم، وزوار عمّان لطلب أكل آمن في الأردن.',
       h1: 'لمن يناسب طعامنا؟',
       answer: 'طعامنا أولاً لمرضى السيلياك ومن عندهم حساسية من القمح أو الجلوتين. ويناسب أيضاً عائلاتهم وضيوفهم، والموظف الذي يريد غداء جاهزاً، والزائر الذي يبحث عن أكل خالٍ من الجلوتين في عمّان.',
       actions: [['تصفح المنيو', '/menu', 'main'], ['شاهد الاشتراك', '/subscriptions', '']],
@@ -379,11 +379,11 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
   // ================================================================= English
   pages.push({
     lang: 'en', path: '/en', image: 'home', type: 'WebPage', short: 'English', crumbs: [], alternate: { ar: '/', en: '/en' },
-    title: "Gluten-Free Restaurant in Amman, Jordan | Moe's PureBite",
-    description: "A dedicated gluten-free kitchen in Marj Al-Hamam, Amman: burgers, shawarma, broasted chicken, mandi, kabsa and meal plans, suitable for celiac disease.",
-    h1: 'Gluten-free restaurant in Amman, Jordan',
-    answer: `Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Everything we cook is gluten-free, from burgers and shawarma to mandi trays, and it suits people with celiac disease. Order on WhatsApp for delivery or pickup, ${hoursEn}.`,
-    actions: [['See the menu', '/en/menu', 'main'], ['Message us on WhatsApp', wa("Hello Moe's PureBite! I have a question about gluten-free food."), 'wa']],
+    title: "100% Gluten-Free Restaurant in Amman | Moe's PureBite",
+    description: "Dedicated celiac-safe gluten-free cloud kitchen in Marj Al-Hamam, Amman: burgers, shawarma, fried chicken, Tawasi trays & meal plans. Delivery & pickup.",
+    h1: '100% Gluten-Free Restaurant & Kitchen in Amman, Jordan',
+    answer: `Moe's PureBite is a dedicated gluten-free kitchen at 12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman. Everything we cook is gluten-free, from burgers and shawarma to mandi trays, and it suits people with celiac disease. Order on WhatsApp for delivery or pickup, ${hoursEn}. Pay cash on delivery or via CliQ.`,
+    actions: [['See the menu', '/en/menu', 'main'], ['Meal subscriptions', '/en/subscriptions', ''], ['Message us on WhatsApp', wa("Hello Moe's PureBite! I have a question about gluten-free food."), 'wa']],
     body: section('What can you eat here?', list([
       `<b>Burgers:</b> fresh beef in gluten-free buns, from ${jod(min(inCat('burgers')), 'en')}.`,
       `<b>Shawarma and wraps:</b> chicken shawarma, zinger, fajita and BBQ chicken, from ${jod(min(inCat('sandwiches-quesadilla')), 'en')}.`,
@@ -392,8 +392,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
       `<b>Tawasi trays:</b> mandi, kabsa, ouzi, zarb and more, ordered 24 hours ahead.`
     ]))
       + section('Is it safe for celiac disease?', "<p>No food with gluten is prepared in our kitchen. We use dedicated equipment and follow steps that prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration to prepare and sell gluten-free food. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.</p>")
-      + section('Meal subscriptions', `<p>Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four weeks. Delivery covers ${b.deliveryRadiusKm} km around the kitchen, including ${areasEn}.</p>${plansTable(true)}<p><a href="/subscriptions">See the full schedule</a></p>`)
-      + section('Find us', `<p>Marj Al-Hamam, Amman, opposite Grape Village Hotel. Open ${hoursEn}. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp ${phone}.</p><p><a href="${esc(b.mapsUrl)}" rel="noopener">Open in Google Maps</a></p>`),
+      + section('Meal subscriptions', `<p>Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four weeks. Delivery covers ${b.deliveryRadiusKm} km around the kitchen, including ${areasEn}.</p>${plansTable(true)}<p><a href="/en/subscriptions">See English subscription plans &amp; policies</a> · <a href="/subscriptions">Interactive Arabic schedule builder</a></p>`)
+      + section('Find us', `<p>12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan. Open ${hoursEn}. Friday is for Tawasi trays booked 24 hours in advance. Delivery &amp; pickup only (no dine-in). Call or WhatsApp ${phone}.</p><p><a href="${esc(b.mapsUrl)}" rel="noopener">Open in Google Maps</a></p>`),
     faq: [
       ['Is shawarma gluten-free in Jordan?', 'Usually not. The bread is wheat, and some marinades contain flour or regular soy sauce. Our chicken shawarma is made with gluten-free bread and spices.'],
       ['Is mansaf gluten-free?', 'The lamb and rice are, but it is served on shrak, a wheat bread, and some cooks thicken the yogurt with flour. Ask about both. We do not have mansaf on our menu at the moment.'],
@@ -405,14 +405,36 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
   pages.push({
     lang: 'en', path: '/en/menu', image: 'menu', type: 'CollectionPage', short: 'Menu', crumbs: [['Home', '/en']], alternate: { ar: '/menu', en: '/en/menu' },
     title: "Gluten-Free Menu with Prices in Amman | Moe's PureBite",
-    description: `All ${dishCount} gluten-free dishes with photos and prices in JOD: burgers, shawarma, broasted chicken, daily rice meals, salads and tawasi trays in Amman.`,
+    description: `Explore ${dishCount} celiac-safe gluten-free dishes in Amman with JOD prices: beef burgers, shawarma, crispy broasted chicken, daily rice meals & Tawasi trays.`,
     h1: 'Gluten-free menu with prices',
-    answer: `Our menu has ${dishCount} dishes and all of them are gluten-free, including the bread and sauces. Prices start at ${jod(cheapest, 'en')}. Order on WhatsApp for delivery or pickup from Marj Al-Hamam, Amman.`,
+    answer: `Our menu has ${dishCount} dishes and all of them are gluten-free, including the bread and sauces. Prices start at ${jod(cheapest, 'en')}. Order on WhatsApp for delivery or pickup from 12 Princess Taghrid Mohammad St., Marj Al-Hamam, Amman.`,
     actions: [['Start an order', '/#menu', 'main'], ['Message us on WhatsApp', wa("Hello Moe's PureBite! I have a question about the menu."), 'wa']],
     menu: categories,
     body: `<nav class="chips" aria-label="Menu sections">${categories.map(c => `<a href="#cat-${c.id}">${esc(c.name)}</a>`).join('')}</nav>`
-      + categories.map((c, i) => section(esc(c.name), (c.id === 'main-dishes' ? `<p>Tawasi are large trays cooked to order. Please book 24 hours ahead.</p>${tawasiTable(true)}` : '') + grid(inCat(c.id), { en: true, eager: i === 0 }), `cat-${c.id}`)).join('\n'),
+      + categories.map((c, i) => section(esc(c.name), (c.id === 'main-dishes' ? `<p>Tawasi are traditional Jordanian &amp; Arabic family rice trays cooked fresh to order. Please book 24 hours ahead (available Friday too).</p>${tawasiTable(true)}` : '') + grid(inCat(c.id), { en: true, eager: i === 0 }), `cat-${c.id}`)).join('\n'),
     faq: []
+  });
+  pages.push({
+    lang: 'en', path: '/en/subscriptions', image: 'subscriptions', type: 'WebPage', short: 'Subscriptions', crumbs: [['Home', '/en']], alternate: { ar: '/subscriptions', en: '/en/subscriptions' },
+    title: "Gluten-Free Meal Subscriptions in Amman | Moe's PureBite",
+    description: `14-day (50–60 JOD) and monthly (95–110 JOD) 100% gluten-free meal subscriptions in Amman, with 4-week rotation, pause flexibility & ${b.deliveryRadiusKm} km delivery.`,
+    h1: '100% Gluten-Free Meal Subscriptions in Amman',
+    answer: `Subscribe for 14 days or a full month (5 or 6 meals per week) starting at ${jod(cheapestPlan, 'en')}. Every meal is cooked in our JFDA-licensed dedicated gluten-free kitchen at 12 Princess Taghrid Mohammad St., Marj Al-Hamam, with ${b.deliveryRadiusKm} km Amman delivery and pickup.`,
+    actions: [['Interactive Arabic Builder', '/subscriptions', 'main'], ['Book on WhatsApp', wa("Hello Moe's PureBite! I would like to start a gluten-free meal subscription."), 'wa']],
+    body: section('Subscription Plans & Prices (JOD)', plansTable(true))
+      + section('How Daily Ordering, Cutoff & Pause Policies Work', steps([
+        'Choose your package duration (14 days or 1 month) and weekly cadence (5 days Sun–Thu, or 6 days Sat–Thu; Friday is off).',
+        'Orders placed before 11:00 AM (Amman time) receive the current day menu; orders after 11:00 AM schedule the next operating day.',
+        'Need to pause or freeze remaining meals? Message us on WhatsApp at least 24 hours ahead so unused days carry forward without penalty.',
+        'Pay cash on delivery/pickup or via CliQ transfer in Jordan — no online credit card required.'
+      ]))
+      + section('Amman Delivery Coverage (10 km Radius)', `<p>Subscription delivery covers a ${b.deliveryRadiusKm} km radius around Marj Al-Hamam, including ${areasEn}. Orders outside this zone can be coordinated in advance via ${phone}.</p>`),
+    faq: [
+      ['How much do gluten-free meal plans cost in Amman?', plans.map(p => `${p.en[0]}, ${p.en[1]} (${p.meals} meals): ${jod(p.price, 'en')}`).join('; ') + '.'],
+      ['Which areas in Amman are covered for delivery?', `Standard subscription delivery covers within ${b.deliveryRadiusKm} km of Marj Al-Hamam, including ${areasEn}.`],
+      ['Can I pause or freeze my subscription?', 'Yes. Contact us on WhatsApp at least 24 hours ahead to freeze or reschedule upcoming meal days.'],
+      ['Are the subscription meals safe for celiac disease?', 'Yes. All 51 rotating meals are prepared in a 100% gluten-free JFDA-licensed kitchen with dedicated equipment.']
+    ]
   });
 
   for (const p of pages) if (p.path === '/menu') p.alternate = { ar: '/menu', en: '/en/menu' };
@@ -421,8 +443,8 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
   const code = t => `<pre dir="ltr" tabindex="0"><code>${esc(t)}</code></pre>`;
   pages.push({
     lang: 'en', path: '/docs', image: 'menu', type: 'WebPage', short: 'API docs', crumbs: [['Home', '/en']],
-    title: "Public API Documentation | Moe's PureBite Menu API",
-    description: "Read-only JSON API for the Moe's PureBite gluten-free menu, prices in JOD and meal subscriptions in Amman, Jordan. No key needed, with OpenAPI 3.1.",
+    title: "Public REST API v1 Documentation | Moe's PureBite",
+    description: "Read-only JSON REST API for the Moe's PureBite gluten-free menu, prices in JOD and meal subscriptions in Amman, Jordan. No key needed, with OpenAPI 3.1.",
     h1: "Moe's PureBite public API",
     answer: `The API returns our live gluten-free menu, prices in JOD and subscription plans as JSON. It is read-only, needs no key, and is described in an OpenAPI 3.1 file. An MCP server with the same data is available for AI assistants.`,
     actions: [['OpenAPI file', '/openapi.json', 'main'], ['MCP server', '/mcp', '']],
@@ -434,7 +456,7 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
   });
   pages.push({
     lang: 'en', path: '/mcp', image: 'menu', type: 'WebPage', short: 'MCP server', crumbs: [['Home', '/en']],
-    title: "MCP Server for AI Assistants | Moe's PureBite",
+    title: "Remote MCP Server (AI Assistants) | Moe's PureBite",
     description: "Connect an AI assistant to the Moe's PureBite gluten-free menu through the Model Context Protocol: dish search, prices, daily meals and opening hours.",
     h1: "Moe's PureBite MCP server",
     answer: 'This server lets an AI assistant read our live gluten-free menu, prices, daily subscription meals and opening hours through the Model Context Protocol. It is public, read-only and needs no login.',
@@ -455,7 +477,7 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
     ['كيف أشترك؟', 'اختر المدة وعدد الوجبات في هذه الصفحة، ثم أرسل اختيارك على واتساب لنؤكد الموعد والعنوان. لا يوجد دفع إلكتروني في الموقع.']
   ];
   const subscription = {
-    lang: 'ar', path: '/subscriptions', image: 'subscriptions', type: 'WebPage', short: 'الاشتراكات', crumbs: home,
+    lang: 'ar', path: '/subscriptions', image: 'subscriptions', type: 'WebPage', short: 'الاشتراكات', crumbs: home, alternate: { ar: '/subscriptions', en: '/en/subscriptions' },
     title: "اشتراك وجبات خالية من الجلوتين في عمّان | Moe's PureBite",
     description: `اشتراك وجبات خالية من الجلوتين في عمّان: 14 يوماً أو شهر، 5 أو 6 وجبات أسبوعياً، من ${jod(cheapestPlan)}. جدول متجدد على 4 أسابيع وتوصيل ضمن ${b.deliveryRadiusKm} كم.`,
     h1: 'منيو الاشتراكات (خالي من الجلوتين)',

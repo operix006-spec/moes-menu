@@ -6,10 +6,10 @@ const CART = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 
 export const NAV = {
   ar: [['/', 'الرئيسية'], ['/menu', 'المنيو'], ['/subscriptions', 'الاشتراكات'], ['/menu/tawasi', 'التواصي'], ['/celiac', 'دليل السيلياك'], ['/gluten-free', 'ما هو الجلوتين'], ['/for-you', 'لمن طعامنا'], ['/faq', 'الأسئلة الشائعة'], ['/about', 'من نحن'], ['/contact', 'التواصل والموقع']],
-  en: [['/en', 'Home'], ['/en/menu', 'Menu'], ['/subscriptions', 'Subscriptions'], ['/contact', 'Contact'], ['/docs', 'API docs'], ['/mcp', 'MCP server']]
+  en: [['/en', 'Home'], ['/en/menu', 'Menu'], ['/en/subscriptions', 'Subscriptions'], ['/contact', 'Contact'], ['/docs', 'API docs'], ['/mcp', 'MCP server']]
 };
 const FOOT = {
-  ar: [...NAV.ar.filter(l => l[0] !== '/menu/tawasi'), ['/privacy', 'الخصوصية'], ['/docs', 'API للمطورين']],
+  ar: [...NAV.ar.filter(l => l[0] !== '/menu/tawasi'), ['/menu/tawasi', 'تواصي عمّان'], ['/privacy', 'الخصوصية'], ['/docs', 'API Docs'], ['/mcp', 'MCP Server']],
   en: [...NAV.en, ['/privacy', 'Privacy']]
 };
 
@@ -17,17 +17,23 @@ export function head(page, ctx, { css = '', preload = '', nodes = [] } = {}) {
   const url = SITE + page.path;
   const image = SITE + (ctx.share[page.image] || ctx.share.home);
   const alt = page.alternate;
+  const isHome = page.path === '/';
+  const altLocale = page.lang === 'en' ? 'ar_JO' : 'en_US';
+  const hreflangTags = alt
+    ? `  <link rel="alternate" hreflang="ar" href="${SITE + alt.ar}">\n  <link rel="alternate" hreflang="en" href="${SITE + alt.en}">\n  <link rel="alternate" hreflang="x-default" href="${SITE + alt.ar}">\n`
+    : `  <link rel="alternate" hreflang="${page.lang}" href="${url}">\n`;
   return `  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${esc(page.title)}</title>
+${isHome ? '  <meta name="msvalidate.01" content="A5B49598E9CA2256E07FFDBEF01A56ED">\n' : ''}  <title>${esc(page.title)}</title>
   <meta name="description" content="${esc(page.description)}">
   <link rel="canonical" href="${url}">
-${alt ? `  <link rel="alternate" hreflang="ar" href="${SITE + alt.ar}">\n  <link rel="alternate" hreflang="en" href="${SITE + alt.en}">\n  <link rel="alternate" hreflang="x-default" href="${SITE + alt.ar}">\n` : ''}  <link rel="alternate" type="text/markdown" href="${SITE}${page.path === '/' ? '/index' : page.path}.md">
+${hreflangTags}  <link rel="alternate" type="text/markdown" href="${SITE}${page.path === '/' ? '/index' : page.path}.md">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#063B29">
   <meta property="og:type" content="${page.type === 'Article' ? 'article' : 'website'}">
   <meta property="og:site_name" content="Moe's PureBite">
   <meta property="og:locale" content="${page.lang === 'en' ? 'en_US' : 'ar_JO'}">
+  <meta property="og:locale:alternate" content="${altLocale}">
   <meta property="og:title" content="${esc(page.title)}">
   <meta property="og:description" content="${esc(page.description)}">
   <meta property="og:url" content="${url}">
@@ -36,6 +42,10 @@ ${alt ? `  <link rel="alternate" hreflang="ar" href="${SITE + alt.ar}">\n  <link
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="${esc(page.h1.replace(/<[^>]+>/g, ''))}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${esc(page.title)}">
+  <meta name="twitter:description" content="${esc(page.description)}">
+  <meta name="twitter:image" content="${image}">
+  <meta name="twitter:image:alt" content="${esc(page.h1.replace(/<[^>]+>/g, ''))}">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
@@ -86,7 +96,7 @@ ${sources}
 </main>
 <footer>
 <nav class="flinks" aria-label="${en ? 'Site links' : 'روابط الموقع'}">${FOOT[page.lang].map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</nav>
-<p>${en ? 'Marj Al-Hamam, Amman, opposite Grape Village Hotel' : 'مرج الحمام، عمّان، مقابل فندق قرية العنب'}</p>
+<p>${en ? '12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan' : 'شارع الأميرة تغريد بن محمد 12، مرج الحمام (مقابل فندق قرية العنب)، عمّان 11732، الأردن'}</p>
 <p><a href="tel:${b.phoneE164}" dir="ltr">${b.phoneDisplay}</a> · <a href="${esc(waLink(b.whatsappNumber, en ? "Hello Moe's PureBite!" : "مرحباً Moe's PureBite!"))}" rel="noopener">${en ? 'WhatsApp' : 'واتساب'}</a> · <a href="${esc(b.instagramUrl)}" rel="noopener">${en ? 'Instagram' : 'إنستغرام'}</a> · <a href="${esc(b.facebookUrl)}" rel="noopener">${en ? 'Facebook' : 'فيسبوك'}</a></p>
 <p>© ${ctx.year} Moe's PureBite. ${en ? 'Powered by' : 'بدعم من'} <a href="https://www.operixsys.online/" rel="noopener">Operix</a></p>
 </footer>

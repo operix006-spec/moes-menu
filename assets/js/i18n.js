@@ -59,7 +59,8 @@ const Translations = {
     "facebook": "Facebook",
     "inquiries_suggestions": "For Inquiries or Suggestions",
     "location_title": "Our Location",
-    "location_address": "Marj Al-Hamam, opposite Grape Village Hotel",
+    "location_heading": "Moe's PureBite Kitchen — Marj Al-Hamam, Amman",
+    "location_address": "12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel)",
     "location_sub": "Amman, Jordan • Kitchen Pickup & Delivery",
     "location_open_maps": "Open in Google Maps",
     
@@ -313,7 +314,8 @@ const Translations = {
     "facebook": "فيسبوك",
     "inquiries_suggestions": "لإستفساراتكم أو اقتراحاتكم",
     "location_title": "موقعنا",
-    "location_address": "مرج الحمام، مقابل فندق قرية العنب",
+    "location_heading": "موقع مطبخ Moe's PureBite في مرج الحمام، عمّان",
+    "location_address": "شارع الأميرة تغريد بن محمد 12، مرج الحمام (مقابل فندق قرية العنب)",
     "location_sub": "عَمّان، الأردن • استلام من المطعم وتوصيل",
     "location_open_maps": "فتح الموقع في خرائط Google",
     

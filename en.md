@@ -1,16 +1,16 @@
 ---
-title: "Gluten-Free Restaurant in Amman, Jordan | Moe's PureBite"
-description: "A dedicated gluten-free kitchen in Marj Al-Hamam, Amman: burgers, shawarma, broasted chicken, mandi, kabsa and meal plans, suitable for celiac disease."
+title: "100% Gluten-Free Restaurant in Amman | Moe's PureBite"
+description: "Dedicated celiac-safe gluten-free cloud kitchen in Marj Al-Hamam, Amman: burgers, shawarma, fried chicken, Tawasi trays & meal plans. Delivery & pickup."
 url: https://www.moespurebite.com/en
 language: en
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
-# Gluten-free restaurant in Amman, Jordan
+# 100% Gluten-Free Restaurant & Kitchen in Amman, Jordan
 
-Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Everything we cook is gluten-free, from burgers and shawarma to mandi trays, and it suits people with celiac disease. Order on WhatsApp for delivery or pickup, Saturday to Thursday, 12 pm to 9 pm.
+Moe's PureBite is a dedicated gluten-free kitchen at 12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman. Everything we cook is gluten-free, from burgers and shawarma to mandi trays, and it suits people with celiac disease. Order on WhatsApp for delivery or pickup, Saturday to Thursday, 12 pm to 9 pm. Pay cash on delivery or via CliQ.
 
-[See the menu](https://www.moespurebite.com/en/menu) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20gluten-free%20food.)
+[See the menu](https://www.moespurebite.com/en/menu) [Meal subscriptions](https://www.moespurebite.com/en/subscriptions) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20gluten-free%20food.)
 
 ## What can you eat here?
 
@@ -37,11 +37,11 @@ Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four 
 | One month | 5 meals (Sunday to Thursday) | 20 | 95 JOD | 4.75 JOD |
 | One month | 6 meals (Saturday to Thursday) | 24 | 110 JOD | 4.58 JOD |
 
-[See the full schedule](https://www.moespurebite.com/subscriptions)
+[See English subscription plans & policies](https://www.moespurebite.com/en/subscriptions) · [Interactive Arabic schedule builder](https://www.moespurebite.com/subscriptions)
 
 ## Find us
 
-Marj Al-Hamam, Amman, opposite Grape Village Hotel. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp [079-251-2221](tel:+962792512221).
+12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for Tawasi trays booked 24 hours in advance. Delivery & pickup only (no dine-in). Call or WhatsApp [079-251-2221](tel:+962792512221).
 
 [Open in Google Maps](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
 

@@ -1,78 +1,82 @@
 {
   "/menu": {
-    "hash": "8219da63e7fc",
-    "date": "2026-12-30"
+    "hash": "41517cc3dedf",
+    "date": "2026-12-31"
   },
   "/menu/burgers": {
-    "hash": "bf32fd721950",
-    "date": "2026-12-30"
+    "hash": "f570bab327b6",
+    "date": "2026-12-31"
   },
   "/menu/sandwiches": {
-    "hash": "d9c641ac2b78",
-    "date": "2026-12-30"
+    "hash": "5f9aeed2e28d",
+    "date": "2026-12-31"
   },
   "/menu/broasted": {
-    "hash": "d208692bbbcc",
-    "date": "2026-12-30"
+    "hash": "f44d673339de",
+    "date": "2026-12-31"
   },
   "/menu/daily-meals": {
-    "hash": "3eaa392871bc",
-    "date": "2026-12-30"
+    "hash": "db27795f5b95",
+    "date": "2026-12-31"
   },
   "/menu/tawasi": {
-    "hash": "2ce2392c3b8c",
-    "date": "2026-12-30"
+    "hash": "a8b309c4a334",
+    "date": "2026-12-31"
   },
   "/about": {
-    "hash": "718951172495",
-    "date": "2026-12-30"
+    "hash": "85ff298182ed",
+    "date": "2026-12-31"
   },
   "/contact": {
-    "hash": "21a937810ff2",
-    "date": "2026-12-30"
+    "hash": "367fc6ad2501",
+    "date": "2026-12-31"
   },
   "/privacy": {
-    "hash": "a9eead39e8bf",
-    "date": "2026-12-30"
+    "hash": "4b64af93b649",
+    "date": "2026-12-31"
   },
   "/faq": {
-    "hash": "856c2a0c33cf",
-    "date": "2026-12-30"
+    "hash": "ff24106de14b",
+    "date": "2026-12-31"
   },
   "/celiac": {
-    "hash": "4b5fd816b281",
-    "date": "2026-12-30"
+    "hash": "9fe1371736f9",
+    "date": "2026-12-31"
   },
   "/gluten-free": {
-    "hash": "ce8ae6684548",
-    "date": "2026-12-30"
+    "hash": "b4ab42c00112",
+    "date": "2026-12-31"
   },
   "/for-you": {
-    "hash": "1275e85decda",
+    "hash": "34d6d2f43c2c",
     "date": "2026-12-31"
   },
   "/en": {
-    "hash": "134aa53f97d5",
-    "date": "2026-12-30"
+    "hash": "2dc455b0e4c0",
+    "date": "2026-12-31"
   },
   "/en/menu": {
-    "hash": "76db99dd195f",
-    "date": "2026-12-30"
+    "hash": "9f295dfa8346",
+    "date": "2026-12-31"
   },
   "/docs": {
-    "hash": "006a625c4b9c",
-    "date": "2026-12-30"
+    "hash": "79451f7c6968",
+    "date": "2026-12-31"
   },
   "/mcp": {
-    "hash": "2887d28c7219",
-    "date": "2026-12-30"
+    "hash": "7635a8b12c07",
+    "date": "2026-12-31"
   },
   "/": {
-    "hash": "7f379c248f6d",
+    "hash": "ccb53e452f67",
     "date": "2026-12-31"
   },
   "/subscriptions": {
-    "hash": "a2e856239119",
+    "hash": "de8c4977bf38",
+    "date": "2026-12-31"
+  },
+  "/en/subscriptions": {
+    "hash": "4a4050143ec8",
     "date": "2026-12-31"
   }
 }

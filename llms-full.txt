@@ -30,7 +30,7 @@
 
 من نحن
 
-## Moe's Pure Bite
+## Moe's PureBite
 
 تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الغلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الغلوتين لتستمتع بها أينما كنت.
 
@@ -62,7 +62,9 @@
 
 موقعنا
 
-## مرج الحمام، مقابل فندق قرية العنب
+## موقع مطبخ Moe's PureBite في مرج الحمام، عمّان
+
+شارع الأميرة تغريد بن محمد 12، مرج الحمام (مقابل فندق قرية العنب)
 
 عَمّان، الأردن • استلام من المطعم وتوصيل
 
@@ -72,7 +74,7 @@
 
 [اتصل بنا](tel:+962792512221) [واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite!%20%D8%A3%D8%AA%D8%B5%D9%81%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [إنستغرام](https://www.instagram.com/moespurebite/) [فيسبوك](https://www.facebook.com/profile.php?id=61593905459420)
 
-[المنيو](https://www.moespurebite.com/menu) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en)
+[المنيو](https://www.moespurebite.com/menu) [برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما وساندويشات](https://www.moespurebite.com/menu/sandwiches) [بروستد وزنجر](https://www.moespurebite.com/menu/broasted) [تواصي عمّان](https://www.moespurebite.com/menu/tawasi) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en) [API Docs](https://www.moespurebite.com/docs) [MCP Server](https://www.moespurebite.com/mcp)
 
 © 2026 Moe's PureBite. جميع الحقوق محفوظة. مطبخ خالٍ من الجلوتين.
 
@@ -1137,7 +1139,7 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 
 # التواصل والموقع وساعات العمل
 
-مطبخنا في مرج الحمام في عمّان، مقابل فندق قرية العنب. نعمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً، والجمعة للتواصي المحجوزة مسبقاً. للطلب والاستفسار: [079-251-2221](tel:+962792512221)، اتصالاً أو واتساب.
+مطبخنا في شارع الأميرة تغريد بن محمد 12، مرج الحمام، عمّان (مقابل فندق قرية العنب). نعمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً، والجمعة للتواصي المحجوزة مسبقاً. للطلب والاستفسار: [079-251-2221](tel:+962792512221)، اتصالاً أو واتساب.
 
 [راسلنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [افتح الموقع على الخريطة](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
 
@@ -1150,13 +1152,13 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 | السبت إلى الخميس | 12 ظهراً – 9 مساءً |
 | الجمعة | تواصي محجوزة مسبقاً فقط |
 
-## التوصيل والاستلام
+## التوصيل إلى مناطق عمّان (مرج الحمام، عبدون، الصويفية، الدوار السابع، البنيات، دير غبار)
 
-- **الاستلام:** من المطبخ في مرج الحمام، بعد تأكيد الطلب.
-- **توصيل الطلبات:** عبر تطبيق أشيائي (My Things)، أو اسألنا على واتساب.
-- **توصيل الاشتراكات:** ضمن 10 كم من المطبخ، مثل مرج الحمام، السابع، البنيات، الصويفية، دير غبار، عبدون. خارجها ننسّق معك مسبقاً.
+- **الاستلام:** من المطبخ في شارع الأميرة تغريد بن محمد 12، مرج الحمام، عمّان، بعد تأكيد الطلب.
+- **توصيل الطلبات:** عبر تطبيق أشيائي (My Things)، أو التنسيق المباشر على واتساب.
+- **توصيل الاشتراكات:** ضمن 10 كم من المطبخ، ويشمل مرج الحمام، السابع، البنيات، الصويفية، دير غبار، عبدون، خلدا ودابوق. خارجها ننسّق معك مسبقاً.
 
-لا توجد صالة طعام.
+لا توجد صالة طعام (مطبخ سحابي للتوصيل والاستلام فقط). الدفع نقداً عند الاستلام أو عبر CliQ.
 
 ## تابعنا
 
@@ -1495,11 +1497,11 @@ Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من ا�
 
 ---
 
-# Gluten-free restaurant in Amman, Jordan
+# 100% Gluten-Free Restaurant & Kitchen in Amman, Jordan
 
-Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Everything we cook is gluten-free, from burgers and shawarma to mandi trays, and it suits people with celiac disease. Order on WhatsApp for delivery or pickup, Saturday to Thursday, 12 pm to 9 pm.
+Moe's PureBite is a dedicated gluten-free kitchen at 12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman. Everything we cook is gluten-free, from burgers and shawarma to mandi trays, and it suits people with celiac disease. Order on WhatsApp for delivery or pickup, Saturday to Thursday, 12 pm to 9 pm. Pay cash on delivery or via CliQ.
 
-[See the menu](https://www.moespurebite.com/en/menu) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20gluten-free%20food.)
+[See the menu](https://www.moespurebite.com/en/menu) [Meal subscriptions](https://www.moespurebite.com/en/subscriptions) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20gluten-free%20food.)
 
 ## What can you eat here?
 
@@ -1526,11 +1528,11 @@ Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four 
 | One month | 5 meals (Sunday to Thursday) | 20 | 95 JOD | 4.75 JOD |
 | One month | 6 meals (Saturday to Thursday) | 24 | 110 JOD | 4.58 JOD |
 
-[See the full schedule](https://www.moespurebite.com/subscriptions)
+[See English subscription plans & policies](https://www.moespurebite.com/en/subscriptions) · [Interactive Arabic schedule builder](https://www.moespurebite.com/subscriptions)
 
 ## Find us
 
-Marj Al-Hamam, Amman, opposite Grape Village Hotel. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp [079-251-2221](tel:+962792512221).
+12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for Tawasi trays booked 24 hours in advance. Delivery & pickup only (no dine-in). Call or WhatsApp [079-251-2221](tel:+962792512221).
 
 [Open in Google Maps](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
 
@@ -1561,7 +1563,7 @@ Message us on WhatsApp in English with your location and the day you need the fo
 
 # Gluten-free menu with prices
 
-Our menu has 36 dishes and all of them are gluten-free, including the bread and sauces. Prices start at 2.95 JOD. Order on WhatsApp for delivery or pickup from Marj Al-Hamam, Amman.
+Our menu has 36 dishes and all of them are gluten-free, including the bread and sauces. Prices start at 2.95 JOD. Order on WhatsApp for delivery or pickup from 12 Princess Taghrid Mohammad St., Marj Al-Hamam, Amman.
 
 [Start an order](https://www.moespurebite.com/#menu) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20the%20menu.)
 
@@ -1760,7 +1762,7 @@ Crisp romaine, parmesan, croutons, and Caesar dressing.
 
 ## Tawasi
 
-Tawasi are large trays cooked to order. Please book 24 hours ahead.
+Tawasi are traditional Jordanian & Arabic family rice trays cooked fresh to order. Please book 24 hours ahead (available Friday too).
 
 **Tawasi tray prices in JOD**
 
@@ -1950,3 +1952,52 @@ Refreshing Matrix Up Zero Calories.
 Pure bottled mineral water (500ml).
 
 **0.5 JOD** [Order](https://www.moespurebite.com/#order/mineral-water)
+
+
+---
+
+# 100% Gluten-Free Meal Subscriptions in Amman
+
+Subscribe for 14 days or a full month (5 or 6 meals per week) starting at 50 JOD. Every meal is cooked in our JFDA-licensed dedicated gluten-free kitchen at 12 Princess Taghrid Mohammad St., Marj Al-Hamam, with 10 km Amman delivery and pickup.
+
+[Interactive Arabic Builder](https://www.moespurebite.com/subscriptions) [Book on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20would%20like%20to%20start%20a%20gluten-free%20meal%20subscription.)
+
+## Subscription Plans & Prices (JOD)
+
+**Subscription plans**
+
+| Length | Each week | Total meals | Price | Per meal |
+| --- | --- | --- | --- | --- |
+| 14 days | 5 meals (Sunday to Thursday) | 10 | 50 JOD | 5 JOD |
+| 14 days | 6 meals (Saturday to Thursday) | 12 | 60 JOD | 5 JOD |
+| One month | 5 meals (Sunday to Thursday) | 20 | 95 JOD | 4.75 JOD |
+| One month | 6 meals (Saturday to Thursday) | 24 | 110 JOD | 4.58 JOD |
+
+## How Daily Ordering, Cutoff & Pause Policies Work
+
+1. Choose your package duration (14 days or 1 month) and weekly cadence (5 days Sun–Thu, or 6 days Sat–Thu; Friday is off).
+2. Orders placed before 11:00 AM (Amman time) receive the current day menu; orders after 11:00 AM schedule the next operating day.
+3. Need to pause or freeze remaining meals? Message us on WhatsApp at least 24 hours ahead so unused days carry forward without penalty.
+4. Pay cash on delivery/pickup or via CliQ transfer in Jordan — no online credit card required.
+
+## Amman Delivery Coverage (10 km Radius)
+
+Subscription delivery covers a 10 km radius around Marj Al-Hamam, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun. Orders outside this zone can be coordinated in advance via [079-251-2221](tel:+962792512221).
+
+## Common questions
+
+### How much do gluten-free meal plans cost in Amman?
+
+14 days, 5 meals (Sunday to Thursday) (10 meals): 50 JOD; 14 days, 6 meals (Saturday to Thursday) (12 meals): 60 JOD; One month, 5 meals (Sunday to Thursday) (20 meals): 95 JOD; One month, 6 meals (Saturday to Thursday) (24 meals): 110 JOD.
+
+### Which areas in Amman are covered for delivery?
+
+Standard subscription delivery covers within 10 km of Marj Al-Hamam, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun.
+
+### Can I pause or freeze my subscription?
+
+Yes. Contact us on WhatsApp at least 24 hours ahead to freeze or reschedule upcoming meal days.
+
+### Are the subscription meals safe for celiac disease?
+
+Yes. All 51 rotating meals are prepared in a 100% gluten-free JFDA-licensed kitchen with dedicated equipment.

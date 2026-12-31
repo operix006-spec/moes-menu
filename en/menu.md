@@ -1,14 +1,14 @@
 ---
 title: "Gluten-Free Menu with Prices in Amman | Moe's PureBite"
-description: "All 36 gluten-free dishes with photos and prices in JOD: burgers, shawarma, broasted chicken, daily rice meals, salads and tawasi trays in Amman."
+description: "Explore 36 celiac-safe gluten-free dishes in Amman with JOD prices: beef burgers, shawarma, crispy broasted chicken, daily rice meals & Tawasi trays."
 url: https://www.moespurebite.com/en/menu
 language: en
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Gluten-free menu with prices
 
-Our menu has 36 dishes and all of them are gluten-free, including the bread and sauces. Prices start at 2.95 JOD. Order on WhatsApp for delivery or pickup from Marj Al-Hamam, Amman.
+Our menu has 36 dishes and all of them are gluten-free, including the bread and sauces. Prices start at 2.95 JOD. Order on WhatsApp for delivery or pickup from 12 Princess Taghrid Mohammad St., Marj Al-Hamam, Amman.
 
 [Start an order](https://www.moespurebite.com/#menu) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20have%20a%20question%20about%20the%20menu.)
 
@@ -207,7 +207,7 @@ Crisp romaine, parmesan, croutons, and Caesar dressing.
 
 ## Tawasi
 
-Tawasi are large trays cooked to order. Please book 24 hours ahead.
+Tawasi are traditional Jordanian & Arabic family rice trays cooked fresh to order. Please book 24 hours ahead (available Friday too).
 
 **Tawasi tray prices in JOD**
 

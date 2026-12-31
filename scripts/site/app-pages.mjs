@@ -123,8 +123,8 @@ export async function buildApps(ctx) {
   probe.innerHTML = homeHtml;
   const homePage = {
     lang: 'ar', path: '/', image: 'home', type: 'WebPage', short: 'الرئيسية', crumbs: [], modified: ctx.homeModified, alternate: { ar: '/', en: '/en' },
-    title: "مطعم خالي من الجلوتين في عمّان، الأردن | Moe's PureBite",
-    description: 'أكل خالي من الجلوتين من مطبخ مخصص في مرج الحمام، عمّان: برجر، شاورما، بروستد، تواصي واشتراك وجبات لمرضى السيلياك. اطلب على واتساب، توصيل واستلام.',
+    title: "مطعم خالي من الجلوتين في عمّان — برجر وتواصي | Moe's PureBite",
+    description: 'مطبخ Moe\'s PureBite في مرج الحمام، عمّان: أكل خالٍ 100% من الجلوتين وآمن للسيلياك. برجر، شاورما، بروستد، تواصي واشتراك وجبات. اطلب واتساب أو استلام.',
     h1: probe.content.querySelector('h1').textContent.replace(/\s+/g, ' ').trim(),
     faq: content.homeFaq.map(n => [w.i18n(`faq_q${n}`), w.i18n(`faq_a${n}`)])
   };

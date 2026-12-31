@@ -1,6 +1,6 @@
 ---
-title: "مطعم خالي من الجلوتين في عمّان، الأردن | Moe's PureBite"
-description: "أكل خالي من الجلوتين من مطبخ مخصص في مرج الحمام، عمّان: برجر، شاورما، بروستد، تواصي واشتراك وجبات لمرضى السيلياك. اطلب على واتساب، توصيل واستلام."
+title: "مطعم خالي من الجلوتين في عمّان — برجر وتواصي | Moe's PureBite"
+description: "مطبخ Moe's PureBite في مرج الحمام، عمّان: أكل خالٍ 100% من الجلوتين وآمن للسيلياك. برجر، شاورما، بروستد، تواصي واشتراك وجبات. اطلب واتساب أو استلام."
 url: https://www.moespurebite.com/
 language: ar
 updated: 2026-12-31
@@ -38,7 +38,7 @@ updated: 2026-12-31
 
 من نحن
 
-## Moe's Pure Bite
+## Moe's PureBite
 
 تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الغلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الغلوتين لتستمتع بها أينما كنت.
 
@@ -70,7 +70,9 @@ updated: 2026-12-31
 
 موقعنا
 
-## مرج الحمام، مقابل فندق قرية العنب
+## موقع مطبخ Moe's PureBite في مرج الحمام، عمّان
+
+شارع الأميرة تغريد بن محمد 12، مرج الحمام (مقابل فندق قرية العنب)
 
 عَمّان، الأردن • استلام من المطعم وتوصيل
 
@@ -80,7 +82,7 @@ updated: 2026-12-31
 
 [اتصل بنا](tel:+962792512221) [واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite!%20%D8%A3%D8%AA%D8%B5%D9%81%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [إنستغرام](https://www.instagram.com/moespurebite/) [فيسبوك](https://www.facebook.com/profile.php?id=61593905459420)
 
-[المنيو](https://www.moespurebite.com/menu) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en)
+[المنيو](https://www.moespurebite.com/menu) [برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما وساندويشات](https://www.moespurebite.com/menu/sandwiches) [بروستد وزنجر](https://www.moespurebite.com/menu/broasted) [تواصي عمّان](https://www.moespurebite.com/menu/tawasi) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en) [API Docs](https://www.moespurebite.com/docs) [MCP Server](https://www.moespurebite.com/mcp)
 
 © 2026 Moe's PureBite. جميع الحقوق محفوظة. مطبخ خالٍ من الجلوتين.
 
