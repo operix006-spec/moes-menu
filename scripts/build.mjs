@@ -32,7 +32,7 @@ for (const p of raw.products) if (String(p.image || '').startsWith('data:') && d
 const min = async (text, loader) => (await transform(text, { loader, minify: true, charset: 'utf8' })).code.trim();
 const faces = (await fs.readFile(at('assets/css/fonts.css'), 'utf8')).match(/@font-face\s*\{[^}]+\}/g);
 // Reading pages: a font that comes late waits for the next page, so the text never jumps while reading
-const pick = (...names) => faces.filter(f => names.some(n => f.includes(n))).map(f => (f.includes('jakarta') ? f : f.replace(/font-display:\s*swap/, 'font-display: optional'))).join('\n');
+const pick = (...names) => faces.filter(f => names.some(n => f.includes(n))).map(f => f.replace(/font-display:\s*swap/, 'font-display: optional')).join('\n');
 const pages = await fs.readFile(at('assets/css/pages.css'), 'utf8');
 const font = f => `  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/${f}.woff2" crossorigin>\n`;
 const jakarta = 'plus-jakarta-sans-latin';
