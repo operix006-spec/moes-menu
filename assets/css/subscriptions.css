@@ -243,7 +243,7 @@
 
   --sub-text-main: #11231A;      /* Deep Green/Charcoal Text */
   --sub-text-secondary: #4A6054; /* Soft Warm Grey-Green */
-  --sub-text-muted: #6B7F74;
+  --sub-text-muted: #55645A;
   --sub-text-light: #9BBBAE;
 
   --sub-shadow-xs: 0 1px 3px rgba(6, 59, 41, 0.04);
@@ -2118,7 +2118,7 @@ body.sub-body {
 
 .sub-segmented-btn .sub-seg-subtext {
   font-size: 0.70rem;
-  opacity: 0.75;
+  opacity: 0.84;
   font-weight: 500;
 }
 
@@ -2343,7 +2343,7 @@ body.sub-body {
 
 .sub-cta-subtext {
   font-size: 0.78rem;
-  color: #5A7063;
+  color: #4B5F54;
   text-align: center;
   margin: 2px 0 6px;
 }
@@ -3434,7 +3434,7 @@ body.sub-modal-open {
 .schedule-toggle-badge {
   font-size: 0.72rem;
   font-weight: 800;
-  color: #B28330;
+  color: #85601C;
   letter-spacing: 0.5px;
 }
 

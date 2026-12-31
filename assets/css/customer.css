@@ -1375,7 +1375,7 @@
   top: 4px;
   left: 4px;
   background-color: var(--c-orange);
-  color: #FFFFFF;
+  color: #2B1A00;
   font-size: 0.6rem;
   font-weight: 800;
   padding: 2px 6px;
@@ -1487,7 +1487,7 @@
 .preorder-warning-banner {
   background-color: rgba(233, 154, 22, 0.15); /* Light orange tint */
   border: 1px solid var(--c-orange);
-  color: #B47100; /* Darker orange text for contrast */
+  color: #8F5600; /* Darker orange text for contrast */
   padding: 10px 12px;
   border-radius: var(--radius-md);
   font-size: 0.82rem;
@@ -2408,7 +2408,7 @@
 .about-eyebrow {
   font-size: 0.75rem;
   font-weight: 800;
-  color: var(--c-orange);
+  color: #8F5600;
   letter-spacing: 1.5px;
   text-transform: uppercase;
 }
