@@ -25,7 +25,9 @@ async function bundle(ctx, name, ext, text) {
   return { url: `/${file}`, code };
 }
 
-const read = (ctx, rel) => fs.readFile(path.join(ctx.root, rel), 'utf8');
+// Same result on Windows and Linux: one kind of line ending, pictures in a fixed order
+const read = async (ctx, rel) => (await fs.readFile(path.join(ctx.root, rel), 'utf8')).replace(/\r\n/g, '\n');
+const imageList = ctx => `var MOE_IMAGES=${JSON.stringify(Object.fromEntries(Object.entries(ctx.imageMap).sort(([a], [b]) => (a < b ? -1 : 1))))};`;
 
 async function critical(html, css, safelist = []) {
   const [r] = await new PurgeCSS().purge({
@@ -52,7 +54,7 @@ async function browser(ctx, html, files, url) {
   w.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {} });
   w.console.warn = () => {};
   w.document.addEventListener = new Proxy(w.document.addEventListener, { apply: (f, t, a) => (a[0] === 'DOMContentLoaded' ? undefined : Reflect.apply(f, t, a)) });
-  const code = [`var MOE_IMAGES=${JSON.stringify(ctx.imageMap)};`, ...await Promise.all(files.map(f => read(ctx, `assets/js/${f}.js`)))].join('\n;\n');
+  const code = [imageList(ctx), ...await Promise.all(files.map(f => read(ctx, `assets/js/${f}.js`)))].join('\n;\n');
   w.eval(code);
   await w.MoeStore.dataReady;
   if (!w.MoeStore.isLoaded) throw new Error('The live data did not load, the pages were not built.');
@@ -62,7 +64,7 @@ async function browser(ctx, html, files, url) {
 export async function buildApps(ctx) {
   const { business: b, content } = ctx;
   await fs.mkdir(path.join(ctx.root, 'assets/build'), { recursive: true });
-  const js = async names => [`var MOE_IMAGES=${JSON.stringify(ctx.imageMap)};`, ...await Promise.all(names.map(f => read(ctx, `assets/js/${f}.js`)))].join('\n;\n');
+  const js = async names => [imageList(ctx), ...await Promise.all(names.map(f => read(ctx, `assets/js/${f}.js`)))].join('\n;\n');
   const [fonts, cairo, main, customer, sub] = await Promise.all(['fonts', 'fonts-cairo', 'main', 'customer', 'subscriptions'].map(f => read(ctx, `assets/css/${f}.css`)));
   const logo = ctx.images['assets/images/logo_new.jpg'];
   // The subscriptions page mixes two fonts: neighbouring weights share one file, so phones download half as much
