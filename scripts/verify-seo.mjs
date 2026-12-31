@@ -103,6 +103,8 @@ for (const p of PAGES) {
 // ------------------------------------------------------------------ 2. every dish keeps its photo
 const menu = JSON.parse(await read('data/menu.json'));
 const bundle = await read((htmlOf['/'].match(/\/assets\/build\/home\.\w+\.js/) || ['/none'])[0].slice(1)).catch(() => '');
+check(menu.business?.legalName === 'شركة كرمنا الأردني لتوريد الأطعمة', 'menu.json: legalName mismatch');
+check(menu.business?.address?.streetAddress?.includes('12 Princess Taghrid Mohammad St.') && menu.business?.address?.postalCode === '11732', 'menu.json: unified NAP streetAddress/postalCode missing');
 check(menu.products.length >= 30, `Only ${menu.products.length} dishes in the menu`);
 for (const dish of menu.products) {
   const image = String(dish.image || dish.imageUrl || '');
