@@ -291,6 +291,8 @@ const mdUrl = p => `${SITE_URL}${p.path === '/' ? '/index' : p.path}.md`;
 
 export function llms(pages, ctx) {
   const { business: b, content } = ctx;
+  const foodCount = ctx.products.filter(p => p.category !== 'drinks-extras').length;
+  const drinkCount = ctx.products.length - foodCount;
   const of = lang => pages.filter(p => p.lang === lang).map(p => `- [${plain(p.title)}](${mdUrl(p)}): ${plain(p.description)}`).join('\n');
   return `# Moe's PureBite
 
@@ -301,6 +303,7 @@ export function llms(pages, ctx) {
 - Hours (Amman time): ${content.hoursEn}. Friday: trays booked in advance only.
 - Payment: Cash on delivery or pickup, and CliQ transfer in Jordan.
 - Permit: Jordan Food and Drug Administration permit to prepare and sell gluten-free food.
+- Catalog size: ${foodCount} gluten-free food dishes + ${drinkCount} drinks (${ctx.products.length} total catalog items).
 - Subscription prices: ${content.plans.map(p => `${p.en[0]}, ${p.en[1]}: ${jod(p.price, 'en')}`).join('; ')}.
 - Subscription delivery: within ${b.deliveryRadiusKm} km of the kitchen (${content.areasEn}).
 - Tawasi trays (mandi, kabsa, ouzi, zarb and others) are cooked to order and need 24 hours.
@@ -326,6 +329,8 @@ ${of('en')}
 - [Subscriptions as JSON](${SITE_URL}/api/v1/subscriptions): plans and the four-week schedule
 - [OpenAPI file](${SITE_URL}/openapi.json): description of the API
 - [MCP server](${SITE_URL}/api/mcp): the same data for AI assistants
+- [MCP Server Card](${SITE_URL}/.well-known/mcp/server-card.json): Model Context Protocol capability metadata
+- [ARD Discovery Manifest](${SITE_URL}/.well-known/ard.json): Agentic Resource Discovery (ARD v0.91) entry point
 
 ## Optional
 
@@ -366,9 +371,61 @@ export const apiCatalog = () => json({
     anchor: SITE_URL,
     'service-desc': [{ href: `${SITE_URL}/openapi.json`, type: 'application/openapi+json' }],
     'service-doc': [['/docs', 'text/html'], ['/mcp', 'text/html'], ['/llms.txt', 'text/plain']].map(([h, type]) => ({ href: SITE_URL + h, type })),
-    describedby: [{ href: `${SITE_URL}/.well-known/mcp/server-card.json`, type: 'application/json' }],
+    describedby: [
+      { href: `${SITE_URL}/.well-known/mcp/server-card.json`, type: 'application/json' },
+      { href: `${SITE_URL}/.well-known/ard.json`, type: 'application/json' },
+      { href: `${SITE_URL}/.well-known/ai-catalog.json`, type: 'application/json' }
+    ],
     item: ['menu', 'subscriptions', 'mcp'].map(n => ({ href: `${SITE_URL}/api/v1/${n}`, type: 'application/json' }))
   }]
+});
+
+// Standard /.well-known/ard.json manifest (Agentic Resource Discovery v0.91)
+export const ardCatalog = () => json({
+  specVersion: '0.91',
+  host: {
+    displayName: "Moe's PureBite",
+    identifier: SITE_URL,
+    documentationUrl: `${SITE_URL}/docs`,
+    llmsTxtUrl: `${SITE_URL}/llms.txt`
+  },
+  entries: [
+    {
+      identifier: 'urn:ard:moespurebite.com:kitchen:mcp',
+      displayName: "Moe's PureBite MCP Server",
+      type: 'application/mcp-server-card+json',
+      url: `${SITE_URL}/.well-known/mcp/server-card.json`,
+      endpoint: `${SITE_URL}/api/mcp`,
+      version: '1.0.0',
+      auth: { type: 'none' },
+      description: 'Live 100% gluten-free menu, prices in JOD, ingredients, four-week meal subscription schedule, and opening hours for our JFDA-licensed kitchen in Amman, Jordan. Read-only, zero auth.',
+      capabilities: ['search_menu', 'get_category_items', 'get_todays_subscription_meals', 'get_subscription_plans', 'get_restaurant_info'],
+      tags: ['gluten-free', 'celiac', 'restaurant', 'menu', 'meal subscription', 'Amman', 'Jordan'],
+      representativeQueries: [
+        'مطعم خالي من الجلوتين في عمّان',
+        'اشتراك وجبات خالية من الجلوتين',
+        'gluten-free restaurant in Amman',
+        'What can a person with celiac disease order in Amman?'
+      ]
+    },
+    {
+      identifier: 'urn:ard:moespurebite.com:kitchen:rest-api',
+      displayName: "Moe's PureBite Public REST API v1",
+      type: 'application/openapi+json',
+      url: `${SITE_URL}/openapi.json`,
+      documentationUrl: `${SITE_URL}/docs`,
+      version: '1.0',
+      auth: { type: 'none' },
+      description: 'OpenAPI 3.1 read-only REST endpoints returning live gluten-free dishes, JOD pricing, category filters, and rotating subscription meal plans.',
+      endpoints: ['/api/v1/menu', '/api/v1/subscriptions', '/api/product-image'],
+      tags: ['openapi', 'rest-api', 'gluten-free-menu', 'jod-pricing', 'Amman'],
+      representativeQueries: [
+        "Moe's PureBite gluten-free menu prices JOD",
+        '14-day gluten-free meal subscription price Amman',
+        'أسعار اشتراك الوجبات الخالية من الجلوتين في عمّان'
+      ]
+    }
+  ]
 });
 
 // Agentic Resource Discovery manifest (agenticresourcediscovery.org): what an AI agent can use here

@@ -22,13 +22,16 @@ export function head(page, ctx, { css = '', preload = '', nodes = [] } = {}) {
   const hreflangTags = alt
     ? `  <link rel="alternate" hreflang="ar" href="${SITE + alt.ar}">\n  <link rel="alternate" hreflang="en" href="${SITE + alt.en}">\n  <link rel="alternate" hreflang="x-default" href="${SITE + alt.ar}">\n`
     : `  <link rel="alternate" hreflang="${page.lang}" href="${url}">\n`;
+  const jsonLinks = ['/', '/en', '/menu', '/en/menu', '/subscriptions', '/en/subscriptions'].includes(page.path)
+    ? `  <link rel="alternate" type="application/json" href="${SITE}/api/v1/menu" title="Menu JSON API v1">\n  <link rel="alternate" type="application/json" href="${SITE}/api/v1/subscriptions" title="Subscriptions JSON API v1">\n`
+    : '';
   return `  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 ${isHome ? '  <meta name="msvalidate.01" content="A5B49598E9CA2256E07FFDBEF01A56ED">\n' : ''}  <title>${esc(page.title)}</title>
   <meta name="description" content="${esc(page.description)}">
   <link rel="canonical" href="${url}">
 ${hreflangTags}  <link rel="alternate" type="text/markdown" href="${SITE}${page.path === '/' ? '/index' : page.path}.md">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+${jsonLinks}  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#063B29">
   <meta property="og:type" content="${page.type === 'Article' ? 'article' : 'website'}">
   <meta property="og:site_name" content="Moe's PureBite">
@@ -55,10 +58,18 @@ ${ld.ldScripts(nodes)}`;
 }
 
 export function nodesFor(page, ctx) {
-  const nodes = [ld.webPage(page, ctx), ld.restaurant(ctx)];
+  const isHome = page.path === '/' || page.path === '/en';
+  const nodes = [
+    ld.website(),
+    ld.organization(ctx),
+    ld.restaurant(ctx, { hasOffers: isHome }),
+    ld.webPage(page, ctx)
+  ];
+  if (isHome) nodes.push(ld.homeOfferCatalog(ctx, page.path === '/en'));
   if (page.crumbs?.length) nodes.push(ld.breadcrumbs(page));
   if (page.type === 'Article') nodes.push(ld.article(page, ctx));
   if (page.menu) nodes.push(ld.menu(page, ctx, page.menu));
+  if (page.path === '/en/subscriptions' && ctx.content?.plans) nodes.push(ld.subscriptionService(ctx.content.plans, '/en/subscriptions'));
   if (page.faq?.length) nodes.push(ld.faqPage(page));
   return nodes;
 }

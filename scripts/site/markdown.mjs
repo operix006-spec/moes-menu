@@ -37,7 +37,8 @@ export function toMarkdown(html, page, selector = 'main') {
       if (n.nodeType !== 1) continue;
       const tag = n.tagName;
       if (/^H[1-4]$/.test(tag)) push(`${'#'.repeat(+tag[1])} ${inline(n).trim()}`);
-      else if (tag === 'P' || tag === 'FIGCAPTION') push(inline(n));
+      else if (tag === 'P' || tag === 'FIGCAPTION' || tag === 'ADDRESS') push(inline(n));
+      else if (tag === 'BLOCKQUOTE') push(`> ${inline(n)}`);
       else if (tag === 'PRE') push(`\`\`\`\n${n.textContent.trim()}\n\`\`\``);
       else if (tag === 'UL' || tag === 'OL') push([...n.children].map((li, i) => `${tag === 'OL' ? `${i + 1}.` : '-'} ${inline(li).trim()}`).join('\n'));
       else if (tag === 'TABLE') {

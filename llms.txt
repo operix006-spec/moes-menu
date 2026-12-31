@@ -7,6 +7,7 @@
 - Hours (Amman time): Saturday to Thursday, 12 pm to 9 pm. Friday: trays booked in advance only.
 - Payment: Cash on delivery or pickup, and CliQ transfer in Jordan.
 - Permit: Jordan Food and Drug Administration permit to prepare and sell gluten-free food.
+- Catalog size: 36 gluten-free food dishes + 6 drinks (42 total catalog items).
 - Subscription prices: 14 days, 5 meals (Sunday to Thursday): 50 JOD; 14 days, 6 meals (Saturday to Thursday): 60 JOD; One month, 5 meals (Sunday to Thursday): 95 JOD; One month, 6 meals (Saturday to Thursday): 110 JOD.
 - Subscription delivery: within 10 km of the kitchen (Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun).
 - Tawasi trays (mandi, kabsa, ouzi, zarb and others) are cooked to order and need 24 hours.
@@ -50,6 +51,8 @@
 - [Subscriptions as JSON](https://www.moespurebite.com/api/v1/subscriptions): plans and the four-week schedule
 - [OpenAPI file](https://www.moespurebite.com/openapi.json): description of the API
 - [MCP server](https://www.moespurebite.com/api/mcp): the same data for AI assistants
+- [MCP Server Card](https://www.moespurebite.com/.well-known/mcp/server-card.json): Model Context Protocol capability metadata
+- [ARD Discovery Manifest](https://www.moespurebite.com/.well-known/ard.json): Agentic Resource Discovery (ARD v0.91) entry point
 
 ## Optional
 

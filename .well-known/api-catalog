@@ -26,6 +26,14 @@
         {
           "href": "https://www.moespurebite.com/.well-known/mcp/server-card.json",
           "type": "application/json"
+        },
+        {
+          "href": "https://www.moespurebite.com/.well-known/ard.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://www.moespurebite.com/.well-known/ai-catalog.json",
+          "type": "application/json"
         }
       ],
       "item": [

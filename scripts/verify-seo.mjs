@@ -59,9 +59,15 @@ for (const p of PAGES) {
   check(!/\{\{\w+\}\}|undefined|\[object Object\]|NaN/.test(d.body.textContent.replace(/\s+/g, ' ')), `${p}: leftover placeholder text`);
 
   const blocks = [...d.querySelectorAll('script[type="application/ld+json"]')];
-  check(blocks.length > 0, `${p}: no structured data`);
+  check(blocks.length === 1, `${p}: expected 1 unified JSON-LD @graph block, got ${blocks.length}`);
   for (const b of blocks) {
-    try { check(JSON.parse(b.textContent)['@type'] || JSON.parse(b.textContent)['@graph'], `${p}: structured data without a type`); } catch { check(false, `${p}: structured data is not valid JSON`); }
+    try {
+      const ld = JSON.parse(b.textContent);
+      const types = new Set((ld['@graph'] || []).flatMap(n => (Array.isArray(n['@type']) ? n['@type'] : [n['@type']])));
+      check(ld['@context'] === 'https://schema.org' && Array.isArray(ld['@graph']) && types.has('Organization') && types.has('Restaurant'), `${p}: structured data missing @graph Organization/Restaurant`);
+      if (p === '/' || p === '/en') check(types.has('OfferCatalog'), `${p}: missing OfferCatalog in @graph`);
+      if (p === '/subscriptions' || p === '/en/subscriptions') check(types.has('Service'), `${p}: missing Service in @graph`);
+    } catch { check(false, `${p}: structured data is not valid JSON`); }
   }
 
   // Every photo has a description, a size and a real file behind it
@@ -106,11 +112,15 @@ for (const dish of menu.products) {
 
 // ------------------------------------------------------------------ 3. files for search engines and AI assistants
 for (const f of ['404.html', 'robots.txt', 'llms-full.txt', 'favicon.ico', 'BingSiteAuth.xml', `${INDEXNOW_KEY}.txt`]) check(await exists(f), `${f} is missing`);
-for (const f of ['openapi.json', 'site.webmanifest', 'data/subscriptions.json', '.well-known/ai-plugin.json', '.well-known/mcp/server-card.json', '.well-known/api-catalog', '.well-known/ai-catalog.json']) {
+for (const f of ['openapi.json', 'site.webmanifest', 'data/subscriptions.json', '.well-known/ai-plugin.json', '.well-known/mcp/server-card.json', '.well-known/api-catalog', '.well-known/ai-catalog.json', '.well-known/ard.json']) {
   try { JSON.parse(await read(f)); check(true); } catch { check(false, `${f} is missing or broken`); }
 }
-const ard = JSON.parse(await read('.well-known/ai-catalog.json'));
-check(ard.specVersion && ard.entries?.every(e => e.identifier && e.type && !!e.url !== !!e.data && e.representativeQueries?.length >= 2), 'ai-catalog.json does not follow the ARD format');
+const aiCat = JSON.parse(await read('.well-known/ai-catalog.json'));
+check(aiCat.specVersion && aiCat.entries?.every(e => e.identifier && e.type && !!e.url !== !!e.data && e.representativeQueries?.length >= 2), 'ai-catalog.json does not follow the ARD format');
+const ard = JSON.parse(await read('.well-known/ard.json'));
+check(ard.specVersion === '0.91' && ard.entries?.length >= 2 && ard.entries.every(e => e.identifier && e.type && e.url && e.representativeQueries?.length >= 2), 'ard.json does not follow ARD 0.91');
+check(llms.includes('/.well-known/ard.json'), 'llms.txt missing link to /.well-known/ard.json');
+check((await read('llms-full.txt')).includes('Developer API & MCP Appendix'), 'llms-full.txt missing Developer API & MCP Appendix');
 check(/noindex/.test(await read('404.html')), '404.html can be indexed');
 
 // ------------------------------------------------------------------ 4. data service, MCP server and Markdown delivery

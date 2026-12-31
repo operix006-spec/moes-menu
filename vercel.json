@@ -86,7 +86,43 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/api-catalog>; rel=\"api-catalog\", </openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\", </docs>; rel=\"service-doc\"; type=\"text/html\""
+          "value": "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/ard.json>; rel=\"describedby\"; type=\"application/json\", </.well-known/mcp/server-card.json>; rel=\"describedby\"; type=\"application/json\", </openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\", </docs>; rel=\"service-doc\"; type=\"text/html\""
+        }
+      ]
+    },
+    {
+      "source": "/menu",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</menu.md>; rel=\"alternate\"; type=\"text/markdown\", </api/v1/menu>; rel=\"alternate\"; type=\"application/json\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/en/menu",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</en/menu.md>; rel=\"alternate\"; type=\"text/markdown\", </api/v1/menu>; rel=\"alternate\"; type=\"application/json\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/subscriptions",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</subscriptions.md>; rel=\"alternate\"; type=\"text/markdown\", </api/v1/subscriptions>; rel=\"alternate\"; type=\"application/json\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+        }
+      ]
+    },
+    {
+      "source": "/en/subscriptions",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</en/subscriptions.md>; rel=\"alternate\"; type=\"text/markdown\", </api/v1/subscriptions>; rel=\"alternate\"; type=\"application/json\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
         }
       ]
     },

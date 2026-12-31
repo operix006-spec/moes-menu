@@ -1227,6 +1227,14 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 
 Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من الجلوتين في مرج الحمام (شارع الأميرة تغريد بن محمد 12)، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط.
 
+### ما أسعار أكل Moe's PureBite الخالي من الجلوتين؟
+
+تبدأ الساندويشات والشاورما من 2.95 دينار، والبرجر من 4.75 دينار، والزنجر بوكس بـ 3.99 دينار، والبروستد بـ 6 دنانير لـ 4 قطع أو 11 دينار لـ 8 قطع، والوجبات اليومية من 6 دنانير، والتواصي من 9 دنانير، والاشتراكات من 50 دينار.
+
+### ما معنى «تواصي» في منيو Moe's PureBite؟
+
+التواصي هي سدور وصواني العزائم الأردنية الكبيرة مثل المندي والكبسة والأوزي والزرب والقدرة بالدجاج أو الخروف. تُطبخ طازجة عند الطلب قبل 24 ساعة، وتتوفر أيام الجمعة بالحجز المسبق.
+
 ### هل الأكل آمن لمرضى السيلياك؟
 
 نعم. لا يُحضّر في المطبخ أي أكل فيه جلوتين، ونستخدم معدات مخصصة وخطوات تمنع التلوث المتبادل، ومعنا [تصريح من المؤسسة العامة للغذاء والدواء](https://www.moespurebite.com/about#jfda).
@@ -1581,6 +1589,10 @@ Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four 
 [Open in Google Maps](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
 
 ## Common questions
+
+### How much does gluten-free food cost at Moe’s PureBite in Amman?
+
+Shawarma & wraps start at 2.95 JOD, fresh beef burgers at 4.75 JOD, Broasted 4-pc at 6 JOD, daily rice meals from 6 JOD, Tawasi family trays from 9 JOD, and meal subscriptions from 50 JOD.
 
 ### What does Tawasi mean at Moe’s PureBite?
 
@@ -2053,3 +2065,103 @@ Yes. Contact us on WhatsApp at least 24 hours ahead to freeze or reschedule upco
 ### Are the subscription meals safe for celiac disease?
 
 Yes. All 51 rotating meals are prepared in a 100% gluten-free JFDA-licensed kitchen with dedicated equipment.
+
+
+---
+
+# Developer API & MCP Appendix
+
+# Moe's PureBite public API
+
+The API returns our live gluten-free menu, prices in JOD and subscription plans as JSON. It is read-only, needs no key, and is described in an OpenAPI 3.1 file. An MCP server with the same data is available for AI assistants.
+
+[OpenAPI file](https://www.moespurebite.com/openapi.json) [MCP server](https://www.moespurebite.com/mcp)
+
+## Base address and versions
+
+The base address is `https://www.moespurebite.com/api/v1`. The same endpoints also work without the version, for example `/api/menu`. Every reply has an `X-API-Version` header. If an endpoint is going to be removed, the `Deprecation` and `Sunset` headers announce it at least 90 days earlier.
+
+## Endpoints
+
+### GET /api/v1/menu
+
+The full menu. Optional filters: `category` and `q`.
+
+```
+curl "https://www.moespurebite.com/api/v1/menu?category=burgers"
+```
+
+### GET /api/v1/subscriptions
+
+Plans, prices and the four-week schedule.
+
+```
+curl "https://www.moespurebite.com/api/v1/subscriptions"
+```
+
+### GET /api/product-image
+
+The photo of a dish. Parameters: `id`, and `w` (480 or 960).
+
+### POST /api/v1/mcp
+
+Model Context Protocol over streamable HTTP.
+
+```
+curl -X POST "https://www.moespurebite.com/api/v1/mcp" -H "Content-Type: application/json" -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+```
+
+## Errors
+
+Errors use `application/problem+json` (RFC 9457) with a code and a suggested fix.
+
+```
+{
+  "type": "https://www.moespurebite.com/docs#errors",
+  "title": "API Endpoint Not Found",
+  "status": 404,
+  "code": "endpoint_not_found",
+  "detail": "No API endpoint exists at /api/v1/unknown."
+}
+```
+
+## Fair use
+
+Please keep it under 120 requests a minute and cache the replies. The menu does not change often.
+
+
+---
+
+# Moe's PureBite MCP server
+
+This server lets an AI assistant read our live gluten-free menu, prices, daily subscription meals and opening hours through the Model Context Protocol. It is public, read-only and needs no login.
+
+[Server card](https://www.moespurebite.com/.well-known/mcp/server-card.json) [API docs](https://www.moespurebite.com/docs)
+
+## Connect
+
+Add this to the settings of an MCP client that supports streamable HTTP:
+
+```
+{
+  "mcpServers": {
+    "moes-purebite": {
+      "type": "streamable-http",
+      "url": "https://www.moespurebite.com/api/mcp"
+    }
+  }
+}
+```
+
+## Tools
+
+- `search_menu`: find dishes in Arabic or English by word, category or price.
+- `get_category_items`: all dishes in one category.
+- `get_todays_subscription_meals`: the subscription meals for today or tomorrow, by Amman time.
+- `get_subscription_plans`: plans, prices and the four-week schedule.
+- `get_restaurant_info`: address, hours, phone and permit.
+
+## Resources
+
+- `purebite://menu`: the whole menu as JSON.
+- `purebite://subscriptions`: plans and schedule as JSON.

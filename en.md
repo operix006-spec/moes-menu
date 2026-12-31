@@ -58,6 +58,10 @@ Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four 
 
 ## Common questions
 
+### How much does gluten-free food cost at Moe’s PureBite in Amman?
+
+Shawarma & wraps start at 2.95 JOD, fresh beef burgers at 4.75 JOD, Broasted 4-pc at 6 JOD, daily rice meals from 6 JOD, Tawasi family trays from 9 JOD, and meal subscriptions from 50 JOD.
+
 ### What does Tawasi mean at Moe’s PureBite?
 
 Tawasi refers to large traditional Jordanian and Arabic celebratory rice and meat/chicken trays (such as Mandi, Kabsa, Biryani, Zarb, Ouzi, and Qidreh), prepared fresh to order with 24-hour advance notice.

@@ -1,10 +1,36 @@
-/** Structured data. Every node is printed in its own <script> and only states what the page shows. */
+/** Structured data. All page entities are emitted in one connected Schema.org @graph block. */
 import { SITE, plain, gluten, num } from './shared.mjs';
 
 const ID = `${SITE}/#restaurant`;
+const ORG_ID = `${SITE}/#organization`;
+const OFFERS_ID = `${SITE}/#offers`;
 const GF = 'https://schema.org/GlutenFreeDiet';
 
-export function restaurant(ctx) {
+export function organization(ctx) {
+  const { business: b } = ctx;
+  return {
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: b.name,
+    legalName: 'شركة كرمنا الأردني لتوريد الأطعمة',
+    url: `${SITE}/`,
+    logo: { '@type': 'ImageObject', url: `${SITE}/assets/icons/icon-512.png`, width: 512, height: 512 },
+    telephone: b.phoneE164,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'شارع الأميرة تغريد بن محمد 12، مرج الحمام، مقابل فندق قرية العنب',
+      addressLocality: 'عمّان',
+      addressRegion: 'محافظة العاصمة',
+      postalCode: '11732',
+      addressCountry: 'JO'
+    },
+    contactPoint: { '@type': 'ContactPoint', telephone: b.phoneE164, contactType: 'customer service', availableLanguage: ['ar', 'en'], areaServed: 'JO' },
+    sameAs: [b.instagramUrl, b.facebookUrl],
+    publishingPrinciples: `${SITE}/privacy`
+  };
+}
+
+export function restaurant(ctx, { hasOffers = false } = {}) {
   const { business: b, products, share } = ctx;
   const dishes = products.filter(p => p.category !== 'drinks-extras').map(p => p.basePrice);
   return {
@@ -12,6 +38,8 @@ export function restaurant(ctx) {
     '@id': ID,
     name: b.name,
     legalName: 'شركة كرمنا الأردني لتوريد الأطعمة',
+    parentOrganization: { '@id': ORG_ID },
+    ...(hasOffers ? { hasOfferCatalog: { '@id': OFFERS_ID } } : {}),
     publishingPrinciples: `${SITE}/privacy`,
     keywords: 'gluten-free restaurant amman, gluten-free burgers amman, gluten-free shawarma jordan, مطعم خالي من الجلوتين عمان, أكل سيلياك الأردن',
     knowsAbout: ['100% Gluten-Free Cooking', 'Celiac Disease Cross-Contact Prevention', 'Gluten-Free Burgers', 'Gluten-Free Shawarma', 'Gluten-Free Tawasi', 'Gluten-Free Meal Subscriptions'],
@@ -131,18 +159,57 @@ export function menu(page, ctx, categories) {
   };
 }
 
-export function subscriptionService(plans) {
-  const url = `${SITE}/subscriptions`;
+export function homeOfferCatalog(ctx, en = false) {
+  const cats = (ctx.categories || []).map(c => {
+    const items = ctx.products.filter(p => p.category === c.id);
+    if (!items.length) return null;
+    return {
+      '@type': 'Offer',
+      name: en ? c.name : c.name_ar,
+      price: num(Math.min(...items.map(p => p.basePrice))),
+      priceCurrency: 'JOD',
+      availability: 'https://schema.org/InStock',
+      url: `${SITE}${en ? `/en/menu#cat-${c.id}` : `/menu#cat-${c.id}`}`
+    };
+  }).filter(Boolean);
+  const subs = (ctx.content?.plans || []).map(p => ({
+    '@type': 'Offer',
+    name: en ? p.en.join(' · ') : p.name,
+    price: String(p.price),
+    priceCurrency: 'JOD',
+    availability: 'https://schema.org/InStock',
+    url: `${SITE}${en ? '/en/subscriptions' : '/subscriptions'}`
+  }));
+  return {
+    '@type': 'OfferCatalog',
+    '@id': OFFERS_ID,
+    name: en ? "Moe's PureBite 100% Gluten-Free Menu & Subscription Catalog" : "قائمة أسعار وعروض Moe's PureBite الخالية من الجلوتين",
+    itemListElement: [...cats, ...subs]
+  };
+}
+
+export function subscriptionService(plans, path = '/subscriptions') {
+  const en = path.startsWith('/en');
+  const url = `${SITE}${path}`;
   return {
     '@type': 'Service',
     '@id': `${url}#service`,
-    name: 'اشتراك وجبات خالية من الجلوتين',
+    name: en ? '100% Gluten-Free Meal Subscription in Amman' : 'اشتراك وجبات خالية من الجلوتين',
     serviceType: 'Gluten-free meal subscription',
-    description: 'اشتراك 14 يوماً أو شهري، بخمس أو ست وجبات في الأسبوع، من جدول يتغير على أربعة أسابيع.',
+    description: en
+      ? '14-day or monthly 100% gluten-free meal subscription (5 or 6 meals per week) on a 4-week rotating schedule in Amman.'
+      : 'اشتراك 14 يوماً أو شهري، بخمس أو ست وجبات في الأسبوع، من جدول يتغير على أربعة أسابيع.',
     url,
     provider: { '@id': ID },
-    areaServed: { '@type': 'City', name: 'عمّان' },
-    offers: plans.map(p => ({ '@type': 'Offer', name: p.name, price: String(p.price), priceCurrency: 'JOD', availability: 'https://schema.org/InStock', url }))
+    areaServed: { '@type': 'City', name: en ? 'Amman' : 'عمّان' },
+    offers: plans.map(p => ({
+      '@type': 'Offer',
+      name: en ? p.en.join(' · ') : p.name,
+      price: String(p.price),
+      priceCurrency: 'JOD',
+      availability: 'https://schema.org/InStock',
+      url
+    }))
   };
 }
 
@@ -165,4 +232,6 @@ export function article(page, ctx) {
   };
 }
 
-export const ldScripts = nodes => nodes.map(n => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...n }).replace(/</g, '\\u003c')}</script>`).join('\n');
+export const ldScripts = nodes => (nodes?.length
+  ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes }).replace(/</g, '\\u003c')}</script>`
+  : '');

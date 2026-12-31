@@ -11,7 +11,7 @@ import { PurgeCSS } from 'purgecss';
 import { transform } from 'esbuild';
 import { esc, hour, waLink, jod } from './shared.mjs';
 import { head, nodesFor } from './layout.mjs';
-import { website, subscriptionService } from './schema.mjs';
+import { subscriptionService } from './schema.mjs';
 
 const JS = ['i18n', 'supabaseClient', 'store', 'customer', 'subscriptions', 'app'];
 const JS_SUB = ['supabaseClient', 'store', 'subscriptions'];
@@ -143,7 +143,7 @@ export async function buildApps(ctx) {
   const homeHead = head(homePage, ctx, {
     preload: `${heroImg ? `  <link rel="preload" as="image" href="${heroImg}" type="image/webp" fetchpriority="high">\n` : ''}${ctx.fontPreload.home}${guard}`,
     css: `  <style>${homeCritical}</style>\n${asyncCss(homeCss.url)}`,
-    nodes: [website(), ...nodesFor(homePage, ctx)]
+    nodes: nodesFor(homePage, ctx)
   });
   const homeOut = homeBody.replace('{{HEAD}}', () => homeHead);
 
