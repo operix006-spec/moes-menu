@@ -1,16 +1,47 @@
-/** Structured data. Every node is printed in its own <script> and only states what the page shows. */
+/** Structured data. Every page emits one connected Schema.org @graph block with zero dangling @ids. */
 import { SITE, plain, gluten, num } from './shared.mjs';
 
 const ID = `${SITE}/#restaurant`;
+const ORG_ID = `${SITE}/#organization`;
+const OFFERS_ID = `${SITE}/#offers`;
 const GF = 'https://schema.org/GlutenFreeDiet';
 
-export function restaurant(ctx) {
+export function organization(ctx) {
+  const { business: b } = ctx;
+  return {
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: b.name,
+    legalName: 'شركة كرمنا الأردني لتوريد الأطعمة',
+    url: `${SITE}/`,
+    logo: { '@type': 'ImageObject', url: `${SITE}/assets/icons/icon-512.png`, width: 512, height: 512 },
+    telephone: b.phoneE164,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'مرج الحمام، مقابل فندق قرية العنب',
+      addressLocality: 'عمّان',
+      addressRegion: 'محافظة العاصمة',
+      addressCountry: 'JO'
+    },
+    contactPoint: { '@type': 'ContactPoint', telephone: b.phoneE164, contactType: 'customer service', availableLanguage: ['ar', 'en'], areaServed: 'JO' },
+    sameAs: [b.instagramUrl, b.facebookUrl],
+    publishingPrinciples: `${SITE}/privacy`
+  };
+}
+
+export function restaurant(ctx, { hasOffers = false } = {}) {
   const { business: b, products, share } = ctx;
   const dishes = products.filter(p => p.category !== 'drinks-extras').map(p => p.basePrice);
   return {
     '@type': ['Restaurant', 'LocalBusiness'],
     '@id': ID,
     name: b.name,
+    legalName: 'شركة كرمنا الأردني لتوريد الأطعمة',
+    parentOrganization: { '@id': ORG_ID },
+    ...(hasOffers ? { hasOfferCatalog: { '@id': OFFERS_ID } } : {}),
+    publishingPrinciples: `${SITE}/privacy`,
+    keywords: 'gluten-free restaurant amman, gluten-free shawarma amman, مطعم خالي من الجلوتين عمان, مطاعم جلوتين فري الاردن, أكل سيلياك عمّان',
+    knowsAbout: ['100% Gluten-Free Cooking', 'Celiac Disease Cross-Contact Prevention', 'Gluten-Free Burgers', 'Gluten-Free Shawarma', 'Gluten-Free Tawasi', 'Gluten-Free Meal Subscriptions'],
     alternateName: ['مويز بيور بايت', 'مطبخ Moe’s PureBite', "Moe's PureBite Gluten-Free Kitchen"],
     description: 'مطبخ خالٍ من الجلوتين في مرج الحمام، عمّان: برجر، شاورما، بروستد، وجبات يومية، تواصي واشتراكات وجبات. توصيل واستلام فقط.',
     url: `${SITE}/`,
@@ -41,11 +72,41 @@ export function restaurant(ctx) {
     contactPoint: { '@type': 'ContactPoint', telephone: b.phoneE164, contactType: 'customer service', availableLanguage: ['ar', 'en'], areaServed: 'JO' },
     hasCertification: {
       '@type': 'Certification',
-      name: 'تصريح إعداد وبيع أطعمة خالية من الجلوتين',
+      name: 'تصريح إعداد وبيع أطعمة خالية من الجلوتين (18/2/1/4)',
+      url: `${SITE}/about#jfda`,
       issuedBy: { '@type': 'Organization', name: 'المؤسسة العامة للغذاء والدواء، الأردن' }
     },
     sameAs: [b.instagramUrl, b.facebookUrl],
     potentialAction: { '@type': 'OrderAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/#menu`, inLanguage: 'ar' } }
+  };
+}
+
+export function homeOfferCatalog(ctx, en = false) {
+  const cats = (ctx.categories || []).map(c => {
+    const items = ctx.products.filter(p => p.category === c.id);
+    if (!items.length) return null;
+    return {
+      '@type': 'Offer',
+      name: en ? c.name : c.name_ar,
+      price: num(Math.min(...items.map(p => p.basePrice))),
+      priceCurrency: 'JOD',
+      availability: 'https://schema.org/InStock',
+      url: `${SITE}${en ? `/en/menu#cat-${c.id}` : `/menu#cat-${c.id}`}`
+    };
+  }).filter(Boolean);
+  const subs = (ctx.content?.plans || []).map(p => ({
+    '@type': 'Offer',
+    name: en ? p.en.join(' · ') : p.name,
+    price: String(p.price),
+    priceCurrency: 'JOD',
+    availability: 'https://schema.org/InStock',
+    url: `${SITE}${en ? '/en/subscriptions' : '/subscriptions'}`
+  }));
+  return {
+    '@type': 'OfferCatalog',
+    '@id': OFFERS_ID,
+    name: en ? "Moe's PureBite 100% Gluten-Free Menu & Subscription Catalog" : "قائمة أسعار وعروض Moe's PureBite الخالية من الجلوتين",
+    itemListElement: [...cats, ...subs]
   };
 }
 
@@ -72,6 +133,7 @@ export function webPage(page, ctx) {
     primaryImageOfPage: { '@type': 'ImageObject', url: SITE + (ctx.share[page.image] || ctx.share.home), width: 1200, height: 630 },
     datePublished: '2026-12-30',
     dateModified: page.modified,
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.hero > p', '.home-facts', '.faq p', '.home-faq p'] },
     ...(page.crumbs?.length ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {})
   };
 }
@@ -125,18 +187,18 @@ export function menu(page, ctx, categories) {
   };
 }
 
-export function subscriptionService(plans) {
-  const url = `${SITE}/subscriptions`;
+export function subscriptionService(plans, en = false) {
+  const url = `${SITE}${en ? '/en' : ''}/subscriptions`;
   return {
     '@type': 'Service',
     '@id': `${url}#service`,
-    name: 'اشتراك وجبات خالية من الجلوتين',
+    name: en ? 'Gluten-free meal subscription in Amman' : 'اشتراك وجبات خالية من الجلوتين',
     serviceType: 'Gluten-free meal subscription',
-    description: 'اشتراك 14 يوماً أو شهري، بخمس أو ست وجبات في الأسبوع، من جدول يتغير على أربعة أسابيع.',
+    description: en ? 'A 14-day or monthly subscription with 5 or 6 meals a week, from a menu that changes over four weeks.' : 'اشتراك 14 يوماً أو شهري، بخمس أو ست وجبات في الأسبوع، من جدول يتغير على أربعة أسابيع.',
     url,
     provider: { '@id': ID },
-    areaServed: { '@type': 'City', name: 'عمّان' },
-    offers: plans.map(p => ({ '@type': 'Offer', name: p.name, price: String(p.price), priceCurrency: 'JOD', availability: 'https://schema.org/InStock', url }))
+    areaServed: { '@type': 'City', name: en ? 'Amman' : 'عمّان' },
+    offers: plans.map(p => ({ '@type': 'Offer', name: en ? `${p.en[0]}, ${p.en[1]}` : p.name, price: String(p.price), priceCurrency: 'JOD', availability: 'https://schema.org/InStock', url }))
   };
 }
 
@@ -158,4 +220,6 @@ export function article(page, ctx) {
   };
 }
 
-export const ldScripts = nodes => nodes.map(n => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...n }).replace(/</g, '\\u003c')}</script>`).join('\n');
+export const ldScripts = nodes => (nodes?.length
+  ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes }).replace(/</g, '\\u003c')}</script>`
+  : '');

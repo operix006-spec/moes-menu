@@ -1,4 +1,8 @@
-# مطبخ خالٍ من الغلوتين · عمّان صُمم خصيصًا لمرضى (السيلياك) ولكل من يختار تناول الأطعمة الخالية من الغلوتين دون التنازل عن المذاق
+مطبخ خالٍ من الجلوتين · عمّان
+
+# مطعم جلوتين فري في عمّان
+
+صُمم خصيصًا لمرضى (السيلياك) ولكل من يختار تناول الأطعمة الخالية من الجلوتين دون التنازل عن المذاق
 
 [تصفح المنيو](https://www.moespurebite.com/#menu) [استكشف الاشتراكات](https://www.moespurebite.com/subscriptions)
 
@@ -6,7 +10,7 @@
 
 ## ماذا تشتهي اليوم؟
 
-[الكل](https://www.moespurebite.com/#menu) [البرجر](https://www.moespurebite.com/#menu) [الساندويشات والكساديا](https://www.moespurebite.com/#menu) [الدجاج والبروستد](https://www.moespurebite.com/#menu) [الوجبات اليومية](https://www.moespurebite.com/#menu) [السلطات](https://www.moespurebite.com/#menu) [التواصي](https://www.moespurebite.com/#menu) [مشروبات وإضافات](https://www.moespurebite.com/#menu)
+[الكل](https://www.moespurebite.com/menu) [البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [السلطات](https://www.moespurebite.com/menu#cat-salads) [التواصي](https://www.moespurebite.com/menu/tawasi) [مشروبات وإضافات](https://www.moespurebite.com/menu#cat-drinks-extras)
 
 ### سلطة سيزر كلاسيكية
 
@@ -30,11 +34,19 @@
 
 من نحن
 
-## Moe's Pure Bite
+## Moe's PureBite
 
-تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الغلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الغلوتين لتستمتع بها أينما كنت.
+تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الجلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الجلوتين لتستمتع بها أينما كنت.
 
 [اقرأ قصتنا](https://www.moespurebite.com/#about)
+
+## حقائق موثّقة في سطور
+
+- الموقع والخدمة: مرج الحمام، عمّان، مقابل فندق قرية العنب (رمز VVQ5+M4). توصيل واستلام فقط بدون صالة طعام.
+- أسعار المنيو: الشاورما من 2.95 دينار، والبرجر من 4.25، والبروستد من 6.00، والوجبات اليومية من 6.00، والتواصي من 9.00 دنانير.
+- أسعار الاشتراكات: 14 يوماً بـ 50 (5 وجبات/أسبوع) أو 60 ديناراً (6 وجبات)، والشهر بـ 95 أو 110 دنانير، مع توصيل ضمن 10 كم.
+- الدوام والحجز: من السبت إلى الخميس (12 ظهراً–9 مساءً)، والجمعة للتواصي المحجوزة مسبقاً قبل 24 ساعة.
+- التصريح والخصم: تصريح المؤسسة العامة للغذاء والدواء رقم 18/2/1/4 (باسم شركة كرمنا الأردني لتوريد الأطعمة)، وخصم 10% لأعضاء جمعية رعاية مرضى السيلياك.
 
 ## أسئلة سريعة
 
@@ -56,7 +68,7 @@
 
 ### هل عندكم اشتراك وجبات؟
 
-نعم. اختر 14 يوماً أو شهراً كاملاً، بخمس أو ست وجبات في الأسبوع. الجدول والأسعار في صفحة الاشتراكات.
+نعم. اشتراك 14 يوماً بـ 50 ديناراً (5 وجبات/أسبوع) أو 60 ديناراً (6 وجبات)، والشهر بـ 95 أو 110 دنانير. الجدول الكامل على 4 أسابيع في صفحة الاشتراكات.
 
 [كل الأسئلة](https://www.moespurebite.com/faq) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين؟](https://www.moespurebite.com/gluten-free)
 
@@ -66,13 +78,13 @@
 
 عَمّان، الأردن • استلام من المطعم وتوصيل
 
-[فتح الموقع في خرائط Google](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z/data=!3m1!4b1!4m4!3m3!8m2!3d31.8891697!4d35.8578758?hl=en&entry=ttu&g_ep=EgoyMDI2MTAxNC4wIKXMDSoASAFQAw%3D%3D)
+[فتح الموقع في خرائط Google](https://www.google.com/maps?cid=2756456326601481597)
 
 ## تواصل معنا
 
 [اتصل بنا](tel:+962792512221) [واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite!%20%D8%A3%D8%AA%D8%B5%D9%81%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [إنستغرام](https://www.instagram.com/moespurebite/) [فيسبوك](https://www.facebook.com/profile.php?id=61593905459420)
 
-[المنيو](https://www.moespurebite.com/menu) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en)
+[المنيو](https://www.moespurebite.com/menu) [برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي](https://www.moespurebite.com/menu/tawasi) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en)
 
 © 2026 Moe's PureBite. جميع الحقوق محفوظة. مطبخ خالٍ من الجلوتين.
 
@@ -81,9 +93,9 @@
 
 ---
 
-# منيو خالي من الجلوتين في عمّان
+# منيو خالي من الجلوتين بالصور والأسعار
 
-عندنا 36 طبقاً، وكلها خالية من الجلوتين: برجر، شاورما، بروستد، وجبات يومية مع الأرز، سلطات وتواصي. الأسعار تبدأ من 2.95 دينار، والطلب على واتساب للتوصيل أو الاستلام من مرج الحمام.
+عندنا 36 طبقاً، وكلها جلوتين فري: برجر، شاورما، بروستد، وجبات يومية مع الأرز، سلطات وتواصي. الأسعار تبدأ من 2.95 دينار، والطلب على واتساب للتوصيل أو الاستلام من مرج الحمام.
 
 [ابدأ الطلب](https://www.moespurebite.com/#menu) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88.)
 
@@ -478,9 +490,9 @@
 
 ---
 
-# منيو الاشتراكات خالي من الجلوتين
+# اشتراك وجبات خالية من الجلوتين في عمّان
 
-اشتراك وجبات خالية من الجلوتين في عمّان، لمدة 14 يوماً أو شهر، بخمس أو ست وجبات في الأسبوع. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين ومناسبة لمرضى السيلياك. اختر خطتك وأكّدها على واتساب.
+اشتراك وجبات جلوتين فري في عمّان، لمدة 14 يوماً أو شهر، بخمس أو ست وجبات في الأسبوع. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين ومناسبة لمرضى السيلياك. اختر خطتك وأكّدها على واتساب.
 
 ## نشرات وباقات الوجبات
 
@@ -518,6 +530,8 @@
 
 ## أسعار اشتراك الوجبات
 
+أسعار الاشتراك في Moe's PureBite: باقة 14 يوماً بـ 50 ديناراً (5 وجبات أسبوعياً) أو 60 ديناراً (6 وجبات)، وباقة الشهر بـ 95 ديناراً (5 وجبات) أو 110 دنانير (6 وجبات) — بتكلفة 4.58 إلى 5.00 دنانير للوجبة المطبوخة الخالية من الجلوتين.
+
 **أسعار الاشتراك**
 
 | المدة | في الأسبوع | عدد الوجبات | السعر | للوجبة الواحدة |
@@ -552,6 +566,10 @@
 
 نعم. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين.
 
+### هل هو اشتراك وجبات صحية أو دايت؟
+
+هو اشتراك وجبات مطبوخة وخالية من الجلوتين، وليس خطة لإنقاص الوزن. إذا كان عندك نظام من أخصائي التغذية، أرسله لنا على واتساب قبل الاشتراك لنخبرك إن كانت الوجبات تناسبه.
+
 ### كيف أشترك؟
 
 اختر المدة وعدد الوجبات في هذه الصفحة، ثم أرسل اختيارك على واتساب لنؤكد الموعد والعنوان. لا يوجد دفع إلكتروني في الموقع.
@@ -561,7 +579,7 @@
 
 # برجر خالي من الجلوتين في عمّان
 
-نحضّر برجر لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك، فاير بالهلابينو، وباربيكيو. تختار سنجل 100 غرام أو دبل 200 غرام، وحده أو وجبة مع بطاطا ومشروب، والسعر من 4.75 دينار.
+نحضّر برجر جلوتين فري من لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك، فاير بالهلابينو، وباربيكيو. تختار سنجل 100 غرام أو دبل 200 غرام، وحده أو وجبة مع بطاطا ومشروب، والسعر من 4.75 دينار.
 
 [اطلب برجر](https://www.moespurebite.com/#menu/burgers) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AC%D8%B1%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
 
@@ -633,7 +651,7 @@
 
 ## أقسام ثانية من المنيو
 
-[الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 
@@ -656,9 +674,9 @@
 
 ---
 
-# شاورما وساندويشات خالية من الجلوتين
+# شاورما وساندويشات خالية من الجلوتين في عمّان
 
-نعم، توجد في عمّان شاورما خالية من الجلوتين. نحضّر شاورما الدجاج بتوابل وخبز خاليين من الجلوتين مع المثومة والمخلل، ومعها زنجر وفاهيتا وباربيكيو تشيكن. الأسعار من 2.95 دينار.
+نعم، توجد في عمّان شاورما جلوتين فري. نحضّر شاورما الدجاج بتوابل وخبز خاليين من الجلوتين مع المثومة والمخلل، ومعها زنجر وفاهيتا وباربيكيو تشيكن. الأسعار من 2.95 دينار.
 
 [اطلب ساندويش](https://www.moespurebite.com/#menu/sandwiches-quesadilla) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D9%8A%D8%B4%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
 
@@ -727,7 +745,7 @@
 
 ## أقسام ثانية من المنيو
 
-[البرجر](https://www.moespurebite.com/menu/burgers) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 
@@ -750,9 +768,9 @@
 
 ---
 
-# بروستد خالي من الجلوتين
+# بروستد خالي من الجلوتين في عمّان
 
-بروستد دجاج مقرمش بتغطية خالية من الجلوتين، مع بطاطا ومثومة: 4 قطع بـ 6 دنانير، و8 قطع بـ 11 دينار. وعندنا زنجر بوكس من 3 قطع تندر بـ 3.99 دينار.
+بروستد جلوتين فري: دجاج مقرمش بتغطية خالية من الجلوتين، مع بطاطا ومثومة: 4 قطع بـ 6 دنانير، و8 قطع بـ 11 دينار. وعندنا زنجر بوكس من 3 قطع تندر بـ 3.99 دينار.
 
 [اطلب بروستد](https://www.moespurebite.com/#menu/chicken-boxes) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%B3%D8%AA%D8%AF%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
 
@@ -786,15 +804,15 @@
 
 **3.99 دينار** [اطلب](https://www.moespurebite.com/#order/zinger-box)
 
-## لماذا البروستد العادي ممنوع على مريض السيلياك؟
+## هل البروستد فيه جلوتين؟
 
-لأن الدجاج يُغطى بطحين القمح قبل القلي. وحتى البطاطا التي تأتي معه تُقلى غالباً في الزيت نفسه، فينتقل إليها الجلوتين.
+البروستد العادي نعم، لأن الدجاج يُغطى بطحين القمح قبل القلي. وحتى البطاطا التي تأتي معه تُقلى غالباً في الزيت نفسه، فينتقل إليها الجلوتين.
 
 عندنا التغطية خالية من الجلوتين، والمقلاة لا يدخلها القمح، فالوجبة كلها مناسبة: الدجاج والبطاطا والصوص.
 
 ## أقسام ثانية من المنيو
 
-[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 
@@ -817,9 +835,9 @@
 
 ---
 
-# وجبات يومية خالية من الجلوتين
+# وجبات يومية خالية من الجلوتين في عمّان
 
-وجبات كاملة للغداء أو العشاء، دجاج أو روبيان مع الأرز أو البطاطا: كاجو، برياني، سويت أند سور، تيمبورا وبيتزايولا. كلها خالية من الجلوتين، والصويا صوص أيضاً، والأسعار من 6 دنانير.
+وجبات جلوتين فري كاملة للغداء أو العشاء، دجاج أو روبيان مع الأرز أو البطاطا: كاجو، برياني، سويت أند سور، تيمبورا وبيتزايولا. كلها خالية من الجلوتين، والصويا صوص أيضاً، والأسعار من 6 دنانير.
 
 [اطلب وجبتك](https://www.moespurebite.com/#menu/daily-meals) [شاهد الاشتراك](https://www.moespurebite.com/subscriptions)
 
@@ -888,7 +906,7 @@
 
 ## أقسام ثانية من المنيو
 
-[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 
@@ -1084,7 +1102,7 @@
 
 ## أقسام ثانية من المنيو
 
-[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 
@@ -1113,6 +1131,10 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 
 [تصفح المنيو](https://www.moespurebite.com/menu) [تواصل معنا](https://www.moespurebite.com/contact)
 
+## حقائق موثّقة في سطور
+
+**Moe's PureBite** مطبخ سحابي مخصص 100% للأكل الخالي من الجلوتين في مرج الحمام، عمّان (مقابل فندق قرية العنب، الرمز VVQ5+M4 ). يعمل بنظام التوصيل والاستلام فقط دون صالة طعام من السبت إلى الخميس (من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً)، والجمعة للتواصي المحجوزة مسبقاً قبل 24 ساعة. يقدّم 36 طبقاً خالياً من الجلوتين (من 2.95 دينار)، واشتراكات وجبات شهرية ونصف شهرية (14 يوماً بـ 50 أو 60 ديناراً، وشهر كامل بـ 95 أو 110 دنانير)، بتصريح من المؤسسة العامة للغذاء والدواء رقم 18/2/1/4 بتاريخ 08/10/2026 باسم شركة كرمنا الأردني لتوريد الأطعمة.
+
 ## لماذا بدأنا؟
 
 مريض السيلياك لا يختار الابتعاد عن الجلوتين، بل يحتاج ذلك كل يوم. ومع هذا يصعب عليه أن يطلب برجراً أو شاورما وهو مطمئن. بدأنا المطبخ ليصير الأكل الخالي من الجلوتين تجربة ممتعة، لا مجرد بديل.
@@ -1124,9 +1146,20 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 - نختار المكونات والبهارات والصوصات الخالية من الجلوتين.
 - نتبع خطوات تمنع التلوث المتبادل في كل مرحلة.
 
+## مقارنة الأمان لمرضى السيلياك
+
+**الفرق بين مطبخ مخصص 100% للجلوتين ومطعم عادي**
+
+| معيار الأمان | Moe's PureBite (مطبخ مخصص 100%) | مطعم عادي بخيار خالي من الجلوتين |
+| --- | --- | --- |
+| وجود طحين القمح والخبز العادي | صفر (ممنوع داخل المطبخ) | يُستخدم يومياً لتحضير بقية الأصناف |
+| سطح التحضير والأدوات | مخصصة بالكامل دون مخالطة قمح | قد تشترك السكاكين والألواح والأسطح |
+| الموافقة الغذائية المتخصصة | تصريح JFDA لإعداد وبيع أطعمة خالية من الجلوتين | رخصة مطعم عامة دون تخصيص كامل للجلوتين |
+| أصناف المنيو والعزائم | شاورما، برجر، بروستد، وجبات يومية، تواصي واشتراكات | خيارات محدودة غالباً دون تواصي مخصصة |
+
 ## تصريح المؤسسة العامة للغذاء والدواء
 
-التصريح لإعداد وبيع أطعمة خالية من الجلوتين، وصادر باسم شركة كرمنا الأردني لتوريد الأطعمة.
+التصريح لإعداد وبيع أطعمة خالية من الجلوتين، وصادر برقم 18/2/1/4 بتاريخ 08/10/2026 باسم شركة كرمنا الأردني لتوريد الأطعمة.
 
 ## خصم لأعضاء جمعية السيلياك
 
@@ -1135,11 +1168,15 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 
 ---
 
-# التواصل والموقع وساعات العمل
+# مطعم خالي من الجلوتين في مرج الحمام
 
-مطبخنا في مرج الحمام في عمّان، مقابل فندق قرية العنب. نعمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً، والجمعة للتواصي المحجوزة مسبقاً. للطلب والاستفسار: [079-251-2221](tel:+962792512221)، اتصالاً أو واتساب.
+مطبخ Moe's PureBite في مرج الحمام في عمّان، مقابل فندق قرية العنب، وكل أكله خالٍ من الجلوتين. نعمل من السبت إلى الخميس، من 12 ظهراً إلى 9 مساءً، والجمعة للتواصي المحجوزة مسبقاً. للطلب والاستفسار: [079-251-2221](tel:+962792512221)، اتصالاً أو واتساب.
 
-[راسلنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [افتح الموقع على الخريطة](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
+[راسلنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [افتح الموقع على الخريطة](https://www.google.com/maps?cid=2756456326601481597)
+
+## كيف تصل إلينا؟
+
+اكتب «Moe's Pure Bite» في خرائط جوجل، أو استخدم الرمز VVQ5+M4 عمّان. العلامة الأقرب هي فندق قرية العنب، والمطبخ مقابله. [افتح الاتجاهات](https://www.google.com/maps?cid=2756456326601481597).
 
 ## ساعات العمل
 
@@ -1150,7 +1187,7 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 | السبت إلى الخميس | 12 ظهراً – 9 مساءً |
 | الجمعة | تواصي محجوزة مسبقاً فقط |
 
-## التوصيل والاستلام
+## التوصيل من مرج الحمام والاستلام
 
 - **الاستلام:** من المطبخ في مرج الحمام، بعد تأكيد الطلب.
 - **توصيل الطلبات:** عبر تطبيق أشيائي (My Things)، أو اسألنا على واتساب.
@@ -1161,6 +1198,24 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 ## تابعنا
 
 [إنستغرام](https://www.instagram.com/moespurebite/) [فيسبوك](https://www.facebook.com/profile.php?id=61593905459420)
+
+## ماذا تطلب؟
+
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
+
+## أسئلة شائعة
+
+### هل يوجد مطعم جلوتين فري قريب من مرج الحمام؟
+
+نعم. مطبخ Moe's PureBite في مرج الحمام نفسها، ومخصص بالكامل للأكل الخالي من الجلوتين.
+
+### هل أقدر آكل في المكان؟
+
+لا، لا توجد صالة طعام. الخدمة توصيل واستلام فقط.
+
+### هل تعملون يوم الجمعة؟
+
+الجمعة للتواصي المحجوزة مسبقاً فقط، والطلب قبل 24 ساعة على الأقل.
 
 
 ---
@@ -1188,21 +1243,39 @@ Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص با
 
 ---
 
-# الأسئلة الشائعة
+# أسئلة شائعة عن الأكل الخالي من الجلوتين
 
 هنا إجابات أكثر الأسئلة التي تصلنا عن الأمان لمرضى السيلياك، والطلب والتوصيل، والاشتراكات. إذا لم تجد سؤالك، راسلنا على [079-251-2221](tel:+962792512221).
 
 [تصفح المنيو](https://www.moespurebite.com/menu) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84.)
 
+## الفرق الجوهري لمرضى السيلياك
+
+**مقارنة مطبخ خالٍ 100% من الجلوتين مقابل مطعم عادي**
+
+| معيار الأمان | مطبخ Moe's PureBite (مخصص 100%) | مطعم عادي بخيار «خالي من الجلوتين» |
+| --- | --- | --- |
+| دقيق القمح والخبز العادي | صفر (ممنوع تماماً) | موجود يومياً لباقي الطلبات |
+| زيت القلي والأدوات | أدوات ومقالي معزولة دون قمح | قد يشترك مع مقليات مغطاة بالطحين |
+| الترخيص المتخصص | تصريح الغذاء والدواء رقم 18/2/1/4 | رخصة مطعم عادية فقط |
+
 ## أسئلة وأجوبة
 
-### أين يوجد مطعم خالي من الجلوتين في عمّان؟
+### أين أجد مطعم جلوتين فري في عمّان؟
 
 Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من الجلوتين في مرج الحمام، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط.
 
+### ما أسعار أكل Moe's PureBite الخالي من الجلوتين؟
+
+تبدأ الشاورما والساندويشات من 2.95 دينار، والبرجر من 4.25 دينار (البرجر اللحم من 4.75 دينار وبرجر الزنجر بـ 4.25 دينار)، والزنجر بوكس بـ 3.99 دينار، والبروستد بـ 6 دنانير لـ 4 قطع أو 11 دينار لـ 8 قطع، والوجبات اليومية من 6 دنانير، والتواصي من 9 دنانير، والاشتراكات من 50 دينار.
+
+### ما معنى «تواصي» في منيو Moe's PureBite؟
+
+التواصي هي سدور وصواني العزائم الأردنية الكبيرة مثل المندي والكبسة والأوزي والزرب والقدرة الخليلية بالدجاج أو الخروف، وتُطبخ طازجة عند الطلب قبل 24 ساعة مع الأرز والدقوس، وتتوفر أيام الجمعة بالحجز المسبق.
+
 ### هل الأكل آمن لمرضى السيلياك؟
 
-نعم. لا يُحضّر في المطبخ أي أكل فيه جلوتين، ونستخدم معدات مخصصة وخطوات تمنع التلوث المتبادل، ومعنا [تصريح من المؤسسة العامة للغذاء والدواء](https://www.moespurebite.com/about).
+نعم. لا يُحضّر في المطبخ أي أكل فيه جلوتين، ونستخدم معدات مخصصة وخطوات تمنع التلوث المتبادل، ومعنا [تصريح من المؤسسة العامة للغذاء والدواء](https://www.moespurebite.com/about#jfda).
 
 ### ما الفرق بينكم وبين مطعم عادي عنده «خيار خالي من الجلوتين»؟
 
@@ -1238,7 +1311,7 @@ Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من ا�
 
 ### كم سعر الاشتراك؟
 
-يبدأ من 50 دينار لـ 14 يوماً. كل الخطط والجدول في [صفحة الاشتراكات](https://www.moespurebite.com/subscriptions).
+أسعار اشتراك الوجبات الحالية هي: 14 يوماً بـ 50 ديناراً (5 وجبات أسبوعياً) أو 60 ديناراً (6 وجبات)، وشهر كامل بـ 95 ديناراً (5 وجبات) أو 110 دنانير (6 وجبات). كل الخطط والجدول في [صفحة الاشتراكات](https://www.moespurebite.com/subscriptions).
 
 ### هل يوجد خصم لمرضى السيلياك؟
 
@@ -1320,9 +1393,11 @@ Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من ا�
 - أخبر مدرسة طفلك، وجهّز له بديلاً لأيام الحفلات.
 - اسأل الصيدلي عن الأدوية والمكملات.
 
-إذا أردت أن تأكل دون هذه الأسئلة، [كل المنيو عندنا خالي من الجلوتين](https://www.moespurebite.com/menu).
+إذا أردت أن تأكل دون هذه الأسئلة، كل المنيو عندنا خالي من الجلوتين:
 
-هذه الصفحة للمعلومات العامة وليست نصيحة طبية. التشخيص والعلاج عند الطبيب.
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
+
+**مصادر ومراجعة المعلومات:** اعتمد هذا الدليل على إرشادات المعهد الأمريكي للسكري وأمراض الجهاز الهضمي والكلى (NIDDK / NIH)، وإدارة الغذاء والدواء الأمريكية (FDA)، ومؤسسة مرض السيلياك (Celiac Disease Foundation). آخر مراجعة: كانون الأول 2026. هذه الصفحة للمعلومات العامة وليست نصيحة طبية؛ التشخيص والعلاج عند الطبيب.
 
 ## أسئلة شائعة
 
@@ -1377,10 +1452,11 @@ Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من ا�
 | المعكرونة والشعيرية والسميد | نعم | من القمح |
 | الكنافة والبسبوسة | نعم | عجينة قمح أو سميد |
 | الشعير ومشروبات الملت | نعم | الشعير فيه جلوتين |
+| البروستد والزنجر | نعم | يُغطى الدجاج بطحين القمح. عندنا [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) |
 | المنسف | انتبه | اللحم والأرز لا، لكن الشراك نعم، وقد يُكثّف اللبن بالطحين |
-| الشاورما | انتبه | الخبز قمح، والتتبيلة قد تحتوي على طحين |
+| الشاورما | انتبه | الخبز قمح، والتتبيلة قد تحتوي على طحين. عندنا [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) |
 | الفلافل | انتبه | قد يُضاف إليها طحين، أو تُقلى في زيت مشترك |
-| المندي والكبسة | انتبه | اسأل عن خلطة البهارات ومكعبات المرق |
+| المندي والكبسة | انتبه | اسأل عن خلطة البهارات ومكعبات المرق. عندنا [مندي وكبسة خاليان من الجلوتين](https://www.moespurebite.com/menu/tawasi) |
 | الصويا صوص | انتبه | العادية من القمح، ويوجد نوع خالٍ من الجلوتين |
 | الشوفان | انتبه | يتلوث بالقمح عادة. اختر المكتوب عليه «خالي من الجلوتين» واسأل طبيبك |
 
@@ -1404,7 +1480,13 @@ Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من ا�
 
 المصابون بالسيلياك أولاً، ثم من عندهم حساسية قمح أو حساسية من الجلوتين شخّصها الطبيب. أما لغيرهم فلا يوجد دليل على أن ترك الجلوتين يحسّن الصحة أو ينقص الوزن. [شاهد لمن يناسب طعامنا](https://www.moespurebite.com/for-you).
 
-هذه الصفحة للمعلومات العامة وليست نصيحة طبية. التشخيص والعلاج عند الطبيب.
+## أكل جلوتين فري جاهز في عمّان
+
+إذا أردت طبقاً لا تحتاج أن تفحص مكوناته، كل ما نحضّره في مطبخنا خالٍ من الجلوتين:
+
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
+
+**مصادر ومراجعة المعلومات:** اعتمد هذا الدليل على إرشادات المعهد الأمريكي للسكري وأمراض الجهاز الهضمي والكلى (NIDDK / NIH)، وإدارة الغذاء والدواء الأمريكية (FDA)، ومؤسسة مرض السيلياك (Celiac Disease Foundation). آخر مراجعة: كانون الأول 2026. هذه الصفحة للمعلومات العامة وليست نصيحة طبية؛ التشخيص والعلاج عند الطبيب.
 
 ## أسئلة شائعة
 
@@ -1438,7 +1520,7 @@ Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من ا�
 
 ---
 
-# لمن يناسب طعامنا؟
+# لمن يناسب الأكل الخالي من الجلوتين؟
 
 طعامنا أولاً لمرضى السيلياك ومن عندهم حساسية من القمح أو الجلوتين. ويناسب أيضاً عائلاتهم وضيوفهم، والموظف الذي يريد غداء جاهزاً، والزائر الذي يبحث عن أكل خالٍ من الجلوتين في عمّان.
 
@@ -1460,7 +1542,7 @@ Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من ا�
 
 طفلك يستطيع أن يأكل برجراً وزنجراً وبروستداً مثل أصدقائه. اطلب للبيت، أو لعيد ميلاد، أو وجبة يأخذها معه.
 
-[بروستد وزنجر](https://www.moespurebite.com/menu/broasted)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers)
 
 ## من عنده سكري من النوع الأول مع السيلياك
 
@@ -1504,7 +1586,7 @@ Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Every
 ## What can you eat here?
 
 - **Burgers:** fresh beef in gluten-free buns, from 4.75 JOD.
-- **Shawarma and wraps:** chicken shawarma, zinger, fajita and BBQ chicken, from 2.95 JOD.
+- **Shawarma and wraps:** chicken shawarma, zinger, fajita and BBQ chicken, from 2.95 JOD. [Gluten-free shawarma](https://www.moespurebite.com/en/shawarma)
 - **Broasted chicken:** 4 pieces for 6 JOD, 8 pieces for 11 JOD.
 - **Daily meals with rice:** biryani, cashew chicken, sweet and sour, shrimp tempura.
 - **Tawasi trays:** mandi, kabsa, ouzi, zarb and more, ordered 24 hours ahead.
@@ -1513,9 +1595,22 @@ Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Every
 
 No food with gluten is prepared in our kitchen. We use dedicated equipment and follow steps that prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration to prepare and sell gluten-free food. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.
 
+## Dedicated Kitchen vs Regular Restaurant
+
+**Celiac safety comparison in Amman**
+
+| Standard | Moe's PureBite (100% Dedicated) | Regular Restaurant With GF Option |
+| --- | --- | --- |
+| Wheat flour / bread inside kitchen | Zero (strictly excluded) | Used daily for standard menu items |
+| Fryers, knives & prep surfaces | Dedicated, no wheat inside kitchen | Shared fryers or counters increase cross-contact |
+| JFDA gluten-free permit | Yes (permit no. 18/2/1/4) | General restaurant license only |
+| Full menu & Tawasi trays | Burgers, shawarma, broasted, rice meals & Tawasi | Usually limited items only |
+
+Visiting Jordan and unsure about local dishes? Read our guide: [What Arabic and Middle Eastern food is gluten-free?](https://www.moespurebite.com/en/arabic-food-gluten-free)
+
 ## Meal subscriptions
 
-Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four weeks. Delivery covers 10 km around the kitchen, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun.
+Current prices: 14 days for 50 JOD (5 meals/week) or 60 JOD (6 meals/week), and one month for 95 JOD (5 meals/week) or 110 JOD (6 meals/week). The menu rotates over four weeks and delivery covers 10 km around the kitchen, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun.
 
 **Subscription plans**
 
@@ -1526,23 +1621,35 @@ Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four 
 | One month | 5 meals (Sunday to Thursday) | 20 | 95 JOD | 4.75 JOD |
 | One month | 6 meals (Saturday to Thursday) | 24 | 110 JOD | 4.58 JOD |
 
-[See the full schedule](https://www.moespurebite.com/subscriptions)
+[See the meal plans and the four-week schedule](https://www.moespurebite.com/en/subscriptions)
 
 ## Find us
 
-Marj Al-Hamam, Amman, opposite Grape Village Hotel. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp [079-251-2221](tel:+962792512221).
+Marj Al-Hamam, Amman, opposite Grape Village Hotel (VVQ5+M4). Open Saturday to Thursday, 12 pm to 9 pm. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp [079-251-2221](tel:+962792512221).
 
-[Open in Google Maps](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
+[Open in Google Maps](https://www.google.com/maps?cid=2756456326601481597)
 
 ## Common questions
 
+### How much does gluten-free food cost at Moe’s PureBite in Amman?
+
+Shawarma starts at 2.95 JOD, burgers start at 4.25 JOD (beef burgers from 4.75 JOD), broasted chicken starts at 6 JOD, daily rice meals start at 6 JOD, Tawasi trays start at 9 JOD, and meal subscriptions cost 50, 60, 95 or 110 JOD.
+
+### What does Tawasi mean at Moe’s PureBite?
+
+Tawasi are large traditional Jordanian and Arabic celebratory rice trays with chicken or lamb (such as Mandi, Kabsa, Biryani, Zarb, Ouzi and Qidreh), cooked fresh with 24-hour advance notice.
+
+### How much are gluten-free meal subscriptions in Amman?
+
+14 days, 5 meals (Sunday to Thursday): 50 JOD. 14 days, 6 meals (Saturday to Thursday): 60 JOD. One month, 5 meals (Sunday to Thursday): 95 JOD. One month, 6 meals (Saturday to Thursday): 110 JOD.
+
 ### Is shawarma gluten-free in Jordan?
 
-Usually not. The bread is wheat, and some marinades contain flour or regular soy sauce. Our chicken shawarma is made with gluten-free bread and spices.
+Usually not. The bread is wheat, and some marinades contain flour or regular soy sauce. Our [chicken shawarma](https://www.moespurebite.com/en/shawarma) is made with gluten-free bread and spices.
 
 ### Is mansaf gluten-free?
 
-The lamb and rice are, but it is served on shrak, a wheat bread, and some cooks thicken the yogurt with flour. Ask about both. We do not have mansaf on our menu at the moment.
+The lamb and rice are, but it is served on shrak, a wheat bread, and some cooks thicken the yogurt with flour. See our full [Arabic gluten-free food guide](https://www.moespurebite.com/en/arabic-food-gluten-free). We do not have mansaf on our menu at the moment.
 
 ### Are mandi, kabsa and biryani gluten-free?
 
@@ -1950,3 +2057,394 @@ Refreshing Matrix Up Zero Calories.
 Pure bottled mineral water (500ml).
 
 **0.5 JOD** [Order](https://www.moespurebite.com/#order/mineral-water)
+
+
+---
+
+# Gluten-free shawarma in Amman
+
+Yes, you can get gluten-free shawarma in Amman. We make saj chicken shawarma with gluten-free bread and spices, garlic mayo and pickles, for 2.95 JOD. The whole kitchen is gluten-free, so it suits people with celiac disease. Order on WhatsApp for delivery or pickup from Marj Al-Hamam.
+
+[Order shawarma](https://www.moespurebite.com/#order/prod-mv77bhgh-kpaja) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20would%20like%20to%20order%20gluten-free%20shawarma.)
+
+## Shawarma, wraps and sandwiches
+
+### Shawarma Sandwich
+
+Gluten-free spiced saj chicken shawarma with garlic mayo and pickles.
+
+- Sandwich Only 2.95 JOD
+- Make it a Meal (Fries & Matrix) 4.45 JOD
+- Add one more sandwich 5.9 JOD
+
+**2.95 JOD** [Order](https://www.moespurebite.com/#order/prod-mv77bhgh-kpaja)
+
+### Fajita Sandwich
+
+Seasoned chicken with bell peppers, onions, lettuce, melted cheese, and special fajita sauce in gluten-free bread.
+
+- Sandwich Only 3.25 JOD
+- Make it a Meal (Fries & Matrix) 4.75 JOD
+
+**3.25 JOD** [Order](https://www.moespurebite.com/#order/fajita-sandwich)
+
+### BBQ Chicken Sandwich
+
+Chicken grilled with onions, melted cheese, lettuce, and smoky BBQ sauce in gluten-free bread.
+
+- Sandwich Only 3.25 JOD
+- Make it a Meal (Fries & Matrix) 4.75 JOD
+
+**3.25 JOD** [Order](https://www.moespurebite.com/#order/bbq-chicken-sandwich)
+
+### Zinger Wrap Sandwich
+
+Crispy gluten-free fried chicken wrapped with cheddar cheese, lettuce, and special cocktail sauce.
+
+- Sandwich Only 3.25 JOD
+- Make it a Meal (Fries & Matrix) 4.75 JOD
+
+**3.25 JOD** [Order](https://www.moespurebite.com/#order/zinger-wrap)
+
+### Zinger Burger
+
+Consists of 2 pieces of crispy chicken with lettuce, tomatoes, cheese, and special sauce.
+
+- Meal 5.75 JOD
+- Sandwich 4.25 JOD
+
+**4.25 JOD** [Order](https://www.moespurebite.com/#order/zinger-burger)
+
+### Grilled Chicken Sandwich
+
+Grilled chicken breast (120g Chicken Breast) + lettuce + grilled tomato + cheese + burger bun.
+
+- Standard 4.99 JOD
+- Make it Meal (Fries + Soda) 6.49 JOD
+
+**4.99 JOD** [Order](https://www.moespurebite.com/#order/grilled-chicken-sandwich)
+
+## Is shawarma gluten-free?
+
+Usually not. Plain chicken and beef contain no gluten, but regular shawarma does, for three reasons:
+
+- **The bread:** saj, shrak and pita are made from wheat.
+- **The marinade:** some recipes use flour or regular soy sauce, which contains wheat.
+- **The knife and the board:** they touch wheat bread all day, so meat served without bread can still carry crumbs.
+
+## What to ask at any shawarma place
+
+1. Is the marinade made without flour or soy sauce?
+2. Can you cut my portion with a clean knife on a clean board?
+3. Are the fries cooked in oil that never touches breaded food?
+4. Does the garlic sauce contain bread, flour or wheat starch?
+
+You do not need these questions with us, because no food with gluten is prepared in our kitchen.
+
+## How to order as a visitor
+
+1. Send us your location and the day you need the food on WhatsApp.
+2. Choose your sandwich, on its own or as a meal with fries and a drink.
+3. We confirm the price, the time, and delivery or pickup. We are open Saturday to Thursday, 12 pm to 9 pm.
+
+## More gluten-free food
+
+[Burgers](https://www.moespurebite.com/en/menu#cat-burgers) [Broasted chicken](https://www.moespurebite.com/en/menu#cat-chicken-boxes) [Daily rice meals](https://www.moespurebite.com/en/menu#cat-daily-meals) [Mandi and kabsa trays](https://www.moespurebite.com/en/menu#cat-main-dishes) [Meal plans](https://www.moespurebite.com/en/subscriptions)
+
+## Common questions
+
+### What bread do you use for the shawarma?
+
+A gluten-free bread. If you want the full ingredient list, ask us on WhatsApp before you order.
+
+### Are the garlic sauce and pickles gluten-free?
+
+Yes. Every sauce and side in our kitchen is gluten-free.
+
+### Can I get the shawarma as a meal?
+
+Yes. Add 1.5 JOD for fries and a drink.
+
+### Is the crispy zinger chicken gluten-free too?
+
+Yes. The coating is gluten-free, and nothing with wheat goes into the frying oil.
+
+### Can I eat at the restaurant?
+
+No, there is no dine-in. We offer delivery and pickup only.
+
+
+---
+
+# Gluten-free meal plans in Amman
+
+A gluten-free meal subscription, cooked in a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Choose 14 days or a month, with 5 or 6 meals a week. Plans start at 50 JOD, each meal costs between 4.58 and 5 JOD, and the menu changes over four weeks.
+
+[Subscribe on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20would%20like%20to%20subscribe%20to%20the%20gluten-free%20meal%20plan.) [See the prices](https://www.moespurebite.com/en/subscriptions#prices)
+
+## Prices
+
+Moe's PureBite meal plans cost 50 JOD (14 days, 5 meals/week), 60 JOD (14 days, 6 meals/week), 95 JOD (1 month, 5 meals/week), or 110 JOD (1 month, 6 meals/week) — 4.58 to 5.00 JOD per cooked gluten-free meal.
+
+**Subscription plans**
+
+| Length | Each week | Total meals | Price | Per meal |
+| --- | --- | --- | --- | --- |
+| 14 days | 5 meals (Sunday to Thursday) | 10 | 50 JOD | 5 JOD |
+| 14 days | 6 meals (Saturday to Thursday) | 12 | 60 JOD | 5 JOD |
+| One month | 5 meals (Sunday to Thursday) | 20 | 95 JOD | 4.75 JOD |
+| One month | 6 meals (Saturday to Thursday) | 24 | 110 JOD | 4.58 JOD |
+
+## How it works
+
+1. Choose 14 days or one month.
+2. Choose 5 meals a week (Sunday to Thursday) or 6 meals (Saturday to Thursday).
+3. Send us your choice on WhatsApp. We confirm your address and the first day.
+4. Each day has two options from the schedule below.
+
+## Where we deliver
+
+Subscriptions are delivered within 10 km of the kitchen, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun. If you live further away, message us first and we will tell you what is possible.
+
+## The four-week menu
+
+All meals are gluten-free, including the pasta, the soy sauce and the coatings.
+
+### Week 1
+
+**Meals of week 1**
+
+| Day | Option 1 | Option 2 |
+| --- | --- | --- |
+| Saturday | Khaleeji Chicken Kabsa | Khaleeji Meat Kabsa |
+| Sunday | Creamy Mushroom Chicken | Creamy Mushroom Meatballs |
+| Monday | Indian Chicken Biryani | Indian Meat Biryani |
+| Tuesday | Chicken Penne Pesto | Meat Fusilli |
+| Wednesday | Chicken Zarb | Meat Zarb |
+| Thursday | BBQ Chicken Breast | Fish with Cream & Lemon |
+
+### Week 2
+
+**Meals of week 2**
+
+| Day | Option 1 | Option 2 |
+| --- | --- | --- |
+| Saturday | Chicken Mandi | Meat Mandi |
+| Sunday | Chicken Fajita | Meat Fajita |
+| Monday | Chinese Style Chicken and Vegetables | Chinese Style Meat and Vegetables |
+| Tuesday | Chicken Fettuccine | Dawood Basha |
+| Wednesday | Chicken Ouzi | Meat Ouzi |
+| Thursday | Chicken Strips | Fish with Lemon & Herbs |
+
+### Week 3
+
+**Meals of week 3**
+
+| Day | Option 1 | Option 2 |
+| --- | --- | --- |
+| Saturday | Chicken Zurbian | Meat Zurbian |
+| Sunday | Lemon Garlic Chicken | Meat & Potato Tajin |
+| Monday | Indian Chicken Curry | Indian Fish Curry |
+| Tuesday | Chicken Spaghetti Marinara | Meat Spaghetti Bolognese |
+| Wednesday | Chicken Stroganoff | Meatball Stroganoff |
+| Thursday | Chicken in Mushroom Sauce | Armenian Kofta with Potatoes |
+
+### Week 4
+
+**Meals of week 4**
+
+| Day | Option 1 | Option 2 |
+| --- | --- | --- |
+| Saturday | Uzbekian Chicken | Uzbekian Meat |
+| Sunday | Mexican Chicken | Mexican Meat |
+| Monday | Sweet & Sour Chicken | Kofta with Tahini |
+| Tuesday | Shell Pasta with Tomato Cream | Indian Kebab |
+| Wednesday | Madghoot Chicken | Minced Zucchini with Meat |
+| Thursday | Chicken Fillet with Lemon and Coriander | Fish Sayadieh |
+
+## Who is it for?
+
+- **People with celiac disease** who want cooked food without checking every ingredient.
+- **People with a wheat allergy.** Tell us about any other allergy before you start.
+- **Busy people** who want their meals planned for the week.
+
+## Common questions
+
+### How much is a gluten-free meal plan in Amman?
+
+14 days, 5 meals (Sunday to Thursday): 50 JOD. 14 days, 6 meals (Saturday to Thursday): 60 JOD. One month, 5 meals (Sunday to Thursday): 95 JOD. One month, 6 meals (Saturday to Thursday): 110 JOD.
+
+### Is it a diet or weight-loss plan?
+
+No. These are cooked gluten-free meals, not a weight-loss plan. If a dietitian gave you a plan, send it to us on WhatsApp first, and we will tell you if our meals fit it.
+
+### Is it safe for celiac disease?
+
+Yes. No food with gluten is prepared in our kitchen, and we hold a permit from the Jordan Food and Drug Administration to prepare and sell gluten-free food.
+
+### Which days do you deliver?
+
+Sunday to Thursday for 5 meals, Saturday to Thursday for 6 meals. There is no delivery on Friday.
+
+### How do I pay?
+
+There is no online payment on the website. We confirm the details with you on WhatsApp.
+
+
+---
+
+# What Arabic and Middle Eastern food is gluten-free?
+
+Plain grilled meats, plain rice, hummus, mutabbal, lentil soup, and falafel made without wheat are naturally gluten-free. Avoid pita, shrak bread, tabbouleh (bulgur), kibbeh, freekeh, and kunafa. Watch out for mansaf, mandi, and shawarma because spices, flour-thickened yogurt, or shared fryers add gluten.
+
+[See the GF menu](https://www.moespurebite.com/en/menu) [Gluten-free shawarma](https://www.moespurebite.com/en/shawarma) [Message us on WhatsApp](https://wa.me/962792512221?text=Hello%20Moe's%20PureBite!%20I%20am%20visiting%20Amman%20and%20have%20celiac%20questions.)
+
+## Quick check: Arabic and Jordanian dishes
+
+**Common Arabic and Jordanian dishes: gluten status**
+
+| Dish or Ingredient | Gluten-Free? | What to watch out for |
+| --- | --- | --- |
+| Hummus, Mutabbal (Baba Ganoush), Foul | Yes (naturally) | Safe when ordered with cucumber/tomato instead of wheat pita bread |
+| Plain Rice & Grilled Chicken / Lamb | Yes (naturally) | Check spice blends and ask that bread is never toasted over the meat or rice |
+| Lentil Soup & Molokhia | Check first | Lentils and molokhia have no wheat, yet restaurants sometimes add flour or vermicelli pasta |
+| Arabic Pita, Shrak & Ka’ak Bread | No | Baked from wheat flour |
+| Tabbouleh, Kibbeh & Freekeh | No | Made with bulgur (cracked wheat) or freekeh (roasted green wheat) |
+| Kunafa, Baklava & Basbousa | No | Traditional wheat phyllo, shredded kataifi dough, or semolina pastry |
+| Mansaf (Jordanian National Dish) | Check carefully | Lamb and rice are GF, but traditional shrak bread underneath is wheat and yogurt sauce may use flour |
+| Chicken Shawarma & Wraps | Check carefully | Regular bread is wheat, marinades may hold flour/soy sauce. Order [100% GF shawarma here (2.95 JOD)](https://www.moespurebite.com/en/shawarma) |
+| Mandi, Kabsa, Ouzi, Zarb & Biryani | Check carefully | Standard kitchens may use bouillon cubes or wheat spice mixes. All our [Tawasi trays](https://www.moespurebite.com/en/menu#cat-main-dishes) are 100% GF |
+| Falafel & French Fries | Check carefully | Chickpeas and potatoes are GF, yet some mixes add flour or fry in shared oil with breaded food |
+
+## Where to eat safe Arabic & Jordanian gluten-free food in Amman
+
+**Moe's PureBite** is a 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman (opposite Grape Village Hotel, Plus Code VVQ5+M4 ). Every item is prepared without wheat under Jordan Food and Drug Administration permit no. 18/2/1/4, for delivery or pickup only (Saturday to Thursday, 12 pm to 9 pm; Friday reserved for pre-booked trays).
+
+Order [gluten-free chicken shawarma (2.95 JOD)](https://www.moespurebite.com/en/shawarma), fresh beef burgers (from 4.75 JOD), crispy broasted chicken (from 6 JOD), daily rice meals (from 6 JOD), or 24-hour pre-order [gluten-free Mandi, Kabsa, Ouzi, Zarb and Qidreh trays](https://www.moespurebite.com/en/menu#cat-main-dishes) (from 9 JOD).
+
+**Medical Sources & Review:** Prepared using guidance from the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK / NIH), the U.S. Food and Drug Administration (FDA), and the Celiac Disease Foundation. Last reviewed: December 2026. General educational information only, not medical advice.
+
+## Common questions
+
+### Is hummus and falafel gluten-free in Jordan?
+
+Hummus is naturally gluten-free (eat with fresh vegetables, not wheat pita). Falafel is safe only if made without added wheat flour and fried in dedicated oil that never cooks breaded food.
+
+### Is Jordanian mansaf safe for celiac disease?
+
+Usually not at standard restaurants: mansaf is served over wheat shrak bread and cooks sometimes thicken the jameed yogurt sauce with flour. Moe’s PureBite does not currently offer mansaf.
+
+### Are Middle Eastern mandi and kabsa gluten-free?
+
+Plain meat and basmati rice are gluten-free, though commercial spice mixes and stock cubes can contain wheat. All mandi, kabsa, biryani, ouzi and zarb trays at Moe’s PureBite are cooked 100% gluten-free (24-hour pre-order).
+
+### Are Arabic desserts like kunafa and baklava gluten-free?
+
+No. Kunafa, baklava, maamoul and basbousa are made with wheat flour or semolina.
+
+## Sources
+
+- [NIDDK: Definition & Facts for Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/definition-facts)
+- [Celiac Disease Foundation: Sources of Gluten](https://celiac.org/gluten-free-living/what-is-gluten/sources-of-gluten/)
+- [Celiac Disease Foundation: Gluten-Free Foods](https://celiac.org/gluten-free-living/gluten-free-foods/)
+- [NIDDK: Eating, Diet & Nutrition for Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition)
+
+
+---
+
+# Developer API & MCP Appendix
+
+# Moe's PureBite public API
+
+The API returns our live gluten-free menu, prices in JOD and subscription plans as JSON. It is read-only, needs no key, and is described in an OpenAPI 3.1 file. An MCP server with the same data is available for AI assistants.
+
+[OpenAPI file](https://www.moespurebite.com/openapi.json) [MCP server](https://www.moespurebite.com/mcp)
+
+## Base address and versions
+
+The base address is `https://www.moespurebite.com/api/v1`. The same endpoints also work without the version, for example `/api/menu`. Every reply has an `X-API-Version` header. If an endpoint is going to be removed, the `Deprecation` and `Sunset` headers announce it at least 90 days earlier.
+
+## Endpoints
+
+### GET /api/v1/menu
+
+The full menu. Optional filters: `category` and `q`.
+
+```
+curl "https://www.moespurebite.com/api/v1/menu?category=burgers"
+```
+
+### GET /api/v1/subscriptions
+
+Plans, prices and the four-week schedule.
+
+```
+curl "https://www.moespurebite.com/api/v1/subscriptions"
+```
+
+### GET /api/product-image
+
+The photo of a dish. Parameters: `id`, and `w` (480 or 960).
+
+### POST /api/v1/mcp
+
+Model Context Protocol over streamable HTTP.
+
+```
+curl -X POST "https://www.moespurebite.com/api/v1/mcp" -H "Content-Type: application/json" -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+```
+
+## Errors
+
+Errors use `application/problem+json` (RFC 9457) with a code and a suggested fix.
+
+```
+{
+  "type": "https://www.moespurebite.com/docs#errors",
+  "title": "API Endpoint Not Found",
+  "status": 404,
+  "code": "endpoint_not_found",
+  "detail": "No API endpoint exists at /api/v1/unknown."
+}
+```
+
+## Fair use
+
+Please keep it under 120 requests a minute and cache the replies. The menu does not change often.
+
+
+---
+
+# Moe's PureBite MCP server
+
+This server lets an AI assistant read our live gluten-free menu, prices, daily subscription meals and opening hours through the Model Context Protocol. It is public, read-only and needs no login.
+
+[Server card](https://www.moespurebite.com/.well-known/mcp/server-card.json) [API docs](https://www.moespurebite.com/docs)
+
+## Connect
+
+Add this to the settings of an MCP client that supports streamable HTTP:
+
+```
+{
+  "mcpServers": {
+    "moes-purebite": {
+      "type": "streamable-http",
+      "url": "https://www.moespurebite.com/api/mcp"
+    }
+  }
+}
+```
+
+## Tools
+
+- `search_menu`: find dishes in Arabic or English by word, category or price.
+- `get_category_items`: all dishes in one category.
+- `get_todays_subscription_meals`: the subscription meals for today or tomorrow, by Amman time.
+- `get_subscription_plans`: plans, prices and the four-week schedule.
+- `get_restaurant_info`: address, hours, phone and permit.
+
+## Resources
+
+- `purebite://menu`: the whole menu as JSON.
+- `purebite://subscriptions`: plans and schedule as JSON.

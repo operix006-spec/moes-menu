@@ -1,12 +1,16 @@
 ---
-title: "مطعم خالي من الجلوتين في عمّان، الأردن | Moe's PureBite"
-description: "أكل خالي من الجلوتين من مطبخ مخصص في مرج الحمام، عمّان: برجر، شاورما، بروستد، تواصي واشتراك وجبات لمرضى السيلياك. اطلب على واتساب، توصيل واستلام."
+title: "مطعم خالي من الجلوتين (جلوتين فري) في عمّان | Moe's PureBite"
+description: "مطعم جلوتين فري في عمّان، الأردن: برجر، شاورما، بروستد، تواصي واشتراك وجبات من مطبخ مخصص يناسب مرضى السيلياك. من 2.95 دينار، والطلب على واتساب."
 url: https://www.moespurebite.com/
 language: ar
 updated: 2026-12-31
 ---
 
-# مطبخ خالٍ من الغلوتين · عمّان صُمم خصيصًا لمرضى (السيلياك) ولكل من يختار تناول الأطعمة الخالية من الغلوتين دون التنازل عن المذاق
+مطبخ خالٍ من الجلوتين · عمّان
+
+# مطعم جلوتين فري في عمّان
+
+صُمم خصيصًا لمرضى (السيلياك) ولكل من يختار تناول الأطعمة الخالية من الجلوتين دون التنازل عن المذاق
 
 [تصفح المنيو](https://www.moespurebite.com/#menu) [استكشف الاشتراكات](https://www.moespurebite.com/subscriptions)
 
@@ -14,7 +18,7 @@ updated: 2026-12-31
 
 ## ماذا تشتهي اليوم؟
 
-[الكل](https://www.moespurebite.com/#menu) [البرجر](https://www.moespurebite.com/#menu) [الساندويشات والكساديا](https://www.moespurebite.com/#menu) [الدجاج والبروستد](https://www.moespurebite.com/#menu) [الوجبات اليومية](https://www.moespurebite.com/#menu) [السلطات](https://www.moespurebite.com/#menu) [التواصي](https://www.moespurebite.com/#menu) [مشروبات وإضافات](https://www.moespurebite.com/#menu)
+[الكل](https://www.moespurebite.com/menu) [البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [السلطات](https://www.moespurebite.com/menu#cat-salads) [التواصي](https://www.moespurebite.com/menu/tawasi) [مشروبات وإضافات](https://www.moespurebite.com/menu#cat-drinks-extras)
 
 ### سلطة سيزر كلاسيكية
 
@@ -38,11 +42,19 @@ updated: 2026-12-31
 
 من نحن
 
-## Moe's Pure Bite
+## Moe's PureBite
 
-تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الغلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الغلوتين لتستمتع بها أينما كنت.
+تأسس مطبخ Moe’s PureBite لجعل الأكل الخالي من الجلوتين أكثر سهولة ومتعة. نحن نعتمد 100% على التوصيل والاستلام - بدون صالة طعام. مطبخنا مكرس لتحضير الوجبات الخالية من الجلوتين لتستمتع بها أينما كنت.
 
 [اقرأ قصتنا](https://www.moespurebite.com/#about)
+
+## حقائق موثّقة في سطور
+
+- الموقع والخدمة: مرج الحمام، عمّان، مقابل فندق قرية العنب (رمز VVQ5+M4). توصيل واستلام فقط بدون صالة طعام.
+- أسعار المنيو: الشاورما من 2.95 دينار، والبرجر من 4.25، والبروستد من 6.00، والوجبات اليومية من 6.00، والتواصي من 9.00 دنانير.
+- أسعار الاشتراكات: 14 يوماً بـ 50 (5 وجبات/أسبوع) أو 60 ديناراً (6 وجبات)، والشهر بـ 95 أو 110 دنانير، مع توصيل ضمن 10 كم.
+- الدوام والحجز: من السبت إلى الخميس (12 ظهراً–9 مساءً)، والجمعة للتواصي المحجوزة مسبقاً قبل 24 ساعة.
+- التصريح والخصم: تصريح المؤسسة العامة للغذاء والدواء رقم 18/2/1/4 (باسم شركة كرمنا الأردني لتوريد الأطعمة)، وخصم 10% لأعضاء جمعية رعاية مرضى السيلياك.
 
 ## أسئلة سريعة
 
@@ -64,7 +76,7 @@ updated: 2026-12-31
 
 ### هل عندكم اشتراك وجبات؟
 
-نعم. اختر 14 يوماً أو شهراً كاملاً، بخمس أو ست وجبات في الأسبوع. الجدول والأسعار في صفحة الاشتراكات.
+نعم. اشتراك 14 يوماً بـ 50 ديناراً (5 وجبات/أسبوع) أو 60 ديناراً (6 وجبات)، والشهر بـ 95 أو 110 دنانير. الجدول الكامل على 4 أسابيع في صفحة الاشتراكات.
 
 [كل الأسئلة](https://www.moespurebite.com/faq) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين؟](https://www.moespurebite.com/gluten-free)
 
@@ -74,13 +86,13 @@ updated: 2026-12-31
 
 عَمّان، الأردن • استلام من المطعم وتوصيل
 
-[فتح الموقع في خرائط Google](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z/data=!3m1!4b1!4m4!3m3!8m2!3d31.8891697!4d35.8578758?hl=en&entry=ttu&g_ep=EgoyMDI2MTAxNC4wIKXMDSoASAFQAw%3D%3D)
+[فتح الموقع في خرائط Google](https://www.google.com/maps?cid=2756456326601481597)
 
 ## تواصل معنا
 
 [اتصل بنا](tel:+962792512221) [واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Moe's%20PureBite!%20%D8%A3%D8%AA%D8%B5%D9%81%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1.) [إنستغرام](https://www.instagram.com/moespurebite/) [فيسبوك](https://www.facebook.com/profile.php?id=61593905459420)
 
-[المنيو](https://www.moespurebite.com/menu) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en)
+[المنيو](https://www.moespurebite.com/menu) [برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي](https://www.moespurebite.com/menu/tawasi) [الاشتراكات](https://www.moespurebite.com/subscriptions) [دليل السيلياك](https://www.moespurebite.com/celiac) [ما هو الجلوتين](https://www.moespurebite.com/gluten-free) [لمن طعامنا](https://www.moespurebite.com/for-you) [الأسئلة الشائعة](https://www.moespurebite.com/faq) [من نحن](https://www.moespurebite.com/about) [التواصل والموقع](https://www.moespurebite.com/contact) [الخصوصية](https://www.moespurebite.com/privacy) [English](https://www.moespurebite.com/en)
 
 © 2026 Moe's PureBite. جميع الحقوق محفوظة. مطبخ خالٍ من الجلوتين.
 

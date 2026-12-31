@@ -92,8 +92,12 @@ footer a{color:var(--c)}
 .flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;max-width:900px;margin:0 auto 14px}
 .flinks a{padding:7px 2px;text-decoration:none}
 .flinks a:hover{text-decoration:underline}
+section>h3{margin-top:24px}
+.flinks.food{margin-bottom:4px}
+.flinks.food a{font-weight:700}
 footer p{margin-top:8px;font-size:.97rem}
 footer p a{display:inline-block;padding:3px 0}
 @media (min-width:700px){.hero{padding:40px 44px}.dish{flex-direction:column}.dish>img{width:calc(100% - 24px);aspect-ratio:4/3;margin:12px 12px 0}.dish-text{width:100%}}
+@media (max-width:380px){.top-in{grid-template-columns:auto 1fr auto;padding:10px 12px;gap:4px}.side{min-width:0}.brand{justify-self:center}.dish>img{width:92px;margin:10px;margin-inline-end:0}.dish-text{padding:10px}.buy{flex-wrap:wrap}.opts li{flex-wrap:wrap;gap:0 10px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.top,.actions,footer,.buy .btn{display:none}}

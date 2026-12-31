@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/menu</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/menu"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/menu"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/menu"/>
@@ -61,11 +61,14 @@
   <url>
     <loc>https://www.moespurebite.com/subscriptions</loc>
     <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/subscriptions"/>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/subscriptions.b03bd5a6.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/menu/burgers</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/burgers.ff52edce.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/classic-burger-960.ff52edce.webp</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fire-burger-960.18dcfdb9.webp</image:loc></image:image>
@@ -73,7 +76,10 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/menu/sandwiches</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/menu/sandwiches"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/shawarma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/menu/sandwiches"/>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/sandwiches.ae90c41d.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/prod-mv77bhgh-kpaja-960.ae90c41d.webp</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fajita-sandwich-960.51f0cd3a.webp</image:loc></image:image>
@@ -84,7 +90,7 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/menu/broasted</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/broasted.8fddbfc3.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-4-960.8102fc53.webp</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/broasted-8-960.8fddbfc3.webp</image:loc></image:image>
@@ -92,7 +98,7 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/menu/daily-meals</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/daily-meals.e69ea5ef.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-chicken-cashew-1920.fa8c4df1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/daily-shrimp-cashew-1920.a79bd617.webp</image:loc></image:image>
@@ -105,7 +111,7 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/menu/tawasi</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/tawasi.d7e365e5.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/uzbekian-960.744b790b.webp</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/kabsa-960.e717182d.webp</image:loc></image:image>
@@ -124,12 +130,12 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/about</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/about.da939e7c.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/contact</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/home.bd6c6c8c.jpg</image:loc></image:image>
   </url>
   <url>
@@ -139,17 +145,20 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/faq</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/menu.7bc8696b.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/celiac</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/about.da939e7c.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/gluten-free</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/gluten-free"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/arabic-food-gluten-free"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/gluten-free"/>
     <image:image><image:loc>https://www.moespurebite.com/assets/share/daily-meals.e69ea5ef.jpg</image:loc></image:image>
   </url>
   <url>
@@ -159,7 +168,7 @@
   </url>
   <url>
     <loc>https://www.moespurebite.com/en</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/"/>
@@ -214,6 +223,36 @@
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-up-960.37ba58a5.webp</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/matrix-up-zero-960.0dbc3283.webp</image:loc></image:image>
     <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/mineral-water-960.4f7e430e.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/en/shawarma</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/menu/sandwiches"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/shawarma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/menu/sandwiches"/>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/sandwiches.ae90c41d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/prod-mv77bhgh-kpaja-960.ae90c41d.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/fajita-sandwich-960.51f0cd3a.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/bbq-chicken-sandwich-960.a3920c49.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-wrap-960.6b41e78e.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/zinger-burger-960.defec5c4.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.moespurebite.com/assets/images/opt/grilled-chicken-sandwich-960.1070c418.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/en/subscriptions</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/subscriptions"/>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/subscriptions.b03bd5a6.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.moespurebite.com/en/arabic-food-gluten-free</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.moespurebite.com/gluten-free"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.moespurebite.com/en/arabic-food-gluten-free"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.moespurebite.com/gluten-free"/>
+    <image:image><image:loc>https://www.moespurebite.com/assets/share/daily-meals.e69ea5ef.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.moespurebite.com/docs</loc>

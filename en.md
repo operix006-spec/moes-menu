@@ -1,9 +1,9 @@
 ---
 title: "Gluten-Free Restaurant in Amman, Jordan | Moe's PureBite"
-description: "A dedicated gluten-free kitchen in Marj Al-Hamam, Amman: burgers, shawarma, broasted chicken, mandi, kabsa and meal plans, suitable for celiac disease."
+description: "Dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Burgers, shawarma, broasted chicken, mandi and meal plans, suitable for celiac disease. From 2.95 JOD."
 url: https://www.moespurebite.com/en
 language: en
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Gluten-free restaurant in Amman, Jordan
@@ -15,7 +15,7 @@ Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Every
 ## What can you eat here?
 
 - **Burgers:** fresh beef in gluten-free buns, from 4.75 JOD.
-- **Shawarma and wraps:** chicken shawarma, zinger, fajita and BBQ chicken, from 2.95 JOD.
+- **Shawarma and wraps:** chicken shawarma, zinger, fajita and BBQ chicken, from 2.95 JOD. [Gluten-free shawarma](https://www.moespurebite.com/en/shawarma)
 - **Broasted chicken:** 4 pieces for 6 JOD, 8 pieces for 11 JOD.
 - **Daily meals with rice:** biryani, cashew chicken, sweet and sour, shrimp tempura.
 - **Tawasi trays:** mandi, kabsa, ouzi, zarb and more, ordered 24 hours ahead.
@@ -24,9 +24,22 @@ Moe's PureBite is a dedicated gluten-free kitchen in Marj Al-Hamam, Amman. Every
 
 No food with gluten is prepared in our kitchen. We use dedicated equipment and follow steps that prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration to prepare and sell gluten-free food. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.
 
+## Dedicated Kitchen vs Regular Restaurant
+
+**Celiac safety comparison in Amman**
+
+| Standard | Moe's PureBite (100% Dedicated) | Regular Restaurant With GF Option |
+| --- | --- | --- |
+| Wheat flour / bread inside kitchen | Zero (strictly excluded) | Used daily for standard menu items |
+| Fryers, knives & prep surfaces | Dedicated, no wheat inside kitchen | Shared fryers or counters increase cross-contact |
+| JFDA gluten-free permit | Yes (permit no. 18/2/1/4) | General restaurant license only |
+| Full menu & Tawasi trays | Burgers, shawarma, broasted, rice meals & Tawasi | Usually limited items only |
+
+Visiting Jordan and unsure about local dishes? Read our guide: [What Arabic and Middle Eastern food is gluten-free?](https://www.moespurebite.com/en/arabic-food-gluten-free)
+
 ## Meal subscriptions
 
-Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four weeks. Delivery covers 10 km around the kitchen, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun.
+Current prices: 14 days for 50 JOD (5 meals/week) or 60 JOD (6 meals/week), and one month for 95 JOD (5 meals/week) or 110 JOD (6 meals/week). The menu rotates over four weeks and delivery covers 10 km around the kitchen, including Marj Al-Hamam, Seventh Circle, Al Bunayyat, Sweifieh, Deir Ghbar, Abdoun.
 
 **Subscription plans**
 
@@ -37,23 +50,35 @@ Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four 
 | One month | 5 meals (Sunday to Thursday) | 20 | 95 JOD | 4.75 JOD |
 | One month | 6 meals (Saturday to Thursday) | 24 | 110 JOD | 4.58 JOD |
 
-[See the full schedule](https://www.moespurebite.com/subscriptions)
+[See the meal plans and the four-week schedule](https://www.moespurebite.com/en/subscriptions)
 
 ## Find us
 
-Marj Al-Hamam, Amman, opposite Grape Village Hotel. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp [079-251-2221](tel:+962792512221).
+Marj Al-Hamam, Amman, opposite Grape Village Hotel (VVQ5+M4). Open Saturday to Thursday, 12 pm to 9 pm. Friday is for trays booked in advance. There is no dine-in. Call or WhatsApp [079-251-2221](tel:+962792512221).
 
-[Open in Google Maps](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
+[Open in Google Maps](https://www.google.com/maps?cid=2756456326601481597)
 
 ## Common questions
 
+### How much does gluten-free food cost at Moe’s PureBite in Amman?
+
+Shawarma starts at 2.95 JOD, burgers start at 4.25 JOD (beef burgers from 4.75 JOD), broasted chicken starts at 6 JOD, daily rice meals start at 6 JOD, Tawasi trays start at 9 JOD, and meal subscriptions cost 50, 60, 95 or 110 JOD.
+
+### What does Tawasi mean at Moe’s PureBite?
+
+Tawasi are large traditional Jordanian and Arabic celebratory rice trays with chicken or lamb (such as Mandi, Kabsa, Biryani, Zarb, Ouzi and Qidreh), cooked fresh with 24-hour advance notice.
+
+### How much are gluten-free meal subscriptions in Amman?
+
+14 days, 5 meals (Sunday to Thursday): 50 JOD. 14 days, 6 meals (Saturday to Thursday): 60 JOD. One month, 5 meals (Sunday to Thursday): 95 JOD. One month, 6 meals (Saturday to Thursday): 110 JOD.
+
 ### Is shawarma gluten-free in Jordan?
 
-Usually not. The bread is wheat, and some marinades contain flour or regular soy sauce. Our chicken shawarma is made with gluten-free bread and spices.
+Usually not. The bread is wheat, and some marinades contain flour or regular soy sauce. Our [chicken shawarma](https://www.moespurebite.com/en/shawarma) is made with gluten-free bread and spices.
 
 ### Is mansaf gluten-free?
 
-The lamb and rice are, but it is served on shrak, a wheat bread, and some cooks thicken the yogurt with flour. Ask about both. We do not have mansaf on our menu at the moment.
+The lamb and rice are, but it is served on shrak, a wheat bread, and some cooks thicken the yogurt with flour. See our full [Arabic gluten-free food guide](https://www.moespurebite.com/en/arabic-food-gluten-free). We do not have mansaf on our menu at the moment.
 
 ### Are mandi, kabsa and biryani gluten-free?
 

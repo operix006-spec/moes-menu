@@ -1,14 +1,14 @@
 ---
-title: "برجر خالي من الجلوتين في عمّان | Moe's PureBite"
-description: "برجر لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك وفاير وباربيكيو، سنجل أو دبل أو وجبة مع بطاطا. الأسعار من 4.75 دينار."
+title: "برجر خالي من الجلوتين في عمّان من 4.25 دينار | Moe's PureBite"
+description: "برجر جلوتين فري في عمّان: لحم بقري طازج أو زنجر أو دجاج مشوي في خبز خالي من الجلوتين، ساندويش أو وجبة مع بطاطا ومشروب. الأسعار من 4.25 دينار."
 url: https://www.moespurebite.com/menu/burgers
 language: ar
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # برجر خالي من الجلوتين في عمّان
 
-نحضّر برجر لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك، فاير بالهلابينو، وباربيكيو. تختار سنجل 100 غرام أو دبل 200 غرام، وحده أو وجبة مع بطاطا ومشروب، والسعر من 4.75 دينار.
+نحضّر برجر جلوتين فري من لحم بقري طازج في خبز خالي من الجلوتين: كلاسيك، فاير بالهلابينو، وباربيكيو. تختار سنجل 100 غرام أو دبل 200 غرام، وحده أو وجبة مع بطاطا ومشروب، والسعر من 4.75 دينار.
 
 [اطلب برجر](https://www.moespurebite.com/#menu/burgers) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AC%D8%B1%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
 
@@ -80,7 +80,7 @@ updated: 2026-12-30
 
 ## أقسام ثانية من المنيو
 
-[الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 

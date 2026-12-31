@@ -844,7 +844,7 @@ const SubscriptionApp = {
       loading_subscriptions: 'جاري تحميل أحدث جداول وباقات الاشتراكات...',
       sub_page_title: 'الاشتراكات',
       hero_badge: 'اشتراك الوجبات الشهرية والأسبوعية',
-      sub_answer: 'اشتراك وجبات خالية من الجلوتين في عمّان، لمدة 14 يوماً أو شهر، بخمس أو ست وجبات في الأسبوع. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين ومناسبة لمرضى السيلياك. اختر خطتك وأكّدها على واتساب.',
+      sub_answer: 'اشتراك وجبات جلوتين فري في عمّان، لمدة 14 يوماً أو شهر، بخمس أو ست وجبات في الأسبوع. كل الوجبات من مطبخ مخصص بالكامل للأكل الخالي من الجلوتين ومناسبة لمرضى السيلياك. اختر خطتك وأكّدها على واتساب.',
       hero_title: 'طعام نقي، محضّر خصيصاً لك',
       hero_subtitle: 'جداول وجبات خالية من الجلوتين ١٠٠٪ ومحضّرة أسبوعياً في مطبخنا المخصص والآمن لمرضى السيلياك.',
       hero_trust_celiac: 'آمن للسيلياك ١٠٠٪',
@@ -1235,9 +1235,15 @@ const SubscriptionApp = {
         'options_title', 'options_subtitle', 'summary_note'
       ];
       
+      // First titles saved in the admin panel, now replaced by a clearer one. Any other title typed there is shown as it is.
+      const firstTitles = {
+        'منيو الاشتراكات خالي من الجلوتين': ['ar', 'اشتراك وجبات خالية من الجلوتين في عمّان', 'خالية من الجلوتين'],
+        'Subscription Menu Gluten Free': ['en', 'Gluten-Free Meal Subscription in Amman', 'Gluten-Free']
+      };
+
       overrideKeys.forEach(k => {
         if (rc[k]) {
-          this.content.ar[k] = rc[k];
+          this.content.ar[k] = typeof rc[k] === 'string' ? rc[k].replace(/غلوتين/g, 'جلوتين') : rc[k];
         }
         if (rc[`${k}_en`]) {
           this.content.en[k] = rc[`${k}_en`];
@@ -1246,6 +1252,11 @@ const SubscriptionApp = {
         }
       });
       
+      [this.content.ar.hero_title, this.content.en.hero_title].forEach(title => {
+        const better = firstTitles[String(title || '').trim()];
+        if (better) [, this.content[better[0]].hero_title, this.content[better[0]].hero_title_highlight] = better;
+      });
+
       if (this.content.ar.brochures_subtitle) {
         this.content.ar.brochures_subtitle = this.content.ar.brochures_subtitle
           .replace(/\s*\(اسحب أو اضغط للتكبير\)/g, '')

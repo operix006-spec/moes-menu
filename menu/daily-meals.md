@@ -1,14 +1,14 @@
 ---
-title: "وجبات يومية خالية من الجلوتين في عمّان | Moe's PureBite"
-description: "وجبات غداء خالية من الجلوتين مع الأرز أو البطاطا: برياني، كاجو، سويت أند سور وتيمبورا، دجاج أو روبيان، من 6 دنانير. توصيل واستلام في عمّان."
+title: "وجبات غداء خالية من الجلوتين في عمّان من 6 دنانير | Moe's PureBite"
+description: "وجبات جلوتين فري كاملة مع الأرز أو البطاطا: برياني، كاجو، سويت أند سور وتيمبورا، بالدجاج أو الروبيان، من 6 دنانير. اطلب لليوم نفسه في عمّان."
 url: https://www.moespurebite.com/menu/daily-meals
 language: ar
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
-# وجبات يومية خالية من الجلوتين
+# وجبات يومية خالية من الجلوتين في عمّان
 
-وجبات كاملة للغداء أو العشاء، دجاج أو روبيان مع الأرز أو البطاطا: كاجو، برياني، سويت أند سور، تيمبورا وبيتزايولا. كلها خالية من الجلوتين، والصويا صوص أيضاً، والأسعار من 6 دنانير.
+وجبات جلوتين فري كاملة للغداء أو العشاء، دجاج أو روبيان مع الأرز أو البطاطا: كاجو، برياني، سويت أند سور، تيمبورا وبيتزايولا. كلها خالية من الجلوتين، والصويا صوص أيضاً، والأسعار من 6 دنانير.
 
 [اطلب وجبتك](https://www.moespurebite.com/#menu/daily-meals) [شاهد الاشتراك](https://www.moespurebite.com/subscriptions)
 
@@ -77,7 +77,7 @@ updated: 2026-12-30
 
 ## أقسام ثانية من المنيو
 
-[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 

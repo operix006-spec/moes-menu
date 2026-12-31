@@ -4735,17 +4735,18 @@
 }
 
 .hero-heading {
-  font-size: inherit;
-  font-weight: inherit;
-  line-height: inherit;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: inherit;
+  color: var(--c-cream);
+  font-size: clamp(1.55rem, 7vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 10px;
+  text-align: inherit;
 }
 
-.hero-heading .hero-intro-text {
-  display: block;
+.hero-brand-col .hero-intro-text {
+  font-size: clamp(1rem, 4.1vw, 1.12rem);
+  font-weight: 400;
+  line-height: 1.55;
 }
 
 a.home-product-card {
@@ -4753,11 +4754,24 @@ a.home-product-card {
   text-decoration: none;
 }
 
-.home-faq {
+.home-faq,
+.home-facts {
   background: #FFFFFF;
   border: 1px solid var(--c-cream-border);
   border-radius: var(--radius-lg);
   padding: 22px 18px;
+}
+
+.home-facts-list {
+  margin: 8px 0 0;
+  padding-inline-start: 20px;
+  color: var(--c-text-main);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.home-facts-list li {
+  margin-bottom: 6px;
 }
 
 .home-faq-title {
@@ -4853,6 +4867,7 @@ a.home-product-card {
 .working-hours-sticky-bar:not(.open):not(.closed):not(.tawasi) .hours-bar-dot { background: #6B8F7B; }
 
 /* Home sections below the first screen are laid out when the visitor gets near them */
+.home-view > .home-facts,
 .home-view > .home-faq,
 .home-view > .kitchen-location-section,
 .home-view > .home-contact-card,

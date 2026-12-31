@@ -7,6 +7,12 @@
     if (n && badge) { badge.textContent = n; badge.hidden = false; }
   } catch (e) {}
 
+  // From an English page the order opens in English, unless the visitor already chose a language
+  if (document.documentElement.lang === 'en') document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="/#"],a[href="/subscriptions"]');
+    try { if (a && !localStorage.getItem('moe_lang')) localStorage.setItem('moe_lang', 'en'); } catch (err) {}
+  });
+
   var cells = document.querySelectorAll('[data-p]');
   if (!cells.length) return;
   var refresh = function () {

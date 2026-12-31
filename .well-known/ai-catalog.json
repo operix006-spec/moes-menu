@@ -1,18 +1,23 @@
 {
-  "specVersion": "0.9",
+  "specVersion": "0.91",
   "host": {
     "displayName": "Moe's PureBite",
     "identifier": "https://www.moespurebite.com",
-    "documentationUrl": "https://www.moespurebite.com/docs"
+    "documentationUrl": "https://www.moespurebite.com/docs",
+    "llmsTxtUrl": "https://www.moespurebite.com/llms.txt"
   },
   "entries": [
     {
       "identifier": "urn:air:moespurebite.com:kitchen:mcp",
-      "displayName": "Moe's PureBite MCP server",
+      "displayName": "Moe's PureBite MCP Server",
       "type": "application/mcp-server-card+json",
       "url": "https://www.moespurebite.com/.well-known/mcp/server-card.json",
+      "endpoint": "https://www.moespurebite.com/api/mcp",
       "version": "1.0.0",
-      "description": "Live gluten-free menu, prices, ingredients, meal subscription plans and opening hours of a dedicated gluten-free kitchen in Amman, Jordan. Read only, no key needed.",
+      "auth": {
+        "type": "none"
+      },
+      "description": "Live 100% gluten-free menu, prices in JOD, ingredients, four-week meal subscription schedule, and opening hours for our JFDA-licensed kitchen in Amman, Jordan. Read-only, zero auth.",
       "capabilities": [
         "search_menu",
         "get_category_items",
@@ -34,6 +39,35 @@
         "اشتراك وجبات خالية من الجلوتين",
         "gluten-free restaurant in Amman",
         "What can a person with celiac disease order in Amman?"
+      ]
+    },
+    {
+      "identifier": "urn:air:moespurebite.com:kitchen:rest-api",
+      "displayName": "Moe's PureBite Public REST API v1",
+      "type": "application/openapi+json",
+      "url": "https://www.moespurebite.com/openapi.json",
+      "documentationUrl": "https://www.moespurebite.com/docs",
+      "version": "1.0",
+      "auth": {
+        "type": "none"
+      },
+      "description": "OpenAPI 3.1 read-only REST endpoints returning live gluten-free dishes, JOD pricing, category filters, and rotating subscription meal plans.",
+      "endpoints": [
+        "/api/v1/menu",
+        "/api/v1/subscriptions",
+        "/api/product-image"
+      ],
+      "tags": [
+        "openapi",
+        "rest-api",
+        "gluten-free-menu",
+        "jod-pricing",
+        "Amman"
+      ],
+      "representativeQueries": [
+        "Moe's PureBite gluten-free menu prices JOD",
+        "14-day gluten-free meal subscription price Amman",
+        "أسعار اشتراك الوجبات الخالية من الجلوتين في عمّان"
       ]
     }
   ]

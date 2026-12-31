@@ -1,14 +1,14 @@
 ---
-title: "شاورما وساندويشات خالية من الجلوتين في عمّان | Moe's PureBite"
-description: "شاورما دجاج، زنجر، فاهيتا وباربيكيو تشيكن في خبز خالي من الجلوتين، من 2.95 دينار. اطلب على واتساب من مرج الحمام، عمّان."
+title: "شاورما خالية من الجلوتين في عمّان من 2.95 دينار | Moe's PureBite"
+description: "شاورما جلوتين فري في عمّان: دجاج صاج بخبز وتوابل خالية من الجلوتين بـ 2.95 دينار، ومعها زنجر وفاهيتا وباربيكيو تشيكن. مطبخ مخصص، توصيل واستلام."
 url: https://www.moespurebite.com/menu/sandwiches
 language: ar
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
-# شاورما وساندويشات خالية من الجلوتين
+# شاورما وساندويشات خالية من الجلوتين في عمّان
 
-نعم، توجد في عمّان شاورما خالية من الجلوتين. نحضّر شاورما الدجاج بتوابل وخبز خاليين من الجلوتين مع المثومة والمخلل، ومعها زنجر وفاهيتا وباربيكيو تشيكن. الأسعار من 2.95 دينار.
+نعم، توجد في عمّان شاورما جلوتين فري. نحضّر شاورما الدجاج بتوابل وخبز خاليين من الجلوتين مع المثومة والمخلل، ومعها زنجر وفاهيتا وباربيكيو تشيكن. الأسعار من 2.95 دينار.
 
 [اطلب ساندويش](https://www.moespurebite.com/#menu/sandwiches-quesadilla) [اسألنا على واتساب](https://wa.me/962792512221?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D9%8A%D8%B4%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%8A%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D9%8A%D9%86.)
 
@@ -77,7 +77,7 @@ updated: 2026-12-30
 
 ## أقسام ثانية من المنيو
 
-[البرجر](https://www.moespurebite.com/menu/burgers) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [التواصي](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [تواصي وعزائم](https://www.moespurebite.com/menu/tawasi) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 

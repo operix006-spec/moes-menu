@@ -11,7 +11,7 @@ import { PurgeCSS } from 'purgecss';
 import { transform } from 'esbuild';
 import { esc, hour, waLink, jod } from './shared.mjs';
 import { head, nodesFor } from './layout.mjs';
-import { website, subscriptionService } from './schema.mjs';
+import { subscriptionService } from './schema.mjs';
 
 const JS = ['i18n', 'supabaseClient', 'store', 'customer', 'subscriptions', 'app'];
 const JS_SUB = ['supabaseClient', 'store', 'subscriptions'];
@@ -106,12 +106,7 @@ export async function buildApps(ctx) {
     w.MOE_START_NOW = 1;
     d.addEventListener('click', hold, true);
     if (/route-other|lang-pending/.test(d.documentElement.className)) return start();
-    try {
-      new PerformanceObserver(function (list) {
-        if (list.getEntriesByName('first-contentful-paint').length) setTimeout(start, 50);
-      }).observe({ type: 'paint', buffered: true });
-    } catch (e) {}
-    w.addEventListener('load', function () { setTimeout(start, 1000); });
+    w.addEventListener('load', function () { setTimeout(start, 900); });
     ['scroll', 'pointerdown', 'keydown'].forEach(function (n) { w.addEventListener(n, start, { passive: true, once: true }); });
   })(window, document)</script>`;
   const fill = (tpl, values) => tpl.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in values ? values[k] : m));
@@ -123,8 +118,9 @@ export async function buildApps(ctx) {
   probe.innerHTML = homeHtml;
   const homePage = {
     lang: 'ar', path: '/', image: 'home', type: 'WebPage', short: 'الرئيسية', crumbs: [], modified: ctx.homeModified, alternate: { ar: '/', en: '/en' },
-    title: "مطعم خالي من الجلوتين في عمّان، الأردن | Moe's PureBite",
-    description: 'أكل خالي من الجلوتين من مطبخ مخصص في مرج الحمام، عمّان: برجر، شاورما، بروستد، تواصي واشتراك وجبات لمرضى السيلياك. اطلب على واتساب، توصيل واستلام.',
+    title: "مطعم خالي من الجلوتين (جلوتين فري) في عمّان | Moe's PureBite",
+    social: 'أكل جلوتين فري في عمّان، من مطبخ مخصص',
+    description: `مطعم جلوتين فري في عمّان، الأردن: برجر، شاورما، بروستد، تواصي واشتراك وجبات من مطبخ مخصص يناسب مرضى السيلياك. من ${jod(Math.min(...ctx.products.filter(p => p.category !== 'drinks-extras').map(p => p.basePrice)))}، والطلب على واتساب.`,
     h1: probe.content.querySelector('h1').textContent.replace(/\s+/g, ' ').trim(),
     faq: content.homeFaq.map(n => [w.i18n(`faq_q${n}`), w.i18n(`faq_a${n}`)])
   };
@@ -143,7 +139,7 @@ export async function buildApps(ctx) {
   const homeHead = head(homePage, ctx, {
     preload: `${heroImg ? `  <link rel="preload" as="image" href="${heroImg}" type="image/webp" fetchpriority="high">\n` : ''}${ctx.fontPreload.home}${guard}`,
     css: `  <style>${homeCritical}</style>\n${asyncCss(homeCss.url)}`,
-    nodes: [website(), ...nodesFor(homePage, ctx)]
+    nodes: nodesFor(homePage, ctx)
   });
   const homeOut = homeBody.replace('{{HEAD}}', () => homeHead);
 

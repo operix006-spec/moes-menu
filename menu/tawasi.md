@@ -1,9 +1,9 @@
 ---
-title: "تواصي خالية من الجلوتين: مندي وكبسة وأوزي في عمّان"
-description: "مطبخ تواصي خالي من الجلوتين في عمّان: مندي، كبسة، أوزي، زرب وقدرة خليلية بالدجاج أو الخروف، من 9 دنانير. الطلب قبل 24 ساعة."
+title: "مطبخ تواصي في عمّان خالي من الجلوتين: مندي وكبسة وأوزي"
+description: "تواصي وعزائم خالية من الجلوتين في عمّان: مندي، كبسة، أوزي، زرب وقدرة خليلية بالدجاج أو الخروف، من 9 دنانير. جدول أسعار كامل، والطلب قبل 24 ساعة."
 url: https://www.moespurebite.com/menu/tawasi
 language: ar
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # تواصي خالية من الجلوتين في عمّان
@@ -179,7 +179,7 @@ updated: 2026-12-30
 
 ## أقسام ثانية من المنيو
 
-[البرجر](https://www.moespurebite.com/menu/burgers) [الساندويشات والكساديا](https://www.moespurebite.com/menu/sandwiches) [الدجاج والبروستد](https://www.moespurebite.com/menu/broasted) [الوجبات اليومية](https://www.moespurebite.com/menu/daily-meals) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك الوجبات](https://www.moespurebite.com/subscriptions)
+[برجر خالي من الجلوتين](https://www.moespurebite.com/menu/burgers) [شاورما خالية من الجلوتين](https://www.moespurebite.com/menu/sandwiches) [بروستد خالي من الجلوتين](https://www.moespurebite.com/menu/broasted) [وجبات غداء يومية](https://www.moespurebite.com/menu/daily-meals) [المنيو الكامل](https://www.moespurebite.com/menu) [اشتراك وجبات](https://www.moespurebite.com/subscriptions)
 
 ## أسئلة شائعة
 

@@ -3,7 +3,8 @@
  "business": {
   "name": "Moe's PureBite",
   "name_ar": "مطبخ Moe's PureBite",
-  "legalName": "Moe's PureBite Gluten-Free Kitchen",
+  "legalName": "شركة كرمنا الأردني لتوريد الأطعمة",
+  "legalNameEn": "Jordan Karmna Food Supply Co.",
   "tagline": "PURE FOOD. PURE LIFE.",
   "tagline_ar": "غذاء نقي. حياة نقية.",
   "url": "https://www.moespurebite.com",
@@ -14,7 +15,7 @@
   "currency": "JOD",
   "instagram": "https://www.instagram.com/moespurebite/",
   "facebook": "https://www.facebook.com/profile.php?id=61593905459420",
-  "mapsUrl": "https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z",
+  "mapsUrl": "https://www.google.com/maps?cid=2756456326601481597",
   "address": {
    "streetAddress": "Marj Al-Hamam, opposite Grape Village Hotel",
    "streetAddress_ar": "مرج الحمام، مقابل فندق قرية العنب",

@@ -48,7 +48,7 @@ export async function buildImages(root, raw) {
     ['assets/images/hero_home_sec.webp', 720, 68],
     ['assets/images/hero_home_bg.webp', 369, 45],
     ['assets/images/logo_new.jpg', 240, 82],
-    ['assets/images/logo_transparent.png', 240, 82],
+    ['assets/images/logo_transparent.png', 200, 68],
     ['assets/images/logo_circle.png', 240, 82],
     ['assets/images/jfda_cert.jpg', 720, 72],
     ['assets/images/about_hero_main.webp', 720, 72],

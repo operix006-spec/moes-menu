@@ -24,7 +24,9 @@ const CustomerApp = {
 
     if (lang === "ar") {
       if (obj[`${field}_ar`]) {
-        return obj[`${field}_ar`];
+        // One spelling everywhere: people search for «جلوتين»
+        const text = obj[`${field}_ar`];
+        return typeof text === "string" ? text.replace(/غلوتين/g, "جلوتين") : text;
       }
 
       const fallback = {
@@ -394,13 +396,12 @@ const CustomerApp = {
               ${this.pic(CustomerApp.T(homeContent, 'heroLogo') || settings.logoPath || 'assets/images/logo_new.jpg', `${settings.restaurantName} Logo`, { eager: true })}
             </div>
             
-            <h1 class="hero-heading">
             <span class="hero-trust-badge">
               <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
               ${CustomerApp.T(homeContent, 'heroBadge') || i18n("hero_badge")} ${i18n("hero_badge_city")}
             </span>
-            <span class="hero-intro-text">${CustomerApp.T(homeContent, 'heroTitle') || i18n("hero_title")}</span>
-            </h1>
+            <h1 class="hero-heading">${i18n("hero_h1")}</h1>
+            <p class="hero-intro-text">${CustomerApp.T(homeContent, 'heroTitle') || i18n("hero_title")}</p>
             
             <div class="hero-actions" style="margin-top: 12px;">
               <a href="#menu" class="btn btn-primary-compact">
@@ -449,7 +450,7 @@ const CustomerApp = {
           
           <div class="home-category-row">
             ${categories.map(c => `
-              <a href="#menu" class="home-category-pill" onclick="CustomerApp.activeCategory='${c.id}'">
+              <a href="${this.categoryPath(c.id)}" class="home-category-pill" onclick="event.preventDefault(); CustomerApp.activeCategory='${c.id}'; location.hash='menu'">
                 ${CustomerApp.T(c, "name")}
               </a>
             `).join("")}
@@ -496,6 +497,9 @@ const CustomerApp = {
           </div>
         </section>
 
+        <!-- Verified GEO Facts Card -->
+        ${this.getFactsCardHtml()}
+
         <!-- Quick questions -->
         ${this.getQuickFaqHtml()}
 
@@ -540,6 +544,18 @@ const CustomerApp = {
     `;
   },
 
+  getFactsCardHtml() {
+    const facts = [1, 2, 3, 4, 5].map(n => i18n(`facts_${n}`));
+    return `
+      <section class="home-facts" aria-labelledby="home-facts-title">
+        <h2 id="home-facts-title" class="home-faq-title">${i18n("facts_title")}</h2>
+        <ul class="home-facts-list">
+          ${facts.map(f => `<li>${f}</li>`).join("")}
+        </ul>
+      </section>
+    `;
+  },
+
   // Short answers for people arriving from search. The same questions are in the page's structured data.
   getQuickFaqHtml() {
     const items = [1, 2, 3, 4, 5].map(n => [i18n(`faq_q${n}`), i18n(`faq_a${n}`)]);
@@ -564,11 +580,18 @@ const CustomerApp = {
     `;
   },
 
+  // The page of a menu section, for search engines and for opening in a new tab. A tap stays in the app.
+  categoryPath(id) {
+    if (MoeStore.getLang() !== "ar") return id === "sandwiches-quesadilla" ? "/en/shawarma" : id === "all" ? "/en/menu" : `/en/menu#cat-${id}`;
+    const own = { burgers: "burgers", "sandwiches-quesadilla": "sandwiches", "chicken-boxes": "broasted", "daily-meals": "daily-meals", "main-dishes": "tawasi" }[id];
+    return own ? `/menu/${own}` : id === "all" ? "/menu" : `/menu#cat-${id}`;
+  },
+
   getFooterLinksHtml(withHome = false) {
     const isAr = MoeStore.getLang() === "ar";
     const links = isAr
-      ? [["/menu", i18n("nav_menu")], ["/subscriptions", i18n("nav_subscriptions")], ["/celiac", "دليل السيلياك"], ["/gluten-free", "ما هو الجلوتين"], ["/for-you", "لمن طعامنا"], ["/faq", "الأسئلة الشائعة"], ["/about", i18n("nav_about")], ["/contact", "التواصل والموقع"], ["/privacy", "الخصوصية"], ["/en", "English", "en"]]
-      : [["/en/menu", i18n("nav_menu")], ["/subscriptions", i18n("nav_subscriptions")], ["/en", "About & FAQ"], ["/contact", "Contact"], ["/privacy", "Privacy"]];
+      ? [["/menu", i18n("nav_menu")], ["/menu/burgers", "برجر خالي من الجلوتين"], ["/menu/sandwiches", "شاورما خالية من الجلوتين"], ["/menu/broasted", "بروستد خالي من الجلوتين"], ["/menu/daily-meals", "وجبات يومية"], ["/menu/tawasi", "تواصي"], ["/subscriptions", i18n("nav_subscriptions")], ["/celiac", "دليل السيلياك"], ["/gluten-free", "ما هو الجلوتين"], ["/for-you", "لمن طعامنا"], ["/faq", "الأسئلة الشائعة"], ["/about", i18n("nav_about")], ["/contact", "التواصل والموقع"], ["/privacy", "الخصوصية"], ["/en", "English", "en"]]
+      : [["/en/menu", i18n("nav_menu")], ["/en/shawarma", "Gluten-free shawarma"], ["/en/subscriptions", "Meal plans"], ["/en", "About & FAQ"], ["/contact", "Contact"], ["/privacy", "Privacy"]];
     if (withHome) links.unshift(["/", i18n("nav_home")]);
     return `
       <nav class="footer-links" aria-label="${isAr ? "روابط الموقع" : "Site links"}">
@@ -1983,7 +2006,7 @@ const CustomerApp = {
   // ==========================================================================
   getLocationCardHtml() {
     const isAr = (typeof MoeStore !== 'undefined' && MoeStore.getLang) ? MoeStore.getLang() === 'ar' : true;
-    const mapsUrl = "https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z/data=!3m1!4b1!4m4!3m3!8m2!3d31.8891697!4d35.8578758?hl=en&entry=ttu&g_ep=EgoyMDI2MTAxNC4wIKXMDSoASAFQAw%3D%3D";
+    const mapsUrl = "https://www.google.com/maps?cid=2756456326601481597"; // the restaurant's own Google listing
     const embedUrl = `https://maps.google.com/maps?q=31.8891697,35.8578758&hl=${isAr ? 'ar' : 'en'}&z=16&output=embed`;
 
     return `
