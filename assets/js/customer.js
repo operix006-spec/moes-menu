@@ -496,6 +496,9 @@ const CustomerApp = {
           </div>
         </section>
 
+        <!-- Verified Celiac-Safe Facts (GEO/E-E-A-T) -->
+        ${this.getVerifiedFactsHtml()}
+
         <!-- Quick questions -->
         ${this.getQuickFaqHtml()}
 
@@ -537,6 +540,40 @@ const CustomerApp = {
           </div>
         </footer>
       </div>
+    `;
+  },
+
+  getVerifiedFactsHtml() {
+    const isAr = MoeStore.getLang() === "ar";
+    if (isAr) {
+      return `
+        <section class="home-faq home-facts-geo" aria-labelledby="home-facts-title">
+          <h2 id="home-facts-title" class="home-faq-title">حقائق موثّقة: مطبخ مرخّص 100% للسيلياك في عمّان</h2>
+          <p style="font-size:0.92rem;line-height:1.8;color:var(--c-text-main);margin-bottom:10px;">
+            <strong>Moe's PureBite</strong> أول مطبخ سحابي مخصص بنسبة 100% للأكل الخالي من الجلوتين في عمّان (مرج الحمام)، بتصريح رسمي من <a href="/about#jfda">المؤسسة العامة للغذاء والدواء (JFDA)</a> باسم شركة كرمنا الأردني لتوريد الأطعمة، وبخصم دائم <strong>10%</strong> لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية.
+          </p>
+          <ul style="font-size:0.88rem;line-height:1.85;padding-inline-start:18px;color:var(--c-text-main);margin-bottom:8px;">
+            <li><strong>الأصناف والأسعار (36 طبقاً + 6 مشروبات):</strong> شاورما من 2.95 د.أ، سلطات بـ 2.99 د.أ، زنجر بوكس بـ 3.99 د.أ، برجر لحم من 4.75 د.أ، بروستد من 6.00 د.أ، ووجبات أرز يومية من 6.00 د.أ.</li>
+            <li><strong>التواصي العائلية:</strong> أطباق أرز ولحوم تقليدية (مندي، كبسة، أوزي، زرب، قدرة؛ 9–72 د.أ) تُحضّر طازجة بـ<strong>طلب مسبق قبل 24 ساعة</strong> وتتوفر يوم الجمعة.</li>
+            <li><strong>اشتراكات الوجبات:</strong> 14 يوماً (50–60 د.أ) أو شهر (95–110 د.أ) مع حد قطع يومي 11:00 صباحاً وإمكانية التجميد والتأجيل بإشعار 24 ساعة على واتساب.</li>
+            <li><strong>الدفع والتوصيل:</strong> نقداً عند الاستلام أو عبر <strong>CliQ</strong> (دون بطاقة إلكترونية). التوصيل عبر تطبيق أشيائي وللاشتراكات ضمن 10 كم، أو الاستلام من المطبخ (بدون صالة طعام).</li>
+          </ul>
+        </section>
+      `;
+    }
+    return `
+      <section class="home-faq home-facts-geo" aria-labelledby="home-facts-title">
+        <h2 id="home-facts-title" class="home-faq-title">Verified Celiac-Safe Facts: Prices, Payments, Tawasi &amp; Policies</h2>
+        <p style="font-size:0.92rem;line-height:1.8;color:var(--c-text-main);margin-bottom:10px;">
+          <strong>Moe's PureBite</strong> is Jordan's first 100% dedicated gluten-free cloud kitchen in Marj Al-Hamam, Amman, officially permitted by the <a href="/about#jfda">Jordan Food &amp; Drug Administration (JFDA)</a> under Jordan's Karmna Food Supply Co., with a permanent <strong>10% discount</strong> for Jordan Celiac Care Providers Society members.
+        </p>
+        <ul style="font-size:0.88rem;line-height:1.85;padding-inline-start:18px;color:var(--c-text-main);margin-bottom:8px;">
+          <li><strong>Menu &amp; Prices (36 Food Dishes + 6 Drinks):</strong> Shawarma from 2.95 JOD, Salads 2.99 JOD, Zinger Box 3.99 JOD, Beef Burgers from 4.75 JOD, Broasted Chicken from 6.00 JOD, and Daily Rice Meals from 6.00 JOD.</li>
+          <li><strong>What Tawasi Means:</strong> Traditional Jordanian &amp; Arabic family rice and roasted meat/chicken platters (Mandi, Kabsa, Ouzi, Zarb, Qidreh; 9–72 JOD) cooked fresh to order with <strong>24-hour advance notice</strong> (available Friday).</li>
+          <li><strong>Subscriptions &amp; Policies:</strong> 14-day (50–60 JOD) &amp; monthly (95–110 JOD) plans; 11:00 AM Amman daily cutoff; pause/freeze remaining days anytime with 24h WhatsApp notice.</li>
+          <li><strong>Payment &amp; Fulfillment:</strong> Cash on delivery/pickup or instant <strong>CliQ</strong> transfer in Jordan. Delivery via My Things (and 10 km for meal plans) or kitchen pickup only (no dine-in).</li>
+        </ul>
+      </section>
     `;
   },
 

@@ -11,6 +11,10 @@ export function restaurant(ctx) {
     '@type': ['Restaurant', 'LocalBusiness'],
     '@id': ID,
     name: b.name,
+    legalName: 'شركة كرمنا الأردني لتوريد الأطعمة',
+    publishingPrinciples: `${SITE}/privacy`,
+    keywords: 'gluten-free restaurant amman, gluten-free burgers amman, gluten-free shawarma jordan, مطعم خالي من الجلوتين عمان, أكل سيلياك الأردن',
+    knowsAbout: ['100% Gluten-Free Cooking', 'Celiac Disease Cross-Contact Prevention', 'Gluten-Free Burgers', 'Gluten-Free Shawarma', 'Gluten-Free Tawasi', 'Gluten-Free Meal Subscriptions'],
     alternateName: ['مويز بيور بايت', 'مطبخ Moe’s PureBite', "Moe's Pure Bite", "Moe's PureBite Gluten-Free Kitchen"],
     description: 'مطبخ خالٍ 100% من الجلوتين في مرج الحمام، عمّان: برجر، شاورما، بروستد، وجبات يومية، تواصي واشتراكات وجبات. توصيل واستلام فقط.',
     url: `${SITE}/`,
@@ -154,6 +158,7 @@ export function article(page, ctx) {
     datePublished: '2026-12-30',
     dateModified: page.modified,
     author: { '@type': 'Organization', name: "Moe's PureBite", url: `${SITE}/about` },
+    reviewedBy: { '@type': 'Organization', name: "Moe's PureBite Food Safety & Celiac Nutrition Reference Team", url: `${SITE}/about#jfda` },
     publisher: { '@id': ID },
     mainEntityOfPage: { '@id': `${url}#webpage` },
     citation: (page.sources || []).map(s => s[1])

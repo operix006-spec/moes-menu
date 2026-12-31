@@ -90,7 +90,7 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
   const daily = inCat('daily-meals');
   const dishCount = products.filter(p => p.category !== 'drinks-extras').length;
   const cheapest = min(products.filter(p => p.category !== 'drinks-extras'));
-  const guideNote = '<p class="note">هذه الصفحة للمعلومات العامة وليست نصيحة طبية. التشخيص والعلاج عند الطبيب.</p>';
+  const guideNote = '<p class="note"><strong>مراجعة ومصادر المعلومات:</strong> أُعدّ هذا الدليل للوعي العام استناداً إلى إرشادات المعهد الأمريكي للسكري وأمراض الجهاز الهضمي والكلى (NIDDK / NIH)، وإدارة الغذاء والدواء (FDA)، ومؤسسة مرض السيلياك (Celiac Disease Foundation). آخر مراجعة وتحديث: ديسمبر 2026. هذه الصفحة للمعلومات العامة وليست نصيحة طبية؛ التشخيص والعلاج عند الطبيب.</p>';
 
   const pages = [
     // ==================================================================== menu
@@ -216,9 +216,10 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
       h1: "من هو Moe's PureBite؟",
       answer: "Moe's PureBite مطبخ في مرج الحمام في عمّان، مخصص بالكامل للأكل الخالي من الجلوتين. نقدّم التوصيل والاستلام بدون صالة طعام، ومعنا تصريح من المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين.",
       actions: [['تصفح المنيو', '/menu', 'main'], ['تواصل معنا', '/contact', '']],
-      body: section('لماذا بدأنا؟', '<p>مريض السيلياك لا يختار الابتعاد عن الجلوتين، بل يحتاج ذلك كل يوم. ومع هذا يصعب عليه أن يطلب برجراً أو شاورما وهو مطمئن. بدأنا المطبخ ليصير الأكل الخالي من الجلوتين تجربة ممتعة، لا مجرد بديل.</p>')
+      body: section('حقائق موثّقة في سطور', `<p><strong>Moe's PureBite</strong> أول مطبخ سحابي متخصص 100% في الطعام الخالي من الجلوتين في عمّان (شارع الأميرة تغريد بن محمد 12، مرج الحمام). يعمل بتصريح من المؤسسة العامة للغذاء والدواء (شركة كرمنا الأردني لتوريد الأطعمة) بمعدات ومقالي معزولة دون أي تلوث تبادلي، ويقدّم ${dishCount} طبقاً خالياً من الجلوتين (من ${jod(cheapest)}) وتواصي قبل 24 ساعة واشتراكات شهرية (من ${jod(cheapestPlan)}) بنظام التوصيل والاستلام فقط مع قبول الدفع نقداً أو عبر CliQ.</p>`)
+        + section('لماذا بدأنا؟', '<p>مريض السيلياك لا يختار الابتعاد عن الجلوتين، بل يحتاج ذلك كل يوم. ومع هذا يصعب عليه أن يطلب برجراً أو شاورما وهو مطمئن. بدأنا المطبخ ليصير الأكل الخالي من الجلوتين تجربة ممتعة، لا مجرد بديل.</p>')
         + section('كيف نحمي طعامك من الجلوتين؟', list(['المطبخ كله خالٍ من الجلوتين، فلا يُحضّر فيه أكل عادي.', 'كل وجبة تُحضّر بمعدات وأدوات مخصصة.', 'نختار المكونات والبهارات والصوصات الخالية من الجلوتين.', 'نتبع خطوات تمنع التلوث المتبادل في كل مرحلة.']))
-        + section('تصريح المؤسسة العامة للغذاء والدواء', `<p>التصريح لإعداد وبيع أطعمة خالية من الجلوتين، وصادر باسم شركة كرمنا الأردني لتوريد الأطعمة.</p><p><a href="/assets/images/jfda_cert.jpg"><img class="cert" src="${ctx.images['assets/images/jfda_cert.jpg'][0]}" alt="تصريح المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين" width="${ctx.images['assets/images/jfda_cert.jpg'][1]}" height="${ctx.images['assets/images/jfda_cert.jpg'][2]}" loading="lazy" decoding="async"></a></p>`)
+        + section('تصريح المؤسسة العامة للغذاء والدواء', `<p>التصريح لإعداد وبيع أطعمة خالية من الجلوتين، وصادر باسم شركة كرمنا الأردني لتوريد الأطعمة.</p><p><a href="/assets/images/jfda_cert.jpg"><img class="cert" src="${ctx.images['assets/images/jfda_cert.jpg'][0]}" alt="تصريح المؤسسة العامة للغذاء والدواء لإعداد وبيع أطعمة خالية من الجلوتين" width="${ctx.images['assets/images/jfda_cert.jpg'][1]}" height="${ctx.images['assets/images/jfda_cert.jpg'][2]}" loading="lazy" decoding="async"></a></p>`, 'jfda')
         + section('خصم لأعضاء جمعية السيلياك', '<p>خصم دائم 10% لأعضاء جمعية رعاية مرضى السيلياك الخيرية الأردنية. اذكر عضويتك عند الطلب.</p>'),
       faq: []
     },
@@ -257,12 +258,20 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
       h1: 'الأسئلة الشائعة',
       answer: `هنا إجابات أكثر الأسئلة التي تصلنا عن الأمان لمرضى السيلياك، والطلب والتوصيل، والاشتراكات. إذا لم تجد سؤالك، راسلنا على ${phone}.`,
       actions: [['تصفح المنيو', '/menu', 'main'], waBtn("مرحباً Moe's PureBite، عندي سؤال.")],
-      body: '',
+      body: section('الفرق الجوهري لمرضى السيلياك', table('مقارنة مطبخ خالٍ 100% من الجلوتين مقابل مطعم عادي', ['معيار الأمان', "مطبخ Moe's PureBite (مخصص 100%)", 'مطعم عادي بخيار «خالي من الجلوتين»'], [
+        ['وجود دقيق القمح والخبز العادي', '<b class="ok">صفر% (ممنوع تماماً)</b>', 'موجود لتحضير باقي طلبات المطعم'],
+        ['زيت القلي (البطاطا والدجاج)', '<b class="ok">معزول 100% دون قمح</b>', 'غالباً مشترك مع مقليات مغطاة بالطحين'],
+        ['التتبيلات والصويا صوص', '<b class="ok">مفحوصة وخالية من الجلوتين</b>', 'قد تحتوي صويا صوص قمح أو مكعبات مرق'],
+        ['الترخيص المتخصص', '<b class="ok">تصريح الغذاء والدواء (JFDA) للجلوتين</b>', 'رخصة مطعم عامة دون تخصيص كامل'],
+        ['توفر أطباق شعبية وعزائم', 'شاورما، برجر، بروستد، تواصي واشتراكات', 'خيارات محدودة غالباً دون تواصي متخصصة']
+      ])),
       faqTitle: 'أسئلة وأجوبة',
       faq: [
-        ["أين يوجد مطعم خالي من الجلوتين في عمّان؟", "Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من الجلوتين في مرج الحمام، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط."],
-        ['هل الأكل آمن لمرضى السيلياك؟', 'نعم. لا يُحضّر في المطبخ أي أكل فيه جلوتين، ونستخدم معدات مخصصة وخطوات تمنع التلوث المتبادل، ومعنا <a href="/about">تصريح من المؤسسة العامة للغذاء والدواء</a>.'],
+        ["أين يوجد مطعم خالي من الجلوتين في عمّان؟", "Moe's PureBite مطبخ مخصص بالكامل للأكل الخالي من الجلوتين في مرج الحمام (شارع الأميرة تغريد بن محمد 12)، مقابل فندق قرية العنب. الخدمة توصيل واستلام فقط."],
+        ['هل الأكل آمن لمرضى السيلياك؟', 'نعم. لا يُحضّر في المطبخ أي أكل فيه جلوتين، ونستخدم معدات مخصصة وخطوات تمنع التلوث المتبادل، ومعنا <a href="/about#jfda">تصريح من المؤسسة العامة للغذاء والدواء</a>.'],
         ['ما الفرق بينكم وبين مطعم عادي عنده «خيار خالي من الجلوتين»؟', 'في المطعم العادي قد يلمس طعامك سطحاً أو زيتاً أو سكيناً فيه بقايا قمح. عندنا المطبخ كله خالٍ من الجلوتين، فلا يوجد مصدر للتلوث من الأساس.'],
+        ['كيف أدفع عند الطلب؟', 'الدفع نقداً عند الاستلام أو عند الاستلام من المطبخ، أو عبر التحويل الفوري CliQ داخل الأردن. لا نطلب بطاقة بنكية على الموقع.'],
+        ['هل يمكن تجميد الاشتراك الشهري أو تعديل الأيام؟', 'نعم، يمكنك إيقاف أو تأجيل الأيام المتبقية مؤقتاً عبر إرسال إشعار على واتساب قبل 24 ساعة على الأقل.'],
         ['ما الأطباق الموجودة؟', `<a href="/menu/burgers">برجر</a>، <a href="/menu/sandwiches">شاورما وساندويشات</a>، <a href="/menu/broasted">بروستد وزنجر</a>، <a href="/menu/daily-meals">وجبات يومية</a>، سلطات، و<a href="/menu/tawasi">تواصي</a> مثل المندي والكبسة.`],
         orderFaq,
         ['هل يوجد توصيل؟', `نعم. توصيل الطلبات عبر تطبيق أشيائي (My Things)، وتوصيل الاشتراكات ضمن ${b.deliveryRadiusKm} كم من مرج الحمام. ويمكنك الاستلام من المطبخ.`],
@@ -391,10 +400,18 @@ ${img ? `<img src="${img.thumb[0]}" alt="${name}" width="${img.thumb[1]}" height
       `<b>Daily meals with rice:</b> biryani, cashew chicken, sweet and sour, shrimp tempura.`,
       `<b>Tawasi trays:</b> mandi, kabsa, ouzi, zarb and more, ordered 24 hours ahead.`
     ]))
-      + section('Is it safe for celiac disease?', "<p>No food with gluten is prepared in our kitchen. We use dedicated equipment and follow steps that prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration to prepare and sell gluten-free food. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.</p>")
+      + section('Is it safe for celiac disease?', "<p>No food with gluten is prepared in our kitchen. We use dedicated equipment and isolated fryers to prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration (under Jordan's Karmna Food Supply Co.) to prepare and sell 100% gluten-free food, and offer a permanent 10% discount to Jordan Celiac Care Providers Society members. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.</p>")
+      + section('Dedicated Kitchen vs Regular Restaurant', table('Celiac safety comparison in Amman', ['Safety Standard', "Moe's PureBite (100% Dedicated)", 'Regular Restaurant With GF Option'], [
+        ['Wheat flour / bread inside kitchen', '<b class="ok">Zero (strictly excluded)</b>', 'Present daily for standard menu items'],
+        ['Fryers (fries, broasted, zinger)', '<b class="ok">100% gluten-free isolated oil</b>', 'Often shared with breaded items'],
+        ['JFDA gluten-free permit', '<b class="ok">Yes (official permit held)</b>', 'Standard restaurant license only'],
+        ['Tawasi trays & daily meal plans', 'Yes (36 GF dishes + 51 plan meals)', 'Limited options, no full Tawasi platters']
+      ]))
       + section('Meal subscriptions', `<p>Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four weeks. Delivery covers ${b.deliveryRadiusKm} km around the kitchen, including ${areasEn}.</p>${plansTable(true)}<p><a href="/en/subscriptions">See English subscription plans &amp; policies</a> · <a href="/subscriptions">Interactive Arabic schedule builder</a></p>`)
-      + section('Find us', `<p>12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan. Open ${hoursEn}. Friday is for Tawasi trays booked 24 hours in advance. Delivery &amp; pickup only (no dine-in). Call or WhatsApp ${phone}.</p><p><a href="${esc(b.mapsUrl)}" rel="noopener">Open in Google Maps</a></p>`),
+      + section('Find us', `<p>12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan. Open ${hoursEn}. Friday is for Tawasi trays booked 24 hours in advance. Delivery &amp; pickup only (no dine-in); Cash and CliQ accepted. Call or WhatsApp ${phone}.</p><p><a href="${esc(b.mapsUrl)}" rel="noopener">Open in Google Maps</a></p>`),
     faq: [
+      ['What does Tawasi mean at Moe’s PureBite?', 'Tawasi refers to large traditional Jordanian and Arabic celebratory rice and meat/chicken trays (such as Mandi, Kabsa, Biryani, Zarb, Ouzi, and Qidreh), prepared fresh to order with 24-hour advance notice.'],
+      ['How do I pay for orders and subscriptions?', 'Pay cash on delivery/pickup or via instant CliQ transfer in Jordan. No online credit card entry is required.'],
       ['Is shawarma gluten-free in Jordan?', 'Usually not. The bread is wheat, and some marinades contain flour or regular soy sauce. Our chicken shawarma is made with gluten-free bread and spices.'],
       ['Is mansaf gluten-free?', 'The lamb and rice are, but it is served on shrak, a wheat bread, and some cooks thicken the yogurt with flour. Ask about both. We do not have mansaf on our menu at the moment.'],
       ['Are mandi, kabsa and biryani gluten-free?', 'The rice and meat are, but spice mixes and stock cubes may contain wheat. Ours are made only with gluten-free ingredients.'],

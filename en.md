@@ -22,7 +22,18 @@ Moe's PureBite is a dedicated gluten-free kitchen at 12 Princess Taghrid Mohamma
 
 ## Is it safe for celiac disease?
 
-No food with gluten is prepared in our kitchen. We use dedicated equipment and follow steps that prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration to prepare and sell gluten-free food. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.
+No food with gluten is prepared in our kitchen. We use dedicated equipment and isolated fryers to prevent cross-contact. We hold a permit from the Jordan Food and Drug Administration (under Jordan's Karmna Food Supply Co.) to prepare and sell 100% gluten-free food, and offer a permanent 10% discount to Jordan Celiac Care Providers Society members. If you have another allergy, such as milk, eggs, nuts, sesame or seafood, tell us before you order.
+
+## Dedicated Kitchen vs Regular Restaurant
+
+**Celiac safety comparison in Amman**
+
+| Safety Standard | Moe's PureBite (100% Dedicated) | Regular Restaurant With GF Option |
+| --- | --- | --- |
+| Wheat flour / bread inside kitchen | Zero (strictly excluded) | Present daily for standard menu items |
+| Fryers (fries, broasted, zinger) | 100% gluten-free isolated oil | Often shared with breaded items |
+| JFDA gluten-free permit | Yes (official permit held) | Standard restaurant license only |
+| Tawasi trays & daily meal plans | Yes (36 GF dishes + 51 plan meals) | Limited options, no full Tawasi platters |
 
 ## Meal subscriptions
 
@@ -41,11 +52,19 @@ Choose 14 days or a month, with 5 or 6 meals a week. The menu rotates over four 
 
 ## Find us
 
-12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for Tawasi trays booked 24 hours in advance. Delivery & pickup only (no dine-in). Call or WhatsApp [079-251-2221](tel:+962792512221).
+12 Princess Taghrid Mohammad St., Marj Al-Hamam (opposite Grape Village Hotel), Amman 11732, Jordan. Open Saturday to Thursday, 12 pm to 9 pm. Friday is for Tawasi trays booked 24 hours in advance. Delivery & pickup only (no dine-in); Cash and CliQ accepted. Call or WhatsApp [079-251-2221](tel:+962792512221).
 
 [Open in Google Maps](https://www.google.com/maps/place/31%C2%B053'21.0%22N+35%C2%B051'28.4%22E/@31.8891697,35.8553009,17z)
 
 ## Common questions
+
+### What does Tawasi mean at Moe’s PureBite?
+
+Tawasi refers to large traditional Jordanian and Arabic celebratory rice and meat/chicken trays (such as Mandi, Kabsa, Biryani, Zarb, Ouzi, and Qidreh), prepared fresh to order with 24-hour advance notice.
+
+### How do I pay for orders and subscriptions?
+
+Pay cash on delivery/pickup or via instant CliQ transfer in Jordan. No online credit card entry is required.
 
 ### Is shawarma gluten-free in Jordan?
 
